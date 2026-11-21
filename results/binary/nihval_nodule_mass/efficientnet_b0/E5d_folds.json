@@ -1,0 +1,44 @@
+{
+  "dataset": "nihval",
+  "task": "nodule_mass",
+  "model": "efficientnet_b0",
+  "size": 256,
+  "condition": "E5d",
+  "n": 2514,
+  "n_pos": 514,
+  "pooled_auc": 0.7715321011673152,
+  "mean_fold_auc": 0.787435417856463,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.8405210398766249,
+      "test_auc": 0.775121359223301,
+      "epochs": 8
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.8066906396425847,
+      "test_auc": 0.7917401960784315,
+      "epochs": 8
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.7542001070090957,
+      "test_auc": 0.7824514563106797,
+      "epochs": 10
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.789909762100082,
+      "test_auc": 0.7459223300970874,
+      "epochs": 6
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.8054384017758046,
+      "test_auc": 0.8419417475728155,
+      "epochs": 6
+    }
+  ],
+  "minutes": 4.549748249848684
+}

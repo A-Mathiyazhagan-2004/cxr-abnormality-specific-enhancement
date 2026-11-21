@@ -1,0 +1,8 @@
+{
+  "model": "efficientnet_b0",
+  "cond": "E4v3",
+  "best_val_macro_auc": 0.8218650360853919,
+  "epochs": 8,
+  "n_train": 60008,
+  "n_val": 6622
+}

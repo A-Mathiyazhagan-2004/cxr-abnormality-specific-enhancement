@@ -1,0 +1,7 @@
+{
+  "model": "resnet50",
+  "best_val_macro_auc": 0.826141527092629,
+  "epochs": 8,
+  "n_train": 60008,
+  "n_val": 6622
+}

@@ -1,0 +1,51 @@
+G boxes 709 images 629
+G done RAW efficientnet_b0
+G done RAW densenet121
+G done P efficientnet_b0
+G done P densenet121
+G done E1v3 efficientnet_b0
+G done E1v3 densenet121
+G done E2v3 efficientnet_b0
+G done E2v3 densenet121
+G done E3v3 efficientnet_b0
+G done E3v3 densenet121
+G done E4v3 efficientnet_b0
+G done E4v3 densenet121
+G done E5v3 efficientnet_b0
+G done E5v3 densenet121
+G done E6v3 efficientnet_b0
+G done E6v3 densenet121
+G done E7v3 efficientnet_b0
+G done E7v3 densenet121
+              model pipeline   vs  n_boxes  energy_k  energy_ref  mean_diff   hit_k  hit_ref       p       q
+0   efficientnet_b0     E1v3  RAW      112    0.2547      0.2173     0.0374  0.0536   0.0179  0.0000  0.0000
+1   efficientnet_b0     E1v3    P      112    0.2547      0.2303     0.0244  0.0536   0.0089  0.0000  0.0000
+2   efficientnet_b0     E2v3  RAW      201    0.1862      0.1662     0.0200  0.2587   0.2736  0.0000  0.0001
+3   efficientnet_b0     E2v3    P      201    0.1862      0.2014    -0.0152  0.2587   0.3582  0.0002  0.0006
+4   efficientnet_b0     E3v3  RAW      112    0.1048      0.0722     0.0326  0.0625   0.0089  0.0000  0.0000
+5   efficientnet_b0     E3v3    P      112    0.1048      0.1281    -0.0233  0.0625   0.1250  0.0001  0.0003
+6   efficientnet_b0     E4v3  RAW      105    0.1337      0.1420    -0.0083  0.2286   0.4190  0.0077  0.0168
+7   efficientnet_b0     E4v3    P      105    0.1337      0.1622    -0.0285  0.2286   0.4190  0.0000  0.0000
+8   efficientnet_b0     E5v3  RAW      106    0.0782      0.0985    -0.0203  0.2547   0.3208  0.0005  0.0013
+9   efficientnet_b0     E5v3    P      106    0.0782      0.0718     0.0064  0.2547   0.2075  0.0473  0.0816
+10  efficientnet_b0     E7v3  RAW      184    0.0858      0.0882    -0.0024  0.2065   0.1467  0.8417  0.9872
+11  efficientnet_b0     E7v3    P      184    0.0858      0.0858    -0.0000  0.2065   0.1902  0.8461  0.9872
+12      densenet121     E1v3  RAW       95    0.7287      0.7557    -0.0270  0.9600   0.9902  0.0022  0.0053
+13      densenet121     E1v3    P       95    0.7287      0.7637    -0.0350  0.9600   0.9800  0.0000  0.0000
+14      densenet121     E2v3  RAW       74    0.2935      0.3326    -0.0391  0.3882   0.4938  0.0476  0.0816
+15      densenet121     E2v3    P       74    0.2935      0.2975    -0.0040  0.3882   0.3750  0.9833  1.0000
+16      densenet121     E3v3  RAW        0       NaN         NaN        NaN     NaN      NaN  1.0000  1.0000
+17      densenet121     E3v3    P        0       NaN         NaN        NaN     NaN      NaN  1.0000  1.0000
+18      densenet121     E4v3  RAW      100    0.2076      0.1970     0.0106  0.2621   0.3267  0.3912  0.5523
+19      densenet121     E4v3    P      100    0.2076      0.2055     0.0021  0.2621   0.3301  0.8638  0.9872
+20      densenet121     E5v3  RAW       69    0.1417      0.1326     0.0091  0.1795   0.1463  0.0917  0.1467
+21      densenet121     E5v3    P       69    0.1417      0.1327     0.0090  0.1795   0.1500  0.1020  0.1530
+22      densenet121     E7v3  RAW      119    0.1421      0.1631    -0.0210  0.1373   0.1429  0.0112  0.0225
+23      densenet121     E7v3    P      119    0.1421      0.1347     0.0075  0.1373   0.1079  0.6880  0.9174
+  pipeline verdict
+0     E1v3    fail
+1     E2v3    fail
+2     E3v3    fail
+3     E4v3    fail
+4     E5v3    fail
+5     E7v3    fail

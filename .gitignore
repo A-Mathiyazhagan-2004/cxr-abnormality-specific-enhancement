@@ -1,0 +1,19 @@
+cache/
+checkpoints/
+__pycache__/
+*.u8
+*.pt
+
+# datasets are never redistributed (NIH, Open-i/Kaggle CC BY-NC-ND, NLM TB sets)
+*.png.part
+*.dcm
+data/
+
+# local / editor
+.env
+.vscode/
+.ipynb_checkpoints/
+*.docx
+
+# manuscript text: kept private until the paper is submitted
+paper/

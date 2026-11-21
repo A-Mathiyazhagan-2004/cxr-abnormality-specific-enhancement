@@ -1,0 +1,44 @@
+{
+  "dataset": "indiana",
+  "task": "cardiomegaly",
+  "model": "efficientnet_b0",
+  "condition": "P",
+  "repeat": 2,
+  "n": 1718,
+  "n_pos": 331,
+  "pooled_auc": 0.9454374565723583,
+  "mean_fold_auc": 0.9576171198393405,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.9735872235872236,
+      "test_auc": 0.9465064312186614,
+      "epochs": 25
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.9716830466830467,
+      "test_auc": 0.9690985505684574,
+      "epochs": 14
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.9917690417690418,
+      "test_auc": 0.9516568563331154,
+      "epochs": 17
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.9626535626535626,
+      "test_auc": 0.964664697516683,
+      "epochs": 7
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.9836609336609337,
+      "test_auc": 0.9561590635597855,
+      "epochs": 9
+    }
+  ],
+  "minutes": 5.007476031780243
+}

@@ -1,0 +1,88 @@
+ep0 it0/1875 loss 0.7013 0 img/s
+ep0 it200/1875 loss 0.4798 66 img/s
+ep0 it400/1875 loss 0.3115 110 img/s
+ep0 it600/1875 loss 0.2491 142 img/s
+ep0 it800/1875 loss 0.2173 166 img/s
+ep0 it1000/1875 loss 0.1978 184 img/s
+ep0 it1200/1875 loss 0.1854 199 img/s
+ep0 it1400/1875 loss 0.1762 211 img/s
+ep0 it1600/1875 loss 0.1688 220 img/s
+ep0 it1800/1875 loss 0.1628 228 img/s
+== efficientnet_b0 epoch 0: val macro AUROC 0.7686 (5.3 min)
+ep1 it0/1875 loss 0.1118 174 img/s
+ep1 it200/1875 loss 0.1162 360 img/s
+ep1 it400/1875 loss 0.1154 346 img/s
+ep1 it600/1875 loss 0.1142 339 img/s
+ep1 it800/1875 loss 0.1137 341 img/s
+ep1 it1000/1875 loss 0.1135 337 img/s
+ep1 it1200/1875 loss 0.1129 338 img/s
+ep1 it1400/1875 loss 0.1127 336 img/s
+ep1 it1600/1875 loss 0.1128 335 img/s
+ep1 it1800/1875 loss 0.1129 336 img/s
+== efficientnet_b0 epoch 1: val macro AUROC 0.8075 (3.1 min)
+ep2 it0/1875 loss 0.1074 254 img/s
+ep2 it200/1875 loss 0.1121 324 img/s
+ep2 it400/1875 loss 0.1095 322 img/s
+ep2 it600/1875 loss 0.1088 328 img/s
+ep2 it800/1875 loss 0.1083 326 img/s
+ep2 it1000/1875 loss 0.1081 328 img/s
+ep2 it1200/1875 loss 0.1080 327 img/s
+ep2 it1400/1875 loss 0.1082 326 img/s
+ep2 it1600/1875 loss 0.1081 328 img/s
+ep2 it1800/1875 loss 0.1082 328 img/s
+== efficientnet_b0 epoch 2: val macro AUROC 0.8241 (3.1 min)
+ep3 it0/1875 loss 0.0832 256 img/s
+ep3 it200/1875 loss 0.1029 286 img/s
+ep3 it400/1875 loss 0.1041 308 img/s
+ep3 it600/1875 loss 0.1055 312 img/s
+ep3 it800/1875 loss 0.1052 313 img/s
+ep3 it1000/1875 loss 0.1050 317 img/s
+ep3 it1200/1875 loss 0.1050 317 img/s
+ep3 it1400/1875 loss 0.1049 320 img/s
+ep3 it1600/1875 loss 0.1048 319 img/s
+ep3 it1800/1875 loss 0.1048 319 img/s
+== efficientnet_b0 epoch 3: val macro AUROC 0.8226 (3.2 min)
+ep4 it0/1875 loss 0.1153 285 img/s
+ep4 it200/1875 loss 0.1000 294 img/s
+ep4 it400/1875 loss 0.1009 314 img/s
+ep4 it600/1875 loss 0.1011 316 img/s
+ep4 it800/1875 loss 0.1013 311 img/s
+ep4 it1000/1875 loss 0.1017 314 img/s
+ep4 it1200/1875 loss 0.1016 315 img/s
+ep4 it1400/1875 loss 0.1014 318 img/s
+ep4 it1600/1875 loss 0.1011 318 img/s
+ep4 it1800/1875 loss 0.1009 320 img/s
+== efficientnet_b0 epoch 4: val macro AUROC 0.8293 (3.2 min)
+ep5 it0/1875 loss 0.0789 295 img/s
+ep5 it200/1875 loss 0.0986 336 img/s
+ep5 it400/1875 loss 0.0979 328 img/s
+ep5 it600/1875 loss 0.0979 331 img/s
+ep5 it800/1875 loss 0.0976 328 img/s
+ep5 it1000/1875 loss 0.0973 326 img/s
+ep5 it1200/1875 loss 0.0975 326 img/s
+ep5 it1400/1875 loss 0.0972 324 img/s
+ep5 it1600/1875 loss 0.0970 326 img/s
+ep5 it1800/1875 loss 0.0969 325 img/s
+== efficientnet_b0 epoch 5: val macro AUROC 0.8239 (3.2 min)
+ep6 it0/1875 loss 0.0956 293 img/s
+ep6 it200/1875 loss 0.0933 321 img/s
+ep6 it400/1875 loss 0.0940 319 img/s
+ep6 it600/1875 loss 0.0942 315 img/s
+ep6 it800/1875 loss 0.0941 315 img/s
+ep6 it1000/1875 loss 0.0941 319 img/s
+ep6 it1200/1875 loss 0.0943 315 img/s
+ep6 it1400/1875 loss 0.0939 313 img/s
+ep6 it1600/1875 loss 0.0937 316 img/s
+ep6 it1800/1875 loss 0.0936 317 img/s
+== efficientnet_b0 epoch 6: val macro AUROC 0.8251 (3.2 min)
+ep7 it0/1875 loss 0.0981 303 img/s
+ep7 it200/1875 loss 0.0941 322 img/s
+ep7 it400/1875 loss 0.0936 333 img/s
+ep7 it600/1875 loss 0.0935 330 img/s
+ep7 it800/1875 loss 0.0932 328 img/s
+ep7 it1000/1875 loss 0.0931 330 img/s
+ep7 it1200/1875 loss 0.0924 329 img/s
+ep7 it1400/1875 loss 0.0919 331 img/s
+ep7 it1600/1875 loss 0.0918 330 img/s
+ep7 it1800/1875 loss 0.0916 331 img/s
+== efficientnet_b0 epoch 7: val macro AUROC 0.8239 (3.1 min)

@@ -1,0 +1,36 @@
+jsrt_nodule densenet121 RAW: pooled AUC 0.7501 (folds 0.7814) 2.9 min
+jsrt_nodule densenet121 E5: pooled AUC 0.7201 (folds 0.7498) 1.1 min
+jsrt_nodule densenet121 F5: pooled AUC 0.7436 (folds 0.7755) 1.1 min
+jsrt_nodule densenet121 RAW: pooled AUC 0.6742 (folds 0.7620) 6.8 min
+jsrt_nodule densenet121 E5: pooled AUC 0.7076 (folds 0.7262) 5.1 min
+jsrt_nodule densenet121 F5: pooled AUC 0.6505 (folds 0.7031) 6.0 min
+jsrt_nodule efficientnet_b0 RAW: pooled AUC 0.7610 (folds 0.7644) 2.9 min
+jsrt_nodule efficientnet_b0 E5: pooled AUC 0.7689 (folds 0.7830) 0.8 min
+jsrt_nodule efficientnet_b0 F5: pooled AUC 0.7573 (folds 0.7783) 0.7 min
+jsrt_nodule efficientnet_b0 RAW: pooled AUC 0.6262 (folds 0.6845) 5.4 min
+jsrt_nodule efficientnet_b0 E5: pooled AUC 0.6819 (folds 0.7126) 2.9 min
+jsrt_nodule efficientnet_b0 F5: pooled AUC 0.6116 (folds 0.7136) 2.7 min
+jsrt_nodule convnext_tiny RAW: pooled AUC 0.7694 (folds 0.8052) 2.2 min
+jsrt_nodule convnext_tiny E5: pooled AUC 0.6920 (folds 0.7494) 1.5 min
+jsrt_nodule convnext_tiny F5: pooled AUC 0.7239 (folds 0.7586) 1.2 min
+jsrt_nodule convnext_tiny RAW: pooled AUC 0.7294 (folds 0.7453) 6.5 min
+jsrt_nodule convnext_tiny E5: pooled AUC 0.6387 (folds 0.6954) 5.3 min
+jsrt_nodule convnext_tiny F5: pooled AUC 0.6672 (folds 0.7395) 5.4 min
+skip nodule densenet121 RAW
+skip nodule densenet121 E5
+skip nodule densenet121 F5
+skip nodule densenet121 RAW
+skip nodule densenet121 E5
+skip nodule densenet121 F5
+skip nodule efficientnet_b0 RAW
+skip nodule efficientnet_b0 E5
+skip nodule efficientnet_b0 F5
+skip nodule efficientnet_b0 RAW
+skip nodule efficientnet_b0 E5
+skip nodule efficientnet_b0 F5
+skip nodule convnext_tiny RAW
+skip nodule convnext_tiny E5
+skip nodule convnext_tiny F5
+skip nodule convnext_tiny RAW
+skip nodule convnext_tiny E5
+skip nodule convnext_tiny F5

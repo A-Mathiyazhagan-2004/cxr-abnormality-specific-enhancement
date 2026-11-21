@@ -1,0 +1,15 @@
+Pipeline,Target label,Degradations better in both models,Mean Δ vs RAW ×100,Mean Δ vs P ×100,"Noise, Δ vs P ×100",Verdict
+E1v3,Cardiomegaly,1 of 5,+0.54,-0.86,4.62,fail
+E2v3,Consolidation,1 of 5,-0.24,+1.08,9.9,fail
+E2v3,Pneumonia,1 of 5,-0.43,-1.21,12.26,fail
+E2v3,Infiltration,0 of 5,-0.17,+1.59,10.43,fail
+E2v3,Edema,3 of 5,+5.67,+7.29,36.74,fail
+E3v3,Consolidation,2 of 5,+0.43,+1.75,11.41,fail
+E3v3,Pneumonia,2 of 5,+1.57,+0.79,15.12,fail
+E4v3,Effusion,3 of 5,+0.52,+1.81,6.93,fail
+E4v3,Pleural_Thickening,0 of 5,-1.47,-2.26,-2.68,fail
+E5v3,Mass,1 of 5,+2.58,+2.47,11.41,fail
+E5v3,Nodule,2 of 5,+0.99,+0.15,3.79,fail
+E6v3,Emphysema,3 of 5,+1.08,-0.44,-1.69,fail
+E7v3,Atelectasis,1 of 5,+1.84,+2.96,15.06,fail
+E7v3,Pneumothorax,4 of 5,+4.23,+3.85,18.25,PASS

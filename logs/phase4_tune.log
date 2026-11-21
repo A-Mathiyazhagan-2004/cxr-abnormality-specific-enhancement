@@ -1,0 +1,30 @@
+nihval_cardiomegaly efficientnet_b0 RAW: pooled AUC 0.8997 (folds 0.9286) 7.4 min
+nihval_cardiomegaly efficientnet_b0 E1a: pooled AUC 0.8087 (folds 0.8676) 3.8 min
+nihval_cardiomegaly efficientnet_b0 E1b: pooled AUC 0.8642 (folds 0.8923) 4.9 min
+nihval_cardiomegaly efficientnet_b0 E1c: pooled AUC 0.8318 (folds 0.8908) 4.5 min
+nihval_cardiomegaly efficientnet_b0 E1d: pooled AUC 0.8992 (folds 0.9231) 3.3 min
+nihval_cardiomegaly efficientnet_b0 F1a: pooled AUC 0.8672 (folds 0.8947) 4.4 min
+nihval_cardiomegaly efficientnet_b0 F1b: pooled AUC 0.8864 (folds 0.9226) 3.5 min
+nihval_cardiomegaly efficientnet_b0 F1c: pooled AUC 0.8378 (folds 0.9039) 3.9 min
+nihval_cardiomegaly efficientnet_b0 F1d: pooled AUC 0.8877 (folds 0.9196) 3.4 min
+nihval_effusion efficientnet_b0 RAW: pooled AUC 0.9223 (folds 0.9337) 8.7 min
+nihval_effusion efficientnet_b0 E4a: pooled AUC 0.9232 (folds 0.9271) 4.8 min
+nihval_effusion efficientnet_b0 E4b: pooled AUC 0.9268 (folds 0.9287) 5.0 min
+nihval_effusion efficientnet_b0 E4c: pooled AUC 0.9156 (folds 0.9267) 4.5 min
+nihval_effusion efficientnet_b0 E4d: pooled AUC 0.9237 (folds 0.9290) 4.8 min
+nihval_effusion efficientnet_b0 F4a: pooled AUC 0.9224 (folds 0.9304) 4.7 min
+nihval_effusion efficientnet_b0 F4b: pooled AUC 0.9234 (folds 0.9341) 4.1 min
+nihval_effusion efficientnet_b0 F4c: pooled AUC 0.9217 (folds 0.9307) 3.9 min
+nihval_effusion efficientnet_b0 F4d: pooled AUC 0.9200 (folds 0.9298) 4.1 min
+nihval_nodule_mass efficientnet_b0 RAW: pooled AUC 0.8021 (folds 0.8055) 7.8 min
+nihval_nodule_mass efficientnet_b0 E5a: pooled AUC 0.8022 (folds 0.8067) 4.5 min
+nihval_nodule_mass efficientnet_b0 E5b: pooled AUC 0.7912 (folds 0.8021) 4.3 min
+nihval_nodule_mass efficientnet_b0 E5c: pooled AUC 0.7937 (folds 0.8019) 5.0 min
+nihval_nodule_mass efficientnet_b0 E5d: pooled AUC 0.7715 (folds 0.7874) 4.5 min
+nihval_nodule_mass efficientnet_b0 F5a: pooled AUC 0.7956 (folds 0.7970) 4.7 min
+nihval_nodule_mass efficientnet_b0 F5b: pooled AUC 0.7914 (folds 0.8037) 4.5 min
+nihval_nodule_mass efficientnet_b0 F5c: pooled AUC 0.8015 (folds 0.8023) 4.7 min
+nihval_nodule_mass efficientnet_b0 F5d: pooled AUC 0.7818 (folds 0.7936) 4.4 min
+E1 cardiomegaly selected E1d {'RAW': 0.8997, 'E1a': 0.8087, 'E1b': 0.8642, 'E1c': 0.8318, 'E1d': 0.8992, 'F1a': 0.8672, 'F1b': 0.8864, 'F1c': 0.8378, 'F1d': 0.8877}
+E4 effusion selected E4b {'RAW': 0.9223, 'E4a': 0.9232, 'E4b': 0.9268, 'E4c': 0.9156, 'E4d': 0.9237, 'F4a': 0.9224, 'F4b': 0.9234, 'F4c': 0.9217, 'F4d': 0.92}
+E5 nodule_mass selected E5c {'RAW': 0.8021, 'E5a': 0.8022, 'E5b': 0.7912, 'E5c': 0.7937, 'E5d': 0.7715, 'F5a': 0.7956, 'F5b': 0.7914, 'F5c': 0.8015, 'F5d': 0.7818}

@@ -1,0 +1,8 @@
+{
+  "model": "densenet121",
+  "cond": "E3v3",
+  "best_val_macro_auc": 0.834362599861082,
+  "epochs": 8,
+  "n_train": 60008,
+  "n_val": 6622
+}

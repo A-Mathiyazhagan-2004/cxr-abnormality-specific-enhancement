@@ -1,0 +1,17 @@
+Task,Input,EfficientNet-B0,DenseNet-121,ConvNeXt-Tiny,Mean,Wilcoxon p
+"Nodule or mass, 448 px",E5,-7.17,-7.89,-9.03,-8.03,0.000
+"Nodule or mass, 448 px",F5,-0.39,-1.88,+0.59,-0.56,0.330
+"Atelectasis, 448 px",E7,-1.07,-2.68,-1.13,-1.63,0.000
+"Atelectasis, 448 px",F7,-0.13,-1.46,-0.26,-0.62,0.055
+"JSRT nodule, 224 px",E5,+1.86,-3.16,-5.58,-2.30,0.169
+"JSRT nodule, 224 px",F5,+1.39,-0.59,-4.66,-1.29,0.524
+"JSRT nodule, 448 px",E5,+2.81,-3.58,-4.99,-1.92,0.421
+"JSRT nodule, 448 px",F5,+2.91,-5.88,-0.58,-1.18,0.804
+Cardiomegaly (variant E1d),E1d,-0.21,-0.05,-0.06,-0.10,0.599
+Cardiomegaly (variant E1d),F1d,-0.34,-0.01,+0.14,-0.07,0.679
+Effusion (variant E4b),E4b,-0.70,+0.51,-1.00,-0.40,0.389
+Effusion (variant E4b),F4b,-0.29,+0.05,+0.17,-0.02,0.847
+Nodule or mass (variant E5c),E5c,-0.70,-2.74,-0.54,-1.33,0.330
+Nodule or mass (variant E5c),F5c,+0.69,-0.54,-0.07,+0.03,0.679
+JSRT nodule (variant E5c),E5c,-0.79,+2.41,-4.96,-1.12,0.649
+JSRT nodule (variant E5c),F5c,-1.70,+2.79,-3.95,-0.95,0.639

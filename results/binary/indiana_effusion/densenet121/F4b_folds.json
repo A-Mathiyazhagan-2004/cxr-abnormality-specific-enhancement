@@ -1,0 +1,44 @@
+{
+  "dataset": "indiana",
+  "task": "effusion",
+  "model": "densenet121",
+  "size": 256,
+  "condition": "F4b",
+  "n": 1531,
+  "n_pos": 144,
+  "pooled_auc": 0.9582106665064487,
+  "mean_fold_auc": 0.974091358948551,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.97524893314367,
+      "test_auc": 0.9600595385760358,
+      "epochs": 15
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.9533428165007112,
+      "test_auc": 0.9887339723639984,
+      "epochs": 8
+    },
+    {
+      "fold": 2,
+      "val_auc": 1.0,
+      "test_auc": 0.9868319630010278,
+      "epochs": 12
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.9529729729729729,
+      "test_auc": 0.9739200796713556,
+      "epochs": 8
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.9845945945945946,
+      "test_auc": 0.9609112411303373,
+      "epochs": 7
+    }
+  ],
+  "minutes": 5.3191375096639
+}

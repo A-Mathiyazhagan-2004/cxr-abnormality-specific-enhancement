@@ -1,0 +1,8 @@
+pipeline,all_pos_raw,all_pos_p,any_sig,verdict
+E1v3,False,True,True,fail
+E2v3,False,False,False,fail
+E3v3,False,False,False,fail
+E4v3,False,False,False,fail
+E5v3,False,False,True,fail
+E6v3,False,False,False,fail
+E7v3,False,False,False,fail

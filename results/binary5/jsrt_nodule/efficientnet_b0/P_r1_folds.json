@@ -1,0 +1,44 @@
+{
+  "dataset": "jsrt",
+  "task": "nodule",
+  "model": "efficientnet_b0",
+  "condition": "P",
+  "repeat": 1,
+  "n": 247,
+  "n_pos": 154,
+  "pooled_auc": 0.6888004468649629,
+  "mean_fold_auc": 0.7155102810790417,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.676923076923077,
+      "test_auc": 0.5636672325976231,
+      "epochs": 6
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.8615384615384615,
+      "test_auc": 0.7996604414261459,
+      "epochs": 27
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.8293650793650793,
+      "test_auc": 0.7052631578947369,
+      "epochs": 15
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.8293650793650793,
+      "test_auc": 0.7258064516129032,
+      "epochs": 15
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.7777777777777778,
+      "test_auc": 0.7831541218637994,
+      "epochs": 11
+    }
+  ],
+  "minutes": 0.7622410297393799
+}

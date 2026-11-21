@@ -1,0 +1,22 @@
+dataset,pipeline,G1_valid,G2_deterministic,mean_abs_diff,G3_not_identity,SSIM_median,rho_median,G4_anatomy_kept,specific_check,specific_pass,ALL_PASS
+NIH test,E1,True,True,21.761626230875653,True,0.8650010581369031,0.98406075937778,True,enr ratio 1.671 (99% of images),True,True
+NIH test,E2,True,True,27.968540802001954,True,0.8278593931747271,0.9513187335328269,True,lsd ratio 1.544 (100% of images); noise ratio 1.000 (93% of images),True,True
+NIH test,E3,True,True,2.5833033752441406,True,0.9625816217167704,0.9963421309918894,True,dog ratio 1.578 (100% of images),True,True
+NIH test,E4,True,True,15.609239603678386,True,0.8795962747470573,0.9490511460292526,True,lsd ratio 1.356 (100% of images); noise ratio 0.667 (100% of images),True,True
+NIH test,E5,True,True,5.997277730305989,True,0.9113692219712599,0.9852983901499466,True,tophat ratio 1.752 (100% of images),True,True
+NIH test,E6,True,True,27.100610097249348,True,0.7491307265897302,0.943589551529932,True,range ratio 1.072 (86% of images); lsd ratio 1.806 (100% of images),True,True
+NIH test,E7,True,True,40.66679143269857,True,0.7514637208215847,0.9783502813329661,True,gxgy ratio 1.190 (100% of images),True,True
+Indiana,E1,True,True,12.585899709065755,True,0.7864166163789814,0.9717841483329088,True,enr ratio 1.660 (100% of images),True,True
+Indiana,E2,True,True,19.732904307047527,True,0.8552576008185604,0.9461626040808614,True,lsd ratio 1.589 (100% of images); noise ratio 0.817 (99% of images),True,True
+Indiana,E3,True,True,2.6658114115397136,True,0.9609974010592264,0.9969329240510157,True,dog ratio 1.589 (100% of images),True,True
+Indiana,E4,True,True,17.040711313883463,True,0.8858726621461999,0.952473334840624,True,lsd ratio 1.411 (100% of images); noise ratio 0.600 (100% of images),True,True
+Indiana,E5,True,True,6.455152079264323,True,0.9106818821707037,0.9851311945268264,True,tophat ratio 1.752 (100% of images),True,True
+Indiana,E6,True,True,21.208050028483072,True,0.7387983521371551,0.9330160576907603,True,range ratio 1.075 (71% of images); lsd ratio 1.875 (100% of images),True,True
+Indiana,E7,True,True,15.31507807413737,True,0.7472123728276907,0.9662651835065459,True,gxgy ratio 1.291 (100% of images),True,True
+Shenzhen+Montgomery,E1,True,True,12.01645263671875,True,0.9256428339600646,0.990764646131109,True,enr ratio 1.675 (98% of images),True,True
+Shenzhen+Montgomery,E2,True,True,18.69249821980794,True,0.8519826230345605,0.961296291069854,True,lsd ratio 1.456 (100% of images); noise ratio 1.000 (100% of images),True,True
+Shenzhen+Montgomery,E3,True,True,3.362204844156901,True,0.9531847990611981,0.9945613135117088,True,dog ratio 1.550 (100% of images),True,True
+Shenzhen+Montgomery,E4,True,True,15.004298095703126,True,0.8921730670713381,0.9681720981858997,True,lsd ratio 1.305 (100% of images); noise ratio 0.667 (100% of images),True,True
+Shenzhen+Montgomery,E5,True,True,7.926074574788411,True,0.8941693601028622,0.9755656000130757,True,tophat ratio 1.798 (100% of images),True,True
+Shenzhen+Montgomery,E6,True,True,20.604045766194663,True,0.7331765767077669,0.9445513336391591,True,range ratio 1.019 (69% of images); lsd ratio 1.735 (100% of images),True,True
+Shenzhen+Montgomery,E7,True,True,13.41190185546875,True,0.7946259901052523,0.970012367218688,True,gxgy ratio 1.211 (99% of images),True,True

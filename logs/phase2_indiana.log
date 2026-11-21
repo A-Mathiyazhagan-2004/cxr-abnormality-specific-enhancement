@@ -1,0 +1,120 @@
+indiana_cardiomegaly densenet121 RAW: pooled AUC 0.9660 (folds 0.9686) 7.0 min
+indiana_cardiomegaly densenet121 E1: pooled AUC 0.9672 (folds 0.9699) 4.5 min
+indiana_cardiomegaly densenet121 F1: pooled AUC 0.9619 (folds 0.9659) 4.9 min
+indiana_airspace_opacity densenet121 RAW: pooled AUC 0.9349 (folds 0.9394) 7.2 min
+indiana_airspace_opacity densenet121 E2: pooled AUC 0.9167 (folds 0.9328) 4.9 min
+indiana_airspace_opacity densenet121 E3: pooled AUC 0.9431 (folds 0.9444) 5.2 min
+indiana_airspace_opacity densenet121 F2: pooled AUC 0.9383 (folds 0.9458) 4.3 min
+indiana_airspace_opacity densenet121 F3: pooled AUC 0.9358 (folds 0.9369) 5.0 min
+indiana_effusion densenet121 RAW: pooled AUC 0.9658 (folds 0.9736) 7.4 min
+indiana_effusion densenet121 E4: pooled AUC 0.9597 (folds 0.9747) 4.4 min
+indiana_effusion densenet121 F4: pooled AUC 0.9691 (folds 0.9763) 4.5 min
+indiana_nodule_mass densenet121 RAW: pooled AUC 0.8165 (folds 0.8363) 6.2 min
+indiana_nodule_mass densenet121 E5: pooled AUC 0.7694 (folds 0.7967) 4.7 min
+indiana_nodule_mass densenet121 F5: pooled AUC 0.8085 (folds 0.8329) 3.8 min
+indiana_emphysema densenet121 RAW: pooled AUC 0.9314 (folds 0.9486) 7.0 min
+indiana_emphysema densenet121 E6: pooled AUC 0.9077 (folds 0.9509) 5.2 min
+indiana_emphysema densenet121 F6: pooled AUC 0.9555 (folds 0.9637) 4.0 min
+indiana_atelectasis densenet121 RAW: pooled AUC 0.9089 (folds 0.9381) 5.7 min
+indiana_atelectasis densenet121 E7: pooled AUC 0.9129 (folds 0.9146) 4.8 min
+indiana_atelectasis densenet121 F7: pooled AUC 0.8809 (folds 0.9257) 4.8 min
+indiana_cardiomegaly efficientnet_b0 RAW: pooled AUC 0.9582 (folds 0.9667) 5.6 min
+indiana_cardiomegaly efficientnet_b0 E1: pooled AUC 0.9488 (folds 0.9580) 3.5 min
+indiana_cardiomegaly efficientnet_b0 F1: pooled AUC 0.9476 (folds 0.9597) 3.4 min
+indiana_airspace_opacity efficientnet_b0 RAW: pooled AUC 0.9320 (folds 0.9483) 5.4 min
+indiana_airspace_opacity efficientnet_b0 E2: pooled AUC 0.9327 (folds 0.9532) 3.4 min
+indiana_airspace_opacity efficientnet_b0 E3: pooled AUC 0.9483 (folds 0.9525) 2.9 min
+indiana_airspace_opacity efficientnet_b0 F2: pooled AUC 0.9399 (folds 0.9508) 2.9 min
+indiana_airspace_opacity efficientnet_b0 F3: pooled AUC 0.9433 (folds 0.9508) 3.1 min
+indiana_effusion efficientnet_b0 RAW: pooled AUC 0.9587 (folds 0.9834) 5.5 min
+indiana_effusion efficientnet_b0 E4: pooled AUC 0.9560 (folds 0.9669) 2.7 min
+indiana_effusion efficientnet_b0 F4: pooled AUC 0.9479 (folds 0.9768) 2.1 min
+indiana_nodule_mass efficientnet_b0 RAW: pooled AUC 0.8078 (folds 0.8310) 5.4 min
+indiana_nodule_mass efficientnet_b0 E5: pooled AUC 0.7183 (folds 0.7926) 2.4 min
+indiana_nodule_mass efficientnet_b0 F5: pooled AUC 0.8300 (folds 0.8319) 2.3 min
+skip emphysema efficientnet_b0 RAW
+indiana_emphysema efficientnet_b0 E6: pooled AUC 0.9391 (folds 0.9588) 5.4 min
+indiana_emphysema efficientnet_b0 F6: pooled AUC 0.9428 (folds 0.9632) 2.4 min
+indiana_atelectasis efficientnet_b0 RAW: pooled AUC 0.9290 (folds 0.9343) 5.2 min
+indiana_atelectasis efficientnet_b0 E7: pooled AUC 0.9235 (folds 0.9260) 2.9 min
+indiana_atelectasis efficientnet_b0 F7: pooled AUC 0.9226 (folds 0.9251) 3.1 min
+indiana_cardiomegaly convnext_tiny RAW: pooled AUC 0.9630 (folds 0.9695) 7.4 min
+indiana_cardiomegaly convnext_tiny E1: pooled AUC 0.9461 (folds 0.9663) 7.1 min
+indiana_cardiomegaly convnext_tiny F1: pooled AUC 0.9606 (folds 0.9700) 6.2 min
+indiana_airspace_opacity convnext_tiny RAW: pooled AUC 0.9205 (folds 0.9362) 7.5 min
+indiana_airspace_opacity convnext_tiny E2: pooled AUC 0.9086 (folds 0.9303) 4.6 min
+indiana_airspace_opacity convnext_tiny E3: pooled AUC 0.9233 (folds 0.9429) 5.0 min
+indiana_airspace_opacity convnext_tiny F2: pooled AUC 0.9276 (folds 0.9456) 4.8 min
+indiana_airspace_opacity convnext_tiny F3: pooled AUC 0.9123 (folds 0.9386) 5.8 min
+indiana_effusion convnext_tiny RAW: pooled AUC 0.9517 (folds 0.9748) 6.1 min
+indiana_effusion convnext_tiny E4: pooled AUC 0.9483 (folds 0.9680) 4.6 min
+indiana_effusion convnext_tiny F4: pooled AUC 0.9589 (folds 0.9701) 4.5 min
+indiana_nodule_mass convnext_tiny RAW: pooled AUC 0.7988 (folds 0.8246) 5.5 min
+indiana_nodule_mass convnext_tiny E5: pooled AUC 0.7770 (folds 0.8131) 6.8 min
+indiana_nodule_mass convnext_tiny F5: pooled AUC 0.8207 (folds 0.8228) 5.3 min
+indiana_emphysema convnext_tiny RAW: pooled AUC 0.9290 (folds 0.9539) 6.8 min
+indiana_emphysema convnext_tiny E6: pooled AUC 0.9037 (folds 0.9595) 7.0 min
+indiana_emphysema convnext_tiny F6: pooled AUC 0.9505 (folds 0.9669) 5.7 min
+indiana_atelectasis convnext_tiny RAW: pooled AUC 0.9293 (folds 0.9359) 5.5 min
+indiana_atelectasis convnext_tiny E7: pooled AUC 0.8935 (folds 0.9178) 6.4 min
+indiana_atelectasis convnext_tiny F7: pooled AUC 0.9120 (folds 0.9276) 5.2 min
+skip cardiomegaly densenet121 RAW
+skip cardiomegaly densenet121 E1
+skip cardiomegaly densenet121 F1
+skip airspace_opacity densenet121 RAW
+skip airspace_opacity densenet121 E2
+skip airspace_opacity densenet121 E3
+skip airspace_opacity densenet121 F2
+skip airspace_opacity densenet121 F3
+skip effusion densenet121 RAW
+skip effusion densenet121 E4
+skip effusion densenet121 F4
+skip nodule_mass densenet121 RAW
+skip nodule_mass densenet121 E5
+skip nodule_mass densenet121 F5
+skip emphysema densenet121 RAW
+skip emphysema densenet121 E6
+skip emphysema densenet121 F6
+skip atelectasis densenet121 RAW
+skip atelectasis densenet121 E7
+skip atelectasis densenet121 F7
+skip cardiomegaly efficientnet_b0 RAW
+skip cardiomegaly efficientnet_b0 E1
+skip cardiomegaly efficientnet_b0 F1
+skip airspace_opacity efficientnet_b0 RAW
+skip airspace_opacity efficientnet_b0 E2
+skip airspace_opacity efficientnet_b0 E3
+skip airspace_opacity efficientnet_b0 F2
+skip airspace_opacity efficientnet_b0 F3
+skip effusion efficientnet_b0 RAW
+skip effusion efficientnet_b0 E4
+skip effusion efficientnet_b0 F4
+skip nodule_mass efficientnet_b0 RAW
+skip nodule_mass efficientnet_b0 E5
+skip nodule_mass efficientnet_b0 F5
+skip emphysema efficientnet_b0 RAW
+skip emphysema efficientnet_b0 E6
+skip emphysema efficientnet_b0 F6
+skip atelectasis efficientnet_b0 RAW
+skip atelectasis efficientnet_b0 E7
+skip atelectasis efficientnet_b0 F7
+skip cardiomegaly convnext_tiny RAW
+skip cardiomegaly convnext_tiny E1
+skip cardiomegaly convnext_tiny F1
+skip airspace_opacity convnext_tiny RAW
+skip airspace_opacity convnext_tiny E2
+skip airspace_opacity convnext_tiny E3
+skip airspace_opacity convnext_tiny F2
+skip airspace_opacity convnext_tiny F3
+skip effusion convnext_tiny RAW
+skip effusion convnext_tiny E4
+skip effusion convnext_tiny F4
+skip nodule_mass convnext_tiny RAW
+skip nodule_mass convnext_tiny E5
+skip nodule_mass convnext_tiny F5
+skip emphysema convnext_tiny RAW
+skip emphysema convnext_tiny E6
+skip emphysema convnext_tiny F6
+skip atelectasis convnext_tiny RAW
+skip atelectasis convnext_tiny E7
+skip atelectasis convnext_tiny F7

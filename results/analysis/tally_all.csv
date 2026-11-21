@@ -1,0 +1,295 @@
+branch,phase,kind,version,data,model,label,delta
+E1,P2 NIH partial FT,replacement,E1,NIH test,convnext_tiny,Cardiomegaly,-1.0091368274793955
+E2,P2 NIH partial FT,replacement,E2,NIH test,convnext_tiny,Consolidation,-0.9702286018075434
+E2,P2 NIH partial FT,replacement,E2,NIH test,convnext_tiny,Pneumonia,-0.443539059291187
+E2,P2 NIH partial FT,replacement,E2,NIH test,convnext_tiny,Infiltration,-0.38511781524205313
+E2,P2 NIH partial FT,replacement,E2,NIH test,convnext_tiny,Edema,-0.9269196629709597
+E3,P2 NIH partial FT,replacement,E3,NIH test,convnext_tiny,Consolidation,-0.06171821053853055
+E3,P2 NIH partial FT,replacement,E3,NIH test,convnext_tiny,Pneumonia,-0.8838520938474037
+E4,P2 NIH partial FT,replacement,E4,NIH test,convnext_tiny,Effusion,-0.9802659993018548
+E4,P2 NIH partial FT,replacement,E4,NIH test,convnext_tiny,Pleural_Thickening,-2.2296617815081965
+E5,P2 NIH partial FT,replacement,E5,NIH test,convnext_tiny,Mass,-0.4597832722832762
+E5,P2 NIH partial FT,replacement,E5,NIH test,convnext_tiny,Nodule,-2.682372185176629
+E6,P2 NIH partial FT,replacement,E6,NIH test,convnext_tiny,Emphysema,0.09774380943400329
+E7,P2 NIH partial FT,replacement,E7,NIH test,convnext_tiny,Atelectasis,-2.342541065759729
+E7,P2 NIH partial FT,replacement,E7,NIH test,convnext_tiny,Pneumothorax,-1.6210609750527905
+E1,P2 NIH partial FT,replacement,E1,NIH test,densenet121,Cardiomegaly,-0.769042412646348
+E2,P2 NIH partial FT,replacement,E2,NIH test,densenet121,Consolidation,0.24549793152334187
+E2,P2 NIH partial FT,replacement,E2,NIH test,densenet121,Pneumonia,0.04406277686767046
+E2,P2 NIH partial FT,replacement,E2,NIH test,densenet121,Infiltration,-0.8571182096026697
+E2,P2 NIH partial FT,replacement,E2,NIH test,densenet121,Edema,-0.08053012170824436
+E3,P2 NIH partial FT,replacement,E3,NIH test,densenet121,Consolidation,-0.6261190244856274
+E3,P2 NIH partial FT,replacement,E3,NIH test,densenet121,Pneumonia,-0.040049916831486065
+E4,P2 NIH partial FT,replacement,E4,NIH test,densenet121,Effusion,-0.6295740816338546
+E4,P2 NIH partial FT,replacement,E4,NIH test,densenet121,Pleural_Thickening,-1.684930860782874
+E5,P2 NIH partial FT,replacement,E5,NIH test,densenet121,Mass,-1.7594451488682328
+E5,P2 NIH partial FT,replacement,E5,NIH test,densenet121,Nodule,-2.903740321745829
+E6,P2 NIH partial FT,replacement,E6,NIH test,densenet121,Emphysema,-0.843246172199752
+E7,P2 NIH partial FT,replacement,E7,NIH test,densenet121,Atelectasis,-2.060941293891194
+E7,P2 NIH partial FT,replacement,E7,NIH test,densenet121,Pneumothorax,-1.300399408916053
+E1,P2 NIH partial FT,replacement,E1,NIH test,efficientnet_b0,Cardiomegaly,-0.08669878365450412
+E2,P2 NIH partial FT,replacement,E2,NIH test,efficientnet_b0,Consolidation,-1.9878916203780128
+E2,P2 NIH partial FT,replacement,E2,NIH test,efficientnet_b0,Pneumonia,-0.5592038485688233
+E2,P2 NIH partial FT,replacement,E2,NIH test,efficientnet_b0,Infiltration,-0.581604924578516
+E2,P2 NIH partial FT,replacement,E2,NIH test,efficientnet_b0,Edema,-1.3166225846576451
+E3,P2 NIH partial FT,replacement,E3,NIH test,efficientnet_b0,Consolidation,-0.6646165221482869
+E3,P2 NIH partial FT,replacement,E3,NIH test,efficientnet_b0,Pneumonia,-0.09410550202452184
+E4,P2 NIH partial FT,replacement,E4,NIH test,efficientnet_b0,Effusion,-2.2303177674044328
+E4,P2 NIH partial FT,replacement,E4,NIH test,efficientnet_b0,Pleural_Thickening,-1.7009814437004889
+E5,P2 NIH partial FT,replacement,E5,NIH test,efficientnet_b0,Mass,-0.16818117779656694
+E5,P2 NIH partial FT,replacement,E5,NIH test,efficientnet_b0,Nodule,-1.0697950948925339
+E6,P2 NIH partial FT,replacement,E6,NIH test,efficientnet_b0,Emphysema,-4.88457099748082
+E7,P2 NIH partial FT,replacement,E7,NIH test,efficientnet_b0,Atelectasis,-2.856955143931106
+E7,P2 NIH partial FT,replacement,E7,NIH test,efficientnet_b0,Pneumothorax,-1.837855596955007
+E1,P2 NIH partial FT,replacement,E1,NIH test,mobilenet_v2,Cardiomegaly,-0.7859123730126094
+E2,P2 NIH partial FT,replacement,E2,NIH test,mobilenet_v2,Consolidation,-2.449403288786245
+E2,P2 NIH partial FT,replacement,E2,NIH test,mobilenet_v2,Pneumonia,-1.3597300840182847
+E2,P2 NIH partial FT,replacement,E2,NIH test,mobilenet_v2,Infiltration,-0.9839760179434109
+E2,P2 NIH partial FT,replacement,E2,NIH test,mobilenet_v2,Edema,-1.1310141257018236
+E3,P2 NIH partial FT,replacement,E3,NIH test,mobilenet_v2,Consolidation,-0.6937187971670755
+E3,P2 NIH partial FT,replacement,E3,NIH test,mobilenet_v2,Pneumonia,0.9371995272693501
+E4,P2 NIH partial FT,replacement,E4,NIH test,mobilenet_v2,Effusion,-2.8071623388532863
+E4,P2 NIH partial FT,replacement,E4,NIH test,mobilenet_v2,Pleural_Thickening,-2.5251902868870357
+E5,P2 NIH partial FT,replacement,E5,NIH test,mobilenet_v2,Mass,-2.173514252841169
+E5,P2 NIH partial FT,replacement,E5,NIH test,mobilenet_v2,Nodule,-0.859895246243747
+E6,P2 NIH partial FT,replacement,E6,NIH test,mobilenet_v2,Emphysema,-1.2777795240939138
+E7,P2 NIH partial FT,replacement,E7,NIH test,mobilenet_v2,Atelectasis,-1.7929008061483565
+E7,P2 NIH partial FT,replacement,E7,NIH test,mobilenet_v2,Pneumothorax,0.09642682978934225
+E1,P2 NIH partial FT,replacement,E1,NIH test,resnet50,Cardiomegaly,-0.038580246913588745
+E2,P2 NIH partial FT,replacement,E2,NIH test,resnet50,Consolidation,-2.104224336529237
+E2,P2 NIH partial FT,replacement,E2,NIH test,resnet50,Pneumonia,1.2039366943790153
+E2,P2 NIH partial FT,replacement,E2,NIH test,resnet50,Infiltration,-0.09204315784285821
+E2,P2 NIH partial FT,replacement,E2,NIH test,resnet50,Edema,-0.36335849525428454
+E3,P2 NIH partial FT,replacement,E3,NIH test,resnet50,Consolidation,0.24099128001124903
+E3,P2 NIH partial FT,replacement,E3,NIH test,resnet50,Pneumonia,-0.7232590088707802
+E4,P2 NIH partial FT,replacement,E4,NIH test,resnet50,Effusion,-1.2065665619471977
+E4,P2 NIH partial FT,replacement,E4,NIH test,resnet50,Pleural_Thickening,-2.093498068605193
+E5,P2 NIH partial FT,replacement,E5,NIH test,resnet50,Mass,-0.6540868319714566
+E5,P2 NIH partial FT,replacement,E5,NIH test,resnet50,Nodule,-2.8276120157477713
+E6,P2 NIH partial FT,replacement,E6,NIH test,resnet50,Emphysema,-1.1997191923637018
+E7,P2 NIH partial FT,replacement,E7,NIH test,resnet50,Atelectasis,-4.741695637405174
+E7,P2 NIH partial FT,replacement,E7,NIH test,resnet50,Pneumothorax,-1.3063662333720916
+E3,P2 NIH partial FT (E3 v1),replacement,E3,NIH test,convnext_tiny,Consolidation,-0.6051898293277458
+E3,P2 NIH partial FT (E3 v1),replacement,E3,NIH test,convnext_tiny,Pneumonia,-0.4339396686164343
+E3,P2 NIH partial FT (E3 v1),replacement,E3,NIH test,densenet121,Consolidation,-0.16835016835017313
+E3,P2 NIH partial FT (E3 v1),replacement,E3,NIH test,densenet121,Pneumonia,-0.06396970998823193
+E3,P2 NIH partial FT (E3 v1),replacement,E3,NIH test,efficientnet_b0,Consolidation,0.11129137717160731
+E3,P2 NIH partial FT (E3 v1),replacement,E3,NIH test,efficientnet_b0,Pneumonia,-0.16885485563933322
+E3,P2 NIH partial FT (E3 v1),replacement,E3,NIH test,mobilenet_v2,Consolidation,-0.5317848784273438
+E3,P2 NIH partial FT (E3 v1),replacement,E3,NIH test,mobilenet_v2,Pneumonia,0.26555691415783844
+E3,P2 NIH partial FT (E3 v1),replacement,E3,NIH test,resnet50,Consolidation,-0.5926628658026178
+E3,P2 NIH partial FT (E3 v1),replacement,E3,NIH test,resnet50,Pneumonia,0.528438588291591
+E2,P2 NIH full FT,replacement,E2,NIH test,convnext_tiny,Consolidation,-1.6796824873049787
+E2,P2 NIH full FT,replacement,E2,NIH test,convnext_tiny,Pneumonia,-0.2714581789168946
+E2,P2 NIH full FT,replacement,E2,NIH test,convnext_tiny,Infiltration,-0.5802955240067131
+E2,P2 NIH full FT,replacement,E2,NIH test,convnext_tiny,Edema,-0.47180472792643924
+E3,P2 NIH full FT,replacement,E3,NIH test,convnext_tiny,Consolidation,-0.17950222124452075
+E3,P2 NIH full FT,replacement,E3,NIH test,convnext_tiny,Pneumonia,-0.4986175303757556
+E2,P2 NIH full FT,replacement,E2,NIH test,densenet121,Consolidation,-0.36901073652435556
+E2,P2 NIH full FT,replacement,E2,NIH test,densenet121,Pneumonia,0.04020728389175776
+E2,P2 NIH full FT,replacement,E2,NIH test,densenet121,Infiltration,-0.9861326777087731
+E2,P2 NIH full FT,replacement,E2,NIH test,densenet121,Edema,-0.2849239529213121
+E3,P2 NIH full FT,replacement,E3,NIH test,densenet121,Consolidation,-0.030553569573554817
+E3,P2 NIH full FT,replacement,E3,NIH test,densenet121,Pneumonia,0.31984854994121514
+E2,P2 NIH full FT,replacement,E2,NIH test,efficientnet_b0,Consolidation,-1.6792241837613964
+E2,P2 NIH full FT,replacement,E2,NIH test,efficientnet_b0,Pneumonia,0.028011336723021696
+E2,P2 NIH full FT,replacement,E2,NIH test,efficientnet_b0,Infiltration,-0.6027093808538053
+E2,P2 NIH full FT,replacement,E2,NIH test,efficientnet_b0,Edema,-1.1339329684031618
+E3,P2 NIH full FT,replacement,E3,NIH test,efficientnet_b0,Consolidation,0.2485532884807018
+E3,P2 NIH full FT,replacement,E3,NIH test,efficientnet_b0,Pneumonia,-0.17011379212126254
+E2,P2 NIH full FT,replacement,E2,NIH test,mobilenet_v2,Consolidation,-0.7712484799599295
+E2,P2 NIH full FT,replacement,E2,NIH test,mobilenet_v2,Pneumonia,-0.4016007377367736
+E2,P2 NIH full FT,replacement,E2,NIH test,mobilenet_v2,Infiltration,0.266963669525766
+E2,P2 NIH full FT,replacement,E2,NIH test,mobilenet_v2,Edema,-0.674851400969656
+E3,P2 NIH full FT,replacement,E3,NIH test,mobilenet_v2,Consolidation,-0.22403404889793643
+E3,P2 NIH full FT,replacement,E3,NIH test,mobilenet_v2,Pneumonia,1.2369050934996517
+E2,P2 NIH full FT,replacement,E2,NIH test,resnet50,Consolidation,-2.5870471197150025
+E2,P2 NIH full FT,replacement,E2,NIH test,resnet50,Pneumonia,0.6670002848343626
+E2,P2 NIH full FT,replacement,E2,NIH test,resnet50,Infiltration,-0.5105121758848363
+E2,P2 NIH full FT,replacement,E2,NIH test,resnet50,Edema,-0.5640850625605154
+E3,P2 NIH full FT,replacement,E3,NIH test,resnet50,Consolidation,-0.6404792021851957
+E3,P2 NIH full FT,replacement,E3,NIH test,resnet50,Pneumonia,0.8142171696904676
+E1,P2 NIH partial FT,fusion,F1,NIH test,convnext_tiny,Cardiomegaly,-0.07609277481664956
+E2,P2 NIH partial FT,fusion,F2,NIH test,convnext_tiny,Consolidation,-0.012221427829406384
+E2,P2 NIH partial FT,fusion,F2,NIH test,convnext_tiny,Pneumonia,-0.092453147891991
+E2,P2 NIH partial FT,fusion,F2,NIH test,convnext_tiny,Infiltration,-0.24200803509810687
+E2,P2 NIH partial FT,fusion,F2,NIH test,convnext_tiny,Edema,-0.3790004984485229
+E3,P2 NIH partial FT,fusion,F3,NIH test,convnext_tiny,Consolidation,1.002920921251238
+E3,P2 NIH partial FT,fusion,F3,NIH test,convnext_tiny,Pneumonia,-0.45101399465266034
+E4,P2 NIH partial FT,fusion,F4,NIH test,convnext_tiny,Effusion,-0.04281961626525499
+E4,P2 NIH partial FT,fusion,F4,NIH test,convnext_tiny,Pleural_Thickening,-0.4193690219185586
+E5,P2 NIH partial FT,fusion,F5,NIH test,convnext_tiny,Mass,0.8092068188221946
+E5,P2 NIH partial FT,fusion,F5,NIH test,convnext_tiny,Nodule,-0.8527275662935097
+E6,P2 NIH partial FT,fusion,F6,NIH test,convnext_tiny,Emphysema,0.9334309274585117
+E7,P2 NIH partial FT,fusion,F7,NIH test,convnext_tiny,Atelectasis,-0.5284626148170823
+E7,P2 NIH partial FT,fusion,F7,NIH test,convnext_tiny,Pneumothorax,0.26563418504226277
+E1,P2 NIH partial FT,fusion,F1,NIH test,densenet121,Cardiomegaly,-0.2472125415698745
+E2,P2 NIH partial FT,fusion,F2,NIH test,densenet121,Consolidation,-0.5545472877596325
+E2,P2 NIH partial FT,fusion,F2,NIH test,densenet121,Pneumonia,0.38586403171263495
+E2,P2 NIH partial FT,fusion,F2,NIH test,densenet121,Infiltration,0.05445565907524763
+E2,P2 NIH partial FT,fusion,F2,NIH test,densenet121,Edema,0.1727356142218195
+E3,P2 NIH partial FT,fusion,F3,NIH test,densenet121,Consolidation,-0.17087083783998702
+E3,P2 NIH partial FT,fusion,F3,NIH test,densenet121,Pneumonia,-0.3897982082186502
+E4,P2 NIH partial FT,fusion,F4,NIH test,densenet121,Effusion,-0.24567662389142209
+E4,P2 NIH partial FT,fusion,F4,NIH test,densenet121,Pleural_Thickening,-1.0412340235844697
+E5,P2 NIH partial FT,fusion,F5,NIH test,densenet121,Mass,-0.38016870949563186
+E5,P2 NIH partial FT,fusion,F5,NIH test,densenet121,Nodule,-0.5802802789208195
+E6,P2 NIH partial FT,fusion,F6,NIH test,densenet121,Emphysema,-0.07596475235490674
+E7,P2 NIH partial FT,fusion,F7,NIH test,densenet121,Atelectasis,-1.1130494829998838
+E7,P2 NIH partial FT,fusion,F7,NIH test,densenet121,Pneumothorax,-0.5747304247642138
+E1,P2 NIH partial FT,fusion,F1,NIH test,efficientnet_b0,Cardiomegaly,0.2048596874857589
+E2,P2 NIH partial FT,fusion,F2,NIH test,efficientnet_b0,Consolidation,-1.1441547966048904
+E2,P2 NIH partial FT,fusion,F2,NIH test,efficientnet_b0,Pneumonia,0.33039214297742037
+E2,P2 NIH partial FT,fusion,F2,NIH test,efficientnet_b0,Infiltration,0.25086574484868285
+E2,P2 NIH partial FT,fusion,F2,NIH test,efficientnet_b0,Edema,-0.403099661264561
+E3,P2 NIH partial FT,fusion,F3,NIH test,efficientnet_b0,Consolidation,0.5621856801530045
+E3,P2 NIH partial FT,fusion,F3,NIH test,efficientnet_b0,Pneumonia,-0.4643901947732121
+E4,P2 NIH partial FT,fusion,F4,NIH test,efficientnet_b0,Effusion,-0.5607225052211895
+E4,P2 NIH partial FT,fusion,F4,NIH test,efficientnet_b0,Pleural_Thickening,-0.6290154983211615
+E5,P2 NIH partial FT,fusion,F5,NIH test,efficientnet_b0,Mass,-0.728418216398985
+E5,P2 NIH partial FT,fusion,F5,NIH test,efficientnet_b0,Nodule,0.8507658854649991
+E6,P2 NIH partial FT,fusion,F6,NIH test,efficientnet_b0,Emphysema,-0.23956962787001768
+E7,P2 NIH partial FT,fusion,F7,NIH test,efficientnet_b0,Atelectasis,-1.5623230827941037
+E7,P2 NIH partial FT,fusion,F7,NIH test,efficientnet_b0,Pneumothorax,-0.4839020969336416
+E1,P2 NIH partial FT,fusion,F1,NIH test,mobilenet_v2,Cardiomegaly,-0.20450378114890144
+E2,P2 NIH partial FT,fusion,F2,NIH test,mobilenet_v2,Consolidation,-1.2104560425794664
+E2,P2 NIH partial FT,fusion,F2,NIH test,mobilenet_v2,Pneumonia,0.8274360027507699
+E2,P2 NIH partial FT,fusion,F2,NIH test,mobilenet_v2,Infiltration,0.614648033126286
+E2,P2 NIH partial FT,fusion,F2,NIH test,mobilenet_v2,Edema,-0.801933321657966
+E3,P2 NIH partial FT,fusion,F3,NIH test,mobilenet_v2,Consolidation,-0.6963158505808309
+E3,P2 NIH partial FT,fusion,F3,NIH test,mobilenet_v2,Pneumonia,1.6680121550317395
+E4,P2 NIH partial FT,fusion,F4,NIH test,mobilenet_v2,Effusion,-0.5961466782627212
+E4,P2 NIH partial FT,fusion,F4,NIH test,mobilenet_v2,Pleural_Thickening,-0.7270685854339654
+E5,P2 NIH partial FT,fusion,F5,NIH test,mobilenet_v2,Mass,0.5307392927585086
+E5,P2 NIH partial FT,fusion,F5,NIH test,mobilenet_v2,Nodule,-0.9359481029791672
+E6,P2 NIH partial FT,fusion,F6,NIH test,mobilenet_v2,Emphysema,0.2544632098588018
+E7,P2 NIH partial FT,fusion,F7,NIH test,mobilenet_v2,Atelectasis,0.27258354685710806
+E7,P2 NIH partial FT,fusion,F7,NIH test,mobilenet_v2,Pneumothorax,0.3992615870574423
+E1,P2 NIH partial FT,fusion,F1,NIH test,resnet50,Cardiomegaly,-0.16535408409640295
+E2,P2 NIH partial FT,fusion,F2,NIH test,resnet50,Consolidation,-0.9811515029300777
+E2,P2 NIH partial FT,fusion,F2,NIH test,resnet50,Pneumonia,0.74072675255763
+E2,P2 NIH partial FT,fusion,F2,NIH test,resnet50,Infiltration,-0.595777260179442
+E2,P2 NIH partial FT,fusion,F2,NIH test,resnet50,Edema,-0.23874636454399578
+E3,P2 NIH partial FT,fusion,F3,NIH test,resnet50,Consolidation,-0.09547990491729497
+E3,P2 NIH partial FT,fusion,F3,NIH test,resnet50,Pneumonia,0.1418664048078888
+E4,P2 NIH partial FT,fusion,F4,NIH test,resnet50,Effusion,-0.5763268904232066
+E4,P2 NIH partial FT,fusion,F4,NIH test,resnet50,Pleural_Thickening,0.29408319222513635
+E5,P2 NIH partial FT,fusion,F5,NIH test,resnet50,Mass,-0.4211133417864166
+E5,P2 NIH partial FT,fusion,F5,NIH test,resnet50,Nodule,1.1663701510644886
+E6,P2 NIH partial FT,fusion,F6,NIH test,resnet50,Emphysema,0.25461289409989263
+E7,P2 NIH partial FT,fusion,F7,NIH test,resnet50,Atelectasis,-1.2700995419198446
+E7,P2 NIH partial FT,fusion,F7,NIH test,resnet50,Pneumothorax,-0.6106050359998338
+E2,P2 binary indiana,replacement,E2,indiana airspace_opacity,convnext_tiny,airspace_opacity,-0.5909782587703916
+E3,P2 binary indiana,replacement,E3,indiana airspace_opacity,convnext_tiny,airspace_opacity,0.6734759928796796
+E3,P2 binary indiana,fusion,F3,indiana airspace_opacity,convnext_tiny,airspace_opacity,0.2410509803764782
+E2,P2 binary indiana,fusion,F2,indiana airspace_opacity,convnext_tiny,airspace_opacity,0.9450520672048768
+E2,P2 binary indiana,replacement,E2,indiana airspace_opacity,densenet121,airspace_opacity,-0.6632556770468256
+E3,P2 binary indiana,replacement,E3,indiana airspace_opacity,densenet121,airspace_opacity,0.4995827830931554
+E3,P2 binary indiana,fusion,F3,indiana airspace_opacity,densenet121,airspace_opacity,-0.24677797334474727
+E2,P2 binary indiana,fusion,F2,indiana airspace_opacity,densenet121,airspace_opacity,0.6379306440989829
+E2,P2 binary indiana,replacement,E2,indiana airspace_opacity,efficientnet_b0,airspace_opacity,0.4893599699524076
+E3,P2 binary indiana,replacement,E3,indiana airspace_opacity,efficientnet_b0,airspace_opacity,0.41898982896440007
+E3,P2 binary indiana,fusion,F3,indiana airspace_opacity,efficientnet_b0,airspace_opacity,0.24365850280065882
+E2,P2 binary indiana,fusion,F2,indiana airspace_opacity,efficientnet_b0,airspace_opacity,0.24851127151597208
+E7,P2 binary indiana,replacement,E7,indiana atelectasis,convnext_tiny,atelectasis,-1.8096333136485399
+E7,P2 binary indiana,fusion,F7,indiana atelectasis,convnext_tiny,atelectasis,-0.8328506217204157
+E7,P2 binary indiana,replacement,E7,indiana atelectasis,densenet121,atelectasis,-2.3519585231382756
+E7,P2 binary indiana,fusion,F7,indiana atelectasis,densenet121,atelectasis,-1.2420929434262207
+E7,P2 binary indiana,replacement,E7,indiana atelectasis,efficientnet_b0,atelectasis,-0.8267787906339641
+E7,P2 binary indiana,fusion,F7,indiana atelectasis,efficientnet_b0,atelectasis,-0.9154332792655095
+E7,P3 HR 512 indiana,replacement,E7,indiana atelectasis,convnext_tiny,atelectasis,-1.1303220680723869
+E7,P3 HR 512 indiana,fusion,F7,indiana atelectasis,convnext_tiny,atelectasis,-0.2636886838420893
+E7,P3 HR 512 indiana,replacement,E7,indiana atelectasis,densenet121,atelectasis,-2.681499348990002
+E7,P3 HR 512 indiana,fusion,F7,indiana atelectasis,densenet121,atelectasis,-1.463057202970841
+E7,P3 HR 512 indiana,replacement,E7,indiana atelectasis,efficientnet_b0,atelectasis,-1.0747054495454877
+E7,P3 HR 512 indiana,fusion,F7,indiana atelectasis,efficientnet_b0,atelectasis,-0.1258789878028077
+E1,P2 binary indiana,replacement,E1,indiana cardiomegaly,convnext_tiny,cardiomegaly,-0.31810228700100973
+E1,P4 variants indiana,fusion,F1d,indiana cardiomegaly,convnext_tiny,cardiomegaly,0.13774520356970577
+E1,P2 binary indiana,fusion,F1,indiana cardiomegaly,convnext_tiny,cardiomegaly,0.05613922863249021
+E1,P4 variants indiana,replacement,E1d,indiana cardiomegaly,convnext_tiny,cardiomegaly,-0.05604883760723656
+E1,P2 binary indiana,replacement,E1,indiana cardiomegaly,densenet121,cardiomegaly,0.1359002634237605
+E1,P4 variants indiana,fusion,F1d,indiana cardiomegaly,densenet121,cardiomegaly,-0.010749953838318227
+E1,P2 binary indiana,fusion,F1,indiana cardiomegaly,densenet121,cardiomegaly,-0.2678038809125427
+E1,P4 variants indiana,replacement,E1d,indiana cardiomegaly,densenet121,cardiomegaly,-0.04655220026498208
+E1,P2 binary indiana,replacement,E1,indiana cardiomegaly,efficientnet_b0,cardiomegaly,-0.871673077263968
+E1,P4 variants indiana,fusion,F1d,indiana cardiomegaly,efficientnet_b0,cardiomegaly,-0.3381818691626126
+E1,P2 binary indiana,fusion,F1,indiana cardiomegaly,efficientnet_b0,cardiomegaly,-0.7072239920029477
+E1,P4 variants indiana,replacement,E1d,indiana cardiomegaly,efficientnet_b0,cardiomegaly,-0.20995641461057923
+E4,P2 binary indiana,replacement,E4,indiana effusion,convnext_tiny,effusion,-0.6771225618782961
+E4,P2 binary indiana,fusion,F4,indiana effusion,convnext_tiny,effusion,-0.4637134666366727
+E4,P4 variants indiana,fusion,F4b,indiana effusion,convnext_tiny,effusion,0.1696048507000003
+E4,P4 variants indiana,replacement,E4b,indiana effusion,convnext_tiny,effusion,-0.9994239141240313
+E4,P2 binary indiana,replacement,E4,indiana effusion,densenet121,effusion,0.11485702156915911
+E4,P2 binary indiana,fusion,F4,indiana effusion,densenet121,effusion,0.27181171603414267
+E4,P4 variants indiana,fusion,F4b,indiana effusion,densenet121,effusion,0.05062669289795929
+E4,P4 variants indiana,replacement,E4b,indiana effusion,densenet121,effusion,0.5088244675195752
+E4,P2 binary indiana,replacement,E4,indiana effusion,efficientnet_b0,effusion,-1.650110528141302
+E4,P2 binary indiana,fusion,F4,indiana effusion,efficientnet_b0,effusion,-0.6585928817011144
+E4,P4 variants indiana,fusion,F4b,indiana effusion,efficientnet_b0,effusion,-0.2923574249028449
+E4,P4 variants indiana,replacement,E4b,indiana effusion,efficientnet_b0,effusion,-0.6958966091695884
+E6,P2 binary indiana,replacement,E6,indiana emphysema,convnext_tiny,emphysema,0.5545286683120265
+E6,P2 binary indiana,fusion,F6,indiana emphysema,convnext_tiny,emphysema,1.2995063183360078
+E6,P2 binary indiana,replacement,E6,indiana emphysema,densenet121,emphysema,0.2308219531552802
+E6,P2 binary indiana,fusion,F6,indiana emphysema,densenet121,emphysema,1.5089424077035618
+E6,P2 binary indiana,replacement,E6,indiana emphysema,efficientnet_b0,emphysema,-1.0236932119642606
+E6,P2 binary indiana,fusion,F6,indiana emphysema,efficientnet_b0,emphysema,-0.5804107241657586
+E5,P2 binary indiana,fusion,F5,indiana nodule_mass,convnext_tiny,nodule_mass,-0.1785220199291615
+E5,P4 variants indiana,fusion,F5c,indiana nodule_mass,convnext_tiny,nodule_mass,-0.06747894103490415
+E5,P4 variants indiana,replacement,E5c,indiana nodule_mass,convnext_tiny,nodule_mass,-0.5382835969491517
+E5,P2 binary indiana,replacement,E5,indiana nodule_mass,convnext_tiny,nodule_mass,-1.1514349531205448
+E5,P2 binary indiana,fusion,F5,indiana nodule_mass,densenet121,nodule_mass,-0.33545892527855337
+E5,P4 variants indiana,fusion,F5c,indiana nodule_mass,densenet121,nodule_mass,-0.54230925728731
+E5,P4 variants indiana,replacement,E5c,indiana nodule_mass,densenet121,nodule_mass,-2.7424367365313507
+E5,P2 binary indiana,replacement,E5,indiana nodule_mass,densenet121,nodule_mass,-3.961124890701162
+E5,P2 binary indiana,fusion,F5,indiana nodule_mass,efficientnet_b0,nodule_mass,0.09022110831189423
+E5,P4 variants indiana,fusion,F5c,indiana nodule_mass,efficientnet_b0,nodule_mass,0.6927787012267372
+E5,P4 variants indiana,replacement,E5c,indiana nodule_mass,efficientnet_b0,nodule_mass,-0.6976084114657888
+E5,P2 binary indiana,replacement,E5,indiana nodule_mass,efficientnet_b0,nodule_mass,-3.8399451557887487
+E5,P3 HR 512 indiana,fusion,F5,indiana nodule_mass,convnext_tiny,nodule_mass,0.5938439861828848
+E5,P3 HR 512 indiana,replacement,E5,indiana nodule_mass,convnext_tiny,nodule_mass,-9.028169666432929
+E5,P3 HR 512 indiana,fusion,F5,indiana nodule_mass,densenet121,nodule_mass,-1.88027166714283
+E5,P3 HR 512 indiana,replacement,E5,indiana nodule_mass,densenet121,nodule_mass,-7.886065587962832
+E5,P3 HR 512 indiana,fusion,F5,indiana nodule_mass,efficientnet_b0,nodule_mass,-0.3860246820594049
+E5,P3 HR 512 indiana,replacement,E5,indiana nodule_mass,efficientnet_b0,nodule_mass,-7.166393960643747
+E5,P2 binary jsrt,fusion,F5,jsrt nodule,convnext_tiny,nodule,-4.664025655536685
+E5,P4 variants jsrt,fusion,F5c,jsrt nodule,convnext_tiny,nodule,-3.9460479154876382
+E5,P4 variants jsrt,replacement,E5c,jsrt nodule,convnext_tiny,nodule,-4.964346349745319
+E5,P2 binary jsrt,replacement,E5,jsrt nodule,convnext_tiny,nodule,-5.584229390681006
+E5,P2 binary jsrt,fusion,F5,jsrt nodule,densenet121,nodule,-0.5942275042444933
+E5,P4 variants jsrt,fusion,F5c,jsrt nodule,densenet121,nodule,2.79173740803621
+E5,P4 variants jsrt,replacement,E5c,jsrt nodule,densenet121,nodule,2.4057724957555093
+E5,P2 binary jsrt,replacement,E5,jsrt nodule,densenet121,nodule,-3.159969817015673
+E5,P2 binary jsrt,fusion,F5,jsrt nodule,efficientnet_b0,nodule,1.387285417845685
+E5,P4 variants jsrt,fusion,F5c,jsrt nodule,efficientnet_b0,nodule,-1.7049613280513132
+E5,P4 variants jsrt,replacement,E5c,jsrt nodule,efficientnet_b0,nodule,-0.7866440294284183
+E5,P2 binary jsrt,replacement,E5,jsrt nodule,efficientnet_b0,nodule,1.8570081116770498
+E5,P3 HR 512 jsrt,fusion,F5,jsrt nodule,convnext_tiny,nodule,-0.5770609318996311
+E5,P3 HR 512 jsrt,replacement,E5,jsrt nodule,convnext_tiny,nodule,-4.986983588002259
+E5,P3 HR 512 jsrt,fusion,F5,jsrt nodule,densenet121,nodule,-5.882663648368225
+E5,P3 HR 512 jsrt,replacement,E5,jsrt nodule,densenet121,nodule,-3.5751744953782305
+E5,P3 HR 512 jsrt,fusion,F5,jsrt nodule,efficientnet_b0,nodule,2.908696472363703
+E5,P3 HR 512 jsrt,replacement,E5,jsrt nodule,efficientnet_b0,nodule,2.80890398038105
+E1,P4 variants nihval,replacement,E1b,nihval cardiomegaly,efficientnet_b0,cardiomegaly,-3.6382268170426113
+E1,P4 variants nihval,fusion,F1c,nihval cardiomegaly,efficientnet_b0,cardiomegaly,-2.4767825814536293
+E1,P4 variants nihval,fusion,F1d,nihval cardiomegaly,efficientnet_b0,cardiomegaly,-0.9003634085212986
+E1,P4 variants nihval,replacement,E1a,nihval cardiomegaly,efficientnet_b0,cardiomegaly,-6.103148496240585
+E1,P4 variants nihval,fusion,F1a,nihval cardiomegaly,efficientnet_b0,cardiomegaly,-3.3963408521303307
+E1,P4 variants nihval,replacement,E1c,nihval cardiomegaly,efficientnet_b0,cardiomegaly,-3.7881140350877196
+E1,P4 variants nihval,fusion,F1b,nihval cardiomegaly,efficientnet_b0,cardiomegaly,-0.6055827067669162
+E1,P4 variants nihval,replacement,E1d,nihval cardiomegaly,efficientnet_b0,cardiomegaly,-0.5564661654135161
+E4,P4 variants nihval,fusion,F4d,nihval effusion,efficientnet_b0,effusion,-0.3904598775231527
+E4,P4 variants nihval,fusion,F4b,nihval effusion,efficientnet_b0,effusion,0.034570333355354865
+E4,P4 variants nihval,replacement,E4c,nihval effusion,efficientnet_b0,effusion,-0.706922354449202
+E4,P4 variants nihval,fusion,F4c,nihval effusion,efficientnet_b0,effusion,-0.3001958827464124
+E4,P4 variants nihval,fusion,F4a,nihval effusion,efficientnet_b0,effusion,-0.33512957602902516
+E4,P4 variants nihval,replacement,E4a,nihval effusion,efficientnet_b0,effusion,-0.6661873682481279
+E4,P4 variants nihval,replacement,E4b,nihval effusion,efficientnet_b0,effusion,-0.5086220969664823
+E4,P4 variants nihval,replacement,E4d,nihval effusion,efficientnet_b0,effusion,-0.4775999306449008
+E5,P4 variants nihval,fusion,F5a,nihval nodule_mass,efficientnet_b0,nodule_mass,-0.847387207310113
+E5,P4 variants nihval,replacement,E5a,nihval nodule_mass,efficientnet_b0,nodule_mass,0.12037169236626122
+E5,P4 variants nihval,replacement,E5b,nihval nodule_mass,efficientnet_b0,nodule_mass,-0.34155244622121606
+E5,P4 variants nihval,fusion,F5d,nihval nodule_mass,efficientnet_b0,nodule_mass,-1.1894917190177212
+E5,P4 variants nihval,fusion,F5c,nihval nodule_mass,efficientnet_b0,nodule_mass,-0.32420045688178467
+E5,P4 variants nihval,replacement,E5d,nihval nodule_mass,efficientnet_b0,nodule_mass,-1.8059989529792597
+E5,P4 variants nihval,fusion,F5b,nihval nodule_mass,efficientnet_b0,nodule_mass,-0.18193175328384825
+E5,P4 variants nihval,replacement,E5c,nihval nodule_mass,efficientnet_b0,nodule_mass,-0.3622644203312375

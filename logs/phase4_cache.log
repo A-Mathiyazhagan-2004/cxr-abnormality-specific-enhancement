@@ -1,0 +1,4 @@
+nihval 3114 {'cardiomegaly': 98, 'effusion': 619, 'nodule_mass': 514} normal 2000
+nihval ['RAW', 'E1a', 'E1b', 'E1c', 'E1d', 'E4a', 'E4b', 'E4c', 'E4d', 'E5a', 'E5b', 'E5c', 'E5d']: 3114 images in 217s
+indiana ['E1d', 'E4b', 'E5c']: 3818 images in 204s
+jsrt ['E5c']: 247 images in 12s

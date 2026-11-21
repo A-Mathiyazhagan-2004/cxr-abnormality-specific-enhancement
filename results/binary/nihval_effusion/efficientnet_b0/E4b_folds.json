@@ -1,0 +1,44 @@
+{
+  "dataset": "nihval",
+  "task": "effusion",
+  "model": "efficientnet_b0",
+  "size": 256,
+  "condition": "E4b",
+  "n": 2619,
+  "n_pos": 619,
+  "pooled_auc": 0.9267726171243942,
+  "mean_fold_auc": 0.9286579379529636,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.9534198113207547,
+      "test_auc": 0.9489951038458502,
+      "epochs": 8
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.943292191542605,
+      "test_auc": 0.93157690975406,
+      "epochs": 8
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.9301738259919913,
+      "test_auc": 0.9247076612903224,
+      "epochs": 9
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.9274366937410415,
+      "test_auc": 0.9348170731707317,
+      "epochs": 7
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.921782223440212,
+      "test_auc": 0.9031929417038531,
+      "epochs": 8
+    }
+  ],
+  "minutes": 5.000164786974589
+}

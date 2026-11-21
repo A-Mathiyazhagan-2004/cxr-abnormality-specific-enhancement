@@ -1,0 +1,46 @@
+{
+  "model": "densenet121",
+  "condition": "F4",
+  "seed": 1,
+  "channels": [
+    "RAW",
+    "E4",
+    "RAW"
+  ],
+  "best_val_macro_auc": 0.8073707554582777,
+  "test_macro_auc": 0.8095843587015573,
+  "test_macro_ap": 0.48395801538476224,
+  "indiana_macro_auc": 0.8282504609510247,
+  "epochs_run": 10,
+  "minutes": 4.554218610127767,
+  "test_auc": {
+    "Atelectasis": 0.7760097123614541,
+    "Cardiomegaly": 0.9024425140084734,
+    "Consolidation": 0.7340143723991275,
+    "Edema": 0.8915245789008087,
+    "Effusion": 0.8046227436502724,
+    "Emphysema": 0.9237575833778644,
+    "Fibrosis": 0.7648645816962649,
+    "Hernia": 0.8259742736287359,
+    "Infiltration": 0.7523130175983437,
+    "Mass": 0.8144943998309382,
+    "Nodule": 0.7133101553198522,
+    "Pleural_Thickening": 0.772196586931022,
+    "Pneumonia": 0.7718051732847384,
+    "Pneumothorax": 0.8868513288339057
+  },
+  "indiana_auc": {
+    "Atelectasis": 0.803530266030266,
+    "Cardiomegaly": 0.8865895510038582,
+    "Consolidation": 0.9131266490765172,
+    "Edema": 0.9153282092057604,
+    "Effusion": 0.9332773846246899,
+    "Emphysema": 0.8169775635456095,
+    "Hernia": 0.8278100132625995,
+    "Infiltration": 0.7589018860146346,
+    "Nodule": 0.6873830920624593,
+    "Pleural_Thickening": 0.757346919111625,
+    "Pneumonia": 0.8013753468900333,
+    "Pneumothorax": 0.8373586505842442
+  }
+}

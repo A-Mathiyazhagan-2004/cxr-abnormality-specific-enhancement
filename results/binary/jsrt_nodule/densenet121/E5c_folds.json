@@ -1,0 +1,44 @@
+{
+  "dataset": "jsrt",
+  "task": "nodule",
+  "model": "densenet121",
+  "size": 256,
+  "condition": "E5c",
+  "n": 247,
+  "n_pos": 154,
+  "pooled_auc": 0.7606479541963412,
+  "mean_fold_auc": 0.8054555744199208,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.8115384615384615,
+      "test_auc": 0.7606112054329371,
+      "epochs": 15
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.85,
+      "test_auc": 0.8243727598566308,
+      "epochs": 13
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.8571428571428571,
+      "test_auc": 0.8455008488964347,
+      "epochs": 11
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.8809523809523809,
+      "test_auc": 0.7491228070175439,
+      "epochs": 15
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.8571428571428571,
+      "test_auc": 0.8476702508960573,
+      "epochs": 17
+    }
+  ],
+  "minutes": 2.823165520032247
+}

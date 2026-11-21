@@ -1,0 +1,43 @@
+{
+  "dataset": "indiana",
+  "task": "emphysema",
+  "model": "densenet121",
+  "condition": "RAW",
+  "n": 1494,
+  "n_pos": 107,
+  "pooled_auc": 0.9313923010060036,
+  "mean_fold_auc": 0.9485659575860339,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.9797297297297297,
+      "test_auc": 0.9567607482769939,
+      "epochs": 11
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.9953667953667954,
+      "test_auc": 0.957663275352806,
+      "epochs": 8
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.9833333333333334,
+      "test_auc": 0.9101575882151423,
+      "epochs": 10
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.9675675675675677,
+      "test_auc": 0.9785885577252484,
+      "epochs": 8
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.9527927927927928,
+      "test_auc": 0.9396596183599792,
+      "epochs": 8
+    }
+  ],
+  "minutes": 7.002926373481751
+}

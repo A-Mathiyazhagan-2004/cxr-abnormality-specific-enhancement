@@ -1,0 +1,93 @@
+tb_tb densenet121 RAW: pooled AUC 0.9698 (folds 0.9758) 4.7 min
+tb_tb densenet121 E1: pooled AUC 0.9491 (folds 0.9578) 3.6 min
+tb_tb densenet121 E2: pooled AUC 0.9445 (folds 0.9554) 3.7 min
+skip tb densenet121 RAW
+skip tb densenet121 E1
+skip tb densenet121 E2
+tb_tb densenet121 E3: pooled AUC 0.9673 (folds 0.9761) 4.9 min
+tb_tb densenet121 E4: pooled AUC 0.9527 (folds 0.9600) 4.3 min
+tb_tb densenet121 E5: pooled AUC 0.9502 (folds 0.9578) 3.0 min
+tb_tb densenet121 E6: pooled AUC 0.9531 (folds 0.9636) 3.0 min
+tb_tb densenet121 E7: pooled AUC 0.9491 (folds 0.9560) 3.9 min
+tb_tb densenet121 F1: pooled AUC 0.9684 (folds 0.9715) 3.9 min
+tb_tb densenet121 F2: pooled AUC 0.9613 (folds 0.9667) 3.1 min
+tb_tb densenet121 F3: pooled AUC 0.9692 (folds 0.9771) 3.7 min
+tb_tb densenet121 F4: pooled AUC 0.9697 (folds 0.9715) 3.8 min
+tb_tb densenet121 F5: pooled AUC 0.9619 (folds 0.9665) 2.9 min
+tb_tb densenet121 F6: pooled AUC 0.9656 (folds 0.9697) 3.8 min
+tb_tb densenet121 F7: pooled AUC 0.9568 (folds 0.9664) 4.6 min
+tb_tb efficientnet_b0 RAW: pooled AUC 0.9682 (folds 0.9737) 5.4 min
+tb_tb efficientnet_b0 E1: pooled AUC 0.9587 (folds 0.9619) 2.9 min
+tb_tb efficientnet_b0 E2: pooled AUC 0.9548 (folds 0.9607) 2.6 min
+tb_tb efficientnet_b0 E3: pooled AUC 0.9655 (folds 0.9702) 2.2 min
+tb_tb efficientnet_b0 E4: pooled AUC 0.9541 (folds 0.9632) 2.1 min
+tb_tb efficientnet_b0 E5: pooled AUC 0.9567 (folds 0.9616) 2.4 min
+tb_tb efficientnet_b0 E6: pooled AUC 0.9534 (folds 0.9597) 2.5 min
+tb_tb efficientnet_b0 E7: pooled AUC 0.9523 (folds 0.9562) 2.0 min
+tb_tb efficientnet_b0 F1: pooled AUC 0.9565 (folds 0.9622) 2.2 min
+skip tb efficientnet_b0 F2
+tb_tb efficientnet_b0 F3: pooled AUC 0.9582 (folds 0.9648) 2.2 min
+tb_tb efficientnet_b0 F4: pooled AUC 0.9562 (folds 0.9666) 2.1 min
+tb_tb efficientnet_b0 F5: pooled AUC 0.9654 (folds 0.9715) 2.5 min
+tb_tb efficientnet_b0 F6: pooled AUC 0.9593 (folds 0.9659) 2.1 min
+tb_tb efficientnet_b0 F7: pooled AUC 0.9582 (folds 0.9613) 1.8 min
+tb_tb convnext_tiny RAW: pooled AUC 0.9667 (folds 0.9733) 5.2 min
+tb_tb convnext_tiny E1: pooled AUC 0.9541 (folds 0.9636) 3.5 min
+tb_tb convnext_tiny E2: pooled AUC 0.9378 (folds 0.9521) 4.4 min
+tb_tb convnext_tiny E3: pooled AUC 0.9620 (folds 0.9703) 3.5 min
+tb_tb convnext_tiny E4: pooled AUC 0.9520 (folds 0.9604) 4.0 min
+tb_tb convnext_tiny E5: pooled AUC 0.9551 (folds 0.9581) 3.4 min
+tb_tb convnext_tiny E6: pooled AUC 0.9596 (folds 0.9665) 4.5 min
+tb_tb convnext_tiny E7: pooled AUC 0.9478 (folds 0.9509) 4.3 min
+tb_tb convnext_tiny F1: pooled AUC 0.9697 (folds 0.9700) 3.1 min
+tb_tb convnext_tiny F2: pooled AUC 0.9570 (folds 0.9628) 4.0 min
+tb_tb convnext_tiny F3: pooled AUC 0.9549 (folds 0.9680) 3.4 min
+tb_tb convnext_tiny F4: pooled AUC 0.9569 (folds 0.9660) 3.7 min
+tb_tb convnext_tiny F5: pooled AUC 0.9595 (folds 0.9677) 3.4 min
+tb_tb convnext_tiny F6: pooled AUC 0.9596 (folds 0.9692) 5.3 min
+tb_tb convnext_tiny F7: pooled AUC 0.9587 (folds 0.9668) 5.7 min
+skip tb densenet121 RAW
+skip tb densenet121 E1
+skip tb densenet121 E2
+skip tb densenet121 E3
+skip tb densenet121 E4
+skip tb densenet121 E5
+skip tb densenet121 E6
+skip tb densenet121 E7
+skip tb densenet121 F1
+skip tb densenet121 F2
+skip tb densenet121 F3
+skip tb densenet121 F4
+skip tb densenet121 F5
+skip tb densenet121 F6
+skip tb densenet121 F7
+skip tb efficientnet_b0 RAW
+skip tb efficientnet_b0 E1
+skip tb efficientnet_b0 E2
+skip tb efficientnet_b0 E3
+skip tb efficientnet_b0 E4
+skip tb efficientnet_b0 E5
+skip tb efficientnet_b0 E6
+skip tb efficientnet_b0 E7
+skip tb efficientnet_b0 F1
+skip tb efficientnet_b0 F2
+skip tb efficientnet_b0 F3
+skip tb efficientnet_b0 F4
+skip tb efficientnet_b0 F5
+skip tb efficientnet_b0 F6
+skip tb efficientnet_b0 F7
+skip tb convnext_tiny RAW
+skip tb convnext_tiny E1
+skip tb convnext_tiny E2
+skip tb convnext_tiny E3
+skip tb convnext_tiny E4
+skip tb convnext_tiny E5
+skip tb convnext_tiny E6
+skip tb convnext_tiny E7
+skip tb convnext_tiny F1
+skip tb convnext_tiny F2
+skip tb convnext_tiny F3
+skip tb convnext_tiny F4
+skip tb convnext_tiny F5
+skip tb convnext_tiny F6
+skip tb convnext_tiny F7

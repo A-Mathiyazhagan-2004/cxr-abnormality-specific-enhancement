@@ -1,0 +1,44 @@
+{
+  "dataset": "indiana",
+  "task": "atelectasis",
+  "model": "convnext_tiny",
+  "size": 512,
+  "condition": "E7",
+  "n": 1695,
+  "n_pos": 308,
+  "pooled_auc": 0.8709550183054149,
+  "mean_fold_auc": 0.9094288840500908,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.924390243902439,
+      "test_auc": 0.8761056728387782,
+      "epochs": 8
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.9297956493078445,
+      "test_auc": 0.8862815884476534,
+      "epochs": 9
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.9115359261700726,
+      "test_auc": 0.9296028880866427,
+      "epochs": 8
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.943309162821358,
+      "test_auc": 0.943490159543496,
+      "epochs": 9
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.9373764007910349,
+      "test_auc": 0.9116641113338837,
+      "epochs": 14
+    }
+  ],
+  "minutes": 28.680404074986775
+}

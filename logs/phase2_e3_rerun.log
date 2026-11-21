@@ -1,0 +1,60 @@
+resnet50 E3_s0: val 0.8102 test macroAUC 0.8044 (11 ep, 3.6 min)
+resnet50 E3_s1: val 0.8117 test macroAUC 0.8065 (12 ep, 3.2 min)
+resnet50 E3_s2: val 0.8117 test macroAUC 0.8093 (9 ep, 2.4 min)
+resnet50 E3_s0: val 0.8114 test macroAUC 0.8039 (11 ep, 5.0 min)
+resnet50 E3_s1: val 0.8114 test macroAUC 0.8102 (9 ep, 3.5 min)
+resnet50 E3_s2: val 0.8122 test macroAUC 0.8116 (9 ep, 3.5 min)
+densenet121 E3_s0: val 0.8082 test macroAUC 0.8136 (10 ep, 4.5 min)
+densenet121 E3_s1: val 0.8066 test macroAUC 0.8109 (10 ep, 2.7 min)
+densenet121 E3_s2: val 0.8071 test macroAUC 0.8103 (10 ep, 2.7 min)
+densenet121 E3_s0: val 0.8137 test macroAUC 0.8147 (10 ep, 6.3 min)
+densenet121 E3_s1: val 0.8121 test macroAUC 0.8139 (9 ep, 4.0 min)
+densenet121 E3_s2: val 0.8130 test macroAUC 0.8103 (10 ep, 4.5 min)
+efficientnet_b0 E3_s0: val 0.8081 test macroAUC 0.8128 (13 ep, 3.6 min)
+efficientnet_b0 E3_s1: val 0.8074 test macroAUC 0.8083 (15 ep, 2.0 min)
+efficientnet_b0 E3_s2: val 0.8091 test macroAUC 0.8076 (16 ep, 2.1 min)
+efficientnet_b0 E3_s0: val 0.8089 test macroAUC 0.8139 (13 ep, 5.7 min)
+efficientnet_b0 E3_s1: val 0.8087 test macroAUC 0.8103 (15 ep, 3.9 min)
+efficientnet_b0 E3_s2: val 0.8057 test macroAUC 0.8135 (11 ep, 2.8 min)
+mobilenet_v2 E3_s0: val 0.7960 test macroAUC 0.7989 (15 ep, 2.6 min)
+mobilenet_v2 E3_s1: val 0.7985 test macroAUC 0.8004 (12 ep, 1.2 min)
+mobilenet_v2 E3_s2: val 0.7968 test macroAUC 0.7985 (11 ep, 1.1 min)
+mobilenet_v2 E3_s0: val 0.8012 test macroAUC 0.8010 (15 ep, 3.9 min)
+mobilenet_v2 E3_s1: val 0.8035 test macroAUC 0.8049 (13 ep, 2.3 min)
+mobilenet_v2 E3_s2: val 0.8003 test macroAUC 0.8023 (11 ep, 2.1 min)
+convnext_tiny E3_s0: val 0.8122 test macroAUC 0.8093 (9 ep, 4.1 min)
+convnext_tiny E3_s1: val 0.8114 test macroAUC 0.8084 (9 ep, 3.4 min)
+convnext_tiny E3_s2: val 0.8126 test macroAUC 0.8091 (9 ep, 3.4 min)
+convnext_tiny E3_s0: val 0.8134 test macroAUC 0.8152 (8 ep, 5.1 min)
+convnext_tiny E3_s1: val 0.8112 test macroAUC 0.8130 (8 ep, 4.2 min)
+convnext_tiny E3_s2: val 0.8146 test macroAUC 0.8150 (9 ep, 4.7 min)
+skip resnet50 E3_s0
+skip resnet50 E3_s1
+skip resnet50 E3_s2
+skip resnet50 E3_s0
+skip resnet50 E3_s1
+skip resnet50 E3_s2
+skip densenet121 E3_s0
+skip densenet121 E3_s1
+skip densenet121 E3_s2
+skip densenet121 E3_s0
+skip densenet121 E3_s1
+skip densenet121 E3_s2
+skip efficientnet_b0 E3_s0
+skip efficientnet_b0 E3_s1
+skip efficientnet_b0 E3_s2
+skip efficientnet_b0 E3_s0
+skip efficientnet_b0 E3_s1
+skip efficientnet_b0 E3_s2
+skip mobilenet_v2 E3_s0
+skip mobilenet_v2 E3_s1
+skip mobilenet_v2 E3_s2
+skip mobilenet_v2 E3_s0
+skip mobilenet_v2 E3_s1
+skip mobilenet_v2 E3_s2
+skip convnext_tiny E3_s0
+skip convnext_tiny E3_s1
+skip convnext_tiny E3_s2
+skip convnext_tiny E3_s0
+skip convnext_tiny E3_s1
+skip convnext_tiny E3_s2

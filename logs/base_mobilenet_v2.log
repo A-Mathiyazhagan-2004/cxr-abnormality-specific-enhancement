@@ -1,0 +1,88 @@
+ep0 it0/1875 loss 0.6774 1 img/s
+ep0 it200/1875 loss 0.4905 108 img/s
+ep0 it400/1875 loss 0.3195 174 img/s
+ep0 it600/1875 loss 0.2540 222 img/s
+ep0 it800/1875 loss 0.2205 256 img/s
+ep0 it1000/1875 loss 0.2009 280 img/s
+ep0 it1200/1875 loss 0.1866 300 img/s
+ep0 it1400/1875 loss 0.1768 316 img/s
+ep0 it1600/1875 loss 0.1692 326 img/s
+ep0 it1800/1875 loss 0.1632 338 img/s
+== mobilenet_v2 epoch 0: val macro AUROC 0.7849 (3.5 min)
+ep1 it0/1875 loss 0.1003 214 img/s
+ep1 it200/1875 loss 0.1118 303 img/s
+ep1 it400/1875 loss 0.1119 372 img/s
+ep1 it600/1875 loss 0.1121 395 img/s
+ep1 it800/1875 loss 0.1120 412 img/s
+ep1 it1000/1875 loss 0.1121 418 img/s
+ep1 it1200/1875 loss 0.1120 426 img/s
+ep1 it1400/1875 loss 0.1122 430 img/s
+ep1 it1600/1875 loss 0.1120 432 img/s
+ep1 it1800/1875 loss 0.1119 434 img/s
+== mobilenet_v2 epoch 1: val macro AUROC 0.8130 (2.4 min)
+ep2 it0/1875 loss 0.0858 356 img/s
+ep2 it200/1875 loss 0.1083 475 img/s
+ep2 it400/1875 loss 0.1087 466 img/s
+ep2 it600/1875 loss 0.1075 459 img/s
+ep2 it800/1875 loss 0.1070 460 img/s
+ep2 it1000/1875 loss 0.1074 456 img/s
+ep2 it1200/1875 loss 0.1076 455 img/s
+ep2 it1400/1875 loss 0.1079 456 img/s
+ep2 it1600/1875 loss 0.1079 459 img/s
+ep2 it1800/1875 loss 0.1079 456 img/s
+== mobilenet_v2 epoch 2: val macro AUROC 0.8083 (2.3 min)
+ep3 it0/1875 loss 0.0878 394 img/s
+ep3 it200/1875 loss 0.1038 463 img/s
+ep3 it400/1875 loss 0.1050 452 img/s
+ep3 it600/1875 loss 0.1049 457 img/s
+ep3 it800/1875 loss 0.1049 459 img/s
+ep3 it1000/1875 loss 0.1047 458 img/s
+ep3 it1200/1875 loss 0.1043 459 img/s
+ep3 it1400/1875 loss 0.1044 457 img/s
+ep3 it1600/1875 loss 0.1046 458 img/s
+ep3 it1800/1875 loss 0.1047 456 img/s
+== mobilenet_v2 epoch 3: val macro AUROC 0.8156 (2.3 min)
+ep4 it0/1875 loss 0.1144 367 img/s
+ep4 it200/1875 loss 0.1015 456 img/s
+ep4 it400/1875 loss 0.1010 448 img/s
+ep4 it600/1875 loss 0.1009 453 img/s
+ep4 it800/1875 loss 0.1009 398 img/s
+ep4 it1000/1875 loss 0.1013 411 img/s
+ep4 it1200/1875 loss 0.1007 415 img/s
+ep4 it1400/1875 loss 0.1009 421 img/s
+ep4 it1600/1875 loss 0.1010 424 img/s
+ep4 it1800/1875 loss 0.1010 428 img/s
+== mobilenet_v2 epoch 4: val macro AUROC 0.8158 (2.4 min)
+ep5 it0/1875 loss 0.0877 340 img/s
+ep5 it200/1875 loss 0.0972 445 img/s
+ep5 it400/1875 loss 0.0976 455 img/s
+ep5 it600/1875 loss 0.0979 448 img/s
+ep5 it800/1875 loss 0.0976 451 img/s
+ep5 it1000/1875 loss 0.0975 454 img/s
+ep5 it1200/1875 loss 0.0975 452 img/s
+ep5 it1400/1875 loss 0.0977 454 img/s
+ep5 it1600/1875 loss 0.0973 451 img/s
+ep5 it1800/1875 loss 0.0972 452 img/s
+== mobilenet_v2 epoch 5: val macro AUROC 0.8118 (2.3 min)
+ep6 it0/1875 loss 0.0980 410 img/s
+ep6 it200/1875 loss 0.0940 439 img/s
+ep6 it400/1875 loss 0.0940 454 img/s
+ep6 it600/1875 loss 0.0935 447 img/s
+ep6 it800/1875 loss 0.0933 450 img/s
+ep6 it1000/1875 loss 0.0928 448 img/s
+ep6 it1200/1875 loss 0.0936 451 img/s
+ep6 it1400/1875 loss 0.0935 453 img/s
+ep6 it1600/1875 loss 0.0937 451 img/s
+ep6 it1800/1875 loss 0.0938 452 img/s
+== mobilenet_v2 epoch 6: val macro AUROC 0.8100 (2.3 min)
+ep7 it0/1875 loss 0.0941 359 img/s
+ep7 it200/1875 loss 0.0914 470 img/s
+ep7 it400/1875 loss 0.0921 470 img/s
+ep7 it600/1875 loss 0.0918 461 img/s
+ep7 it800/1875 loss 0.0920 464 img/s
+ep7 it1000/1875 loss 0.0919 459 img/s
+ep7 it1200/1875 loss 0.0917 461 img/s
+ep7 it1400/1875 loss 0.0917 459 img/s
+ep7 it1600/1875 loss 0.0918 461 img/s
+ep7 it1800/1875 loss 0.0920 462 img/s
+== mobilenet_v2 epoch 7: val macro AUROC 0.8092 (2.2 min)

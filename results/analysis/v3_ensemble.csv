@@ -1,0 +1,45 @@
+Test set,Pipeline,Target,Model,Δ vs RAW+P ×100,q vs RAW+P,Δ vs RAW alone ×100,q vs RAW alone
+NIH,E1v3,Cardiomegaly,EfficientNet-B0,-0.14,0.871,+0.50,0.458
+NIH,E2v3,Consolidation,EfficientNet-B0,-0.27,0.871,+0.17,0.758
+NIH,E2v3,Pneumonia,EfficientNet-B0,-2.74,0.030,-0.82,0.565
+NIH,E2v3,Infiltration,EfficientNet-B0,-0.65,0.452,-0.50,0.565
+NIH,E2v3,Edema,EfficientNet-B0,+0.20,0.871,+0.64,0.398
+NIH,E3v3,Consolidation,EfficientNet-B0,-0.15,0.871,+0.29,0.705
+NIH,E3v3,Pneumonia,EfficientNet-B0,-1.48,0.393,+0.44,0.738
+NIH,E4v3,Effusion,EfficientNet-B0,-0.01,0.986,+0.52,0.398
+NIH,E4v3,Pleural Thickening,EfficientNet-B0,+0.29,0.871,+1.10,0.381
+NIH,E5v3,Mass,EfficientNet-B0,-0.24,0.871,-0.24,0.738
+NIH,E5v3,Nodule,EfficientNet-B0,-0.80,0.393,+0.30,0.738
+NIH,E6v3,Emphysema,EfficientNet-B0,-0.70,0.610,+0.69,0.503
+NIH,E7v3,Atelectasis,EfficientNet-B0,+0.63,0.481,+0.34,0.694
+NIH,E7v3,Pneumothorax,EfficientNet-B0,+0.45,0.626,+0.92,0.381
+NIH,E1v3,Cardiomegaly,DenseNet-121,-0.91,0.045,+0.52,0.398
+NIH,E2v3,Consolidation,DenseNet-121,-0.73,0.393,-0.55,0.503
+NIH,E2v3,Pneumonia,DenseNet-121,-2.23,0.057,-1.25,0.398
+NIH,E2v3,Infiltration,DenseNet-121,+0.74,0.393,+1.10,0.381
+NIH,E2v3,Edema,DenseNet-121,+0.08,0.871,+0.02,0.900
+NIH,E3v3,Consolidation,DenseNet-121,-0.08,0.974,+0.10,0.865
+NIH,E3v3,Pneumonia,DenseNet-121,+0.05,0.986,+1.02,0.398
+NIH,E4v3,Effusion,DenseNet-121,+1.27,0.029,+1.36,0.014
+NIH,E4v3,Pleural Thickening,DenseNet-121,-1.80,0.024,-1.07,0.300
+NIH,E5v3,Mass,DenseNet-121,-0.01,0.986,-0.26,0.738
+NIH,E5v3,Nodule,DenseNet-121,-0.27,0.871,+0.91,0.398
+NIH,E6v3,Emphysema,DenseNet-121,+0.81,0.329,+1.63,0.014
+NIH,E7v3,Atelectasis,DenseNet-121,-0.26,0.871,+0.19,0.758
+NIH,E7v3,Pneumothorax,DenseNet-121,-0.86,0.361,+0.55,0.503
+Cross-dataset,E1v3,Indiana cardiomegaly,EfficientNet-B0,+0.47,0.224,+1.53,0.000
+Cross-dataset,E1v3,Indiana cardiomegaly,DenseNet-121,+0.10,0.794,+0.30,0.248
+Cross-dataset,E2v3,Indiana airspace opacity,EfficientNet-B0,-0.60,0.497,+0.36,0.488
+Cross-dataset,E2v3,Indiana airspace opacity,DenseNet-121,+1.03,0.307,+1.50,0.054
+Cross-dataset,E3v3,Indiana airspace opacity,EfficientNet-B0,-0.30,0.707,+0.66,0.248
+Cross-dataset,E3v3,Indiana airspace opacity,DenseNet-121,+1.03,0.224,+1.49,0.010
+Cross-dataset,E4v3,Indiana effusion,EfficientNet-B0,-0.51,0.429,-0.23,0.435
+Cross-dataset,E4v3,Indiana effusion,DenseNet-121,+0.06,0.879,+0.28,0.251
+Cross-dataset,E5v3,Indiana nodule mass,EfficientNet-B0,-0.35,0.867,+1.79,0.206
+Cross-dataset,E5v3,Indiana nodule mass,DenseNet-121,+0.18,0.879,+2.89,0.038
+Cross-dataset,E5v3,JSRT nodule,EfficientNet-B0,-0.27,0.879,+1.16,0.435
+Cross-dataset,E5v3,JSRT nodule,DenseNet-121,+1.28,0.622,+1.60,0.367
+Cross-dataset,E6v3,Indiana emphysema,EfficientNet-B0,+0.80,0.641,+1.73,0.167
+Cross-dataset,E6v3,Indiana emphysema,DenseNet-121,+1.01,0.274,+1.63,0.036
+Cross-dataset,E7v3,Indiana atelectasis,EfficientNet-B0,+0.50,0.497,+0.91,0.079
+Cross-dataset,E7v3,Indiana atelectasis,DenseNet-121,-0.27,0.707,+0.51,0.257

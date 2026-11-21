@@ -1,0 +1,21 @@
+subset: 6567 images x 8 conditions in 249s
+ext_indiana: 3818 images x 8 conditions in 148s
+ext_jsrt: 247 images x 8 conditions in 10s
+ext_tb: 800 images x 8 conditions in 29s
+norm RAW {'mean': 0.5071817636489868, 'std': 0.25084611773490906}
+base: 66630 images x 1 conditions in 68s
+norm P {'mean': 0.5904933214187622, 'std': 0.28403303027153015}
+base: 66630 images x 1 conditions in 95s
+norm E1v3 {'mean': 0.6399941444396973, 'std': 0.27813297510147095}
+base: 66630 images x 1 conditions in 294s
+norm E2v3 {'mean': 0.602307140827179, 'std': 0.30918407440185547}
+base: 66630 images x 1 conditions in 128s
+norm E3v3 {'mean': 0.5908898711204529, 'std': 0.2899084687232971}
+base: 66630 images x 1 conditions in 239s
+norm E4v3 {'mean': 0.5922736525535583, 'std': 0.2973211407661438}
+base: 66630 images x 1 conditions in 692s
+norm E5v3 {'mean': 0.5898756384849548, 'std': 0.2952587902545929}
+base: 66630 images x 1 conditions in 235s
+norm E6v3 {'mean': 0.5988272428512573, 'std': 0.29231950640678406}
+base: 66630 images x 1 conditions in 726s
+norm E7v3 {'mean': 0.6004189252853394, 'std': 0.29298269748687744}

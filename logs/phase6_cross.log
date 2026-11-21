@@ -1,0 +1,52 @@
+start Fri Nov 20 18:38:17 UTC 2026
+predicted indiana efficientnet_b0 RAW (3818, 14)
+predicted indiana efficientnet_b0 P (3818, 14)
+predicted indiana efficientnet_b0 E1v3 (3818, 14)
+predicted indiana efficientnet_b0 E2v3 (3818, 14)
+predicted indiana efficientnet_b0 E3v3 (3818, 14)
+predicted indiana efficientnet_b0 E4v3 (3818, 14)
+predicted indiana efficientnet_b0 E5v3 (3818, 14)
+predicted jsrt efficientnet_b0 RAW (247, 14)
+predicted jsrt efficientnet_b0 P (247, 14)
+predicted jsrt efficientnet_b0 E5v3 (247, 14)
+predicted indiana efficientnet_b0 E6v3 (3818, 14)
+predicted indiana efficientnet_b0 E7v3 (3818, 14)
+predicted indiana densenet121 RAW (3818, 14)
+predicted indiana densenet121 P (3818, 14)
+predicted indiana densenet121 E1v3 (3818, 14)
+predicted indiana densenet121 E2v3 (3818, 14)
+predicted indiana densenet121 E3v3 (3818, 14)
+predicted indiana densenet121 E4v3 (3818, 14)
+predicted indiana densenet121 E5v3 (3818, 14)
+predicted jsrt densenet121 RAW (247, 14)
+predicted jsrt densenet121 P (247, 14)
+predicted jsrt densenet121 E5v3 (247, 14)
+predicted indiana densenet121 E6v3 (3818, 14)
+predicted indiana densenet121 E7v3 (3818, 14)
+   pipeline  dataset                   task            model  n_pos  n_neg  auc_raw   auc_p   auc_e  delta_raw  delta_p   p_raw     p_p   q_raw     q_p
+0      E1v3  indiana      task_cardiomegaly  efficientnet_b0    331   1387   0.8911  0.9037  0.9234     3.2357   1.9716  0.0000  0.0000  0.0000  0.0000
+1      E2v3  indiana  task_airspace_opacity  efficientnet_b0    197   1387   0.9256  0.9322  0.9179    -0.7697  -1.4251  0.3686  0.0845  0.6041  0.1931
+2      E3v3  indiana  task_airspace_opacity  efficientnet_b0    197   1387   0.9256  0.9322  0.9187    -0.6895  -1.3450  0.3980  0.0620  0.6041  0.1931
+3      E4v3  indiana          task_effusion  efficientnet_b0    144   1387   0.9718  0.9733  0.9644    -0.7393  -0.8955  0.0848  0.0373  0.2713  0.1650
+4      E5v3  indiana       task_nodule_mass  efficientnet_b0    121   1387   0.8259  0.8381  0.8150    -1.0871  -2.3092  0.5056  0.1069  0.6223  0.2139
+5      E5v3     jsrt                 nodule  efficientnet_b0    154     93   0.7159  0.7282  0.7156    -0.0244  -1.2568  0.9926  0.5863  0.9926  0.7817
+6      E6v3  indiana         task_emphysema  efficientnet_b0    107   1387   0.9425  0.9452  0.9384    -0.4046  -0.6785  0.7056  0.4712  0.7779  0.6853
+7      E7v3  indiana       task_atelectasis  efficientnet_b0    308   1387   0.9084  0.9123  0.9149     0.6497   0.2672  0.3000  0.6687  0.6000  0.7873
+8      E1v3  indiana      task_cardiomegaly      densenet121    331   1387   0.9134  0.9039  0.9077    -0.5718   0.3752  0.1626  0.3399  0.4287  0.5439
+9      E2v3  indiana  task_airspace_opacity      densenet121    197   1387   0.9144  0.9067  0.9061    -0.8213  -0.0564  0.4153  0.9535  0.6041  0.9857
+10     E3v3  indiana  task_airspace_opacity      densenet121    197   1387   0.9144  0.9067  0.9253     1.0965   1.8614  0.1875  0.0412  0.4287  0.1650
+11     E4v3  indiana          task_effusion      densenet121    144   1387   0.9674  0.9671  0.9686     0.1217   0.1472  0.7293  0.6889  0.7779  0.7873
+12     E5v3  indiana       task_nodule_mass      densenet121    121   1387   0.8081  0.8394  0.8568     4.8663   1.7417  0.0021  0.2810  0.0172  0.4995
+13     E5v3     jsrt                 nodule      densenet121    154     93   0.7773  0.7555  0.7560    -2.1331   0.0489  0.4836  0.9857  0.6223  0.9857
+14     E6v3  indiana         task_emphysema      densenet121    107   1387   0.9273  0.9277  0.9422     1.4854   1.4457  0.0666  0.0773  0.2662  0.1931
+15     E7v3  indiana       task_atelectasis      densenet121    308   1387   0.9167  0.9205  0.9052    -1.1539  -1.5340  0.0612  0.0103  0.2662  0.0827
+          all_pos_raw  all_pos_p  any_sig verdict
+pipeline                                         
+E1v3            False       True     True    fail
+E2v3            False      False    False    fail
+E3v3            False      False    False    fail
+E4v3            False      False    False    fail
+E5v3            False      False     True    fail
+E6v3            False      False    False    fail
+E7v3            False      False    False    fail
+done Fri Nov 20 18:40:30 UTC 2026

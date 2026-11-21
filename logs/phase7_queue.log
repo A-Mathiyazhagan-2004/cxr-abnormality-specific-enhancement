@@ -1,0 +1,200 @@
+      set            model pipeline                         target  auc_ens_k  auc_ens_P  auc_raw  p_vs_ensP  p_vs_raw  d_vs_ensP  d_vs_raw  q_vs_ensP  q_vs_raw
+0     NIH  efficientnet_b0     E1v3                   Cardiomegaly     0.8941     0.8955   0.8891     0.8955    0.8891    -0.1352    0.5003     0.9059    0.8916
+1     NIH  efficientnet_b0     E2v3                  Consolidation     0.7403     0.7430   0.7386     0.7430    0.7386    -0.2745    0.1654     0.9059    0.8916
+2     NIH  efficientnet_b0     E2v3                      Pneumonia     0.6179     0.6453   0.6261     0.6453    0.6261    -2.7410   -0.8198     0.9059    0.8916
+3     NIH  efficientnet_b0     E2v3                   Infiltration     0.7158     0.7223   0.7207     0.7223    0.7207    -0.6549   -0.4989     0.9059    0.8916
+4     NIH  efficientnet_b0     E2v3                          Edema     0.8822     0.8802   0.8759     0.8802    0.8759     0.2016    0.6379     0.9059    0.8916
+5     NIH  efficientnet_b0     E3v3                  Consolidation     0.7416     0.7430   0.7386     0.7430    0.7386    -0.1483    0.2917     0.9059    0.8916
+6     NIH  efficientnet_b0     E3v3                      Pneumonia     0.6305     0.6453   0.6261     0.6453    0.6261    -1.4805    0.4407     0.9059    0.8916
+7     NIH  efficientnet_b0     E4v3                       Effusion     0.8039     0.8039   0.7987     0.8039    0.7987    -0.0071    0.5189     0.9059    0.8916
+8     NIH  efficientnet_b0     E4v3             Pleural_Thickening     0.7572     0.7544   0.7462     0.7544    0.7462     0.2853    1.1004     0.9059    0.8916
+9     NIH  efficientnet_b0     E5v3                           Mass     0.7909     0.7933   0.7933     0.7933    0.7933    -0.2380   -0.2397     0.9059    0.8916
+10    NIH  efficientnet_b0     E5v3                         Nodule     0.6951     0.7031   0.6921     0.7031    0.6921    -0.8047    0.3015     0.9059    0.8916
+11    NIH  efficientnet_b0     E6v3                      Emphysema     0.8557     0.8627   0.8488     0.8627    0.8488    -0.6978    0.6875     0.9059    0.8916
+12    NIH  efficientnet_b0     E7v3                    Atelectasis     0.7531     0.7468   0.7497     0.7468    0.7497     0.6324    0.3403     0.9059    0.8916
+13    NIH  efficientnet_b0     E7v3                   Pneumothorax     0.8581     0.8536   0.8488     0.8536    0.8488     0.4495    0.9240     0.9059    0.8916
+14    NIH      densenet121     E1v3                   Cardiomegaly     0.8968     0.9059   0.8916     0.9059    0.8916    -0.9080    0.5230     0.9059    0.8916
+15    NIH      densenet121     E2v3                  Consolidation     0.7504     0.7577   0.7559     0.7577    0.7559    -0.7342   -0.5490     0.9059    0.8916
+16    NIH      densenet121     E2v3                      Pneumonia     0.6962     0.7185   0.7087     0.7185    0.7087    -2.2267   -1.2522     0.9059    0.8916
+17    NIH      densenet121     E2v3                   Infiltration     0.7224     0.7150   0.7113     0.7150    0.7113     0.7385    1.1029     0.9059    0.8916
+18    NIH      densenet121     E2v3                          Edema     0.8882     0.8873   0.8879     0.8873    0.8879     0.0840    0.0234     0.9059    0.8916
+19    NIH      densenet121     E3v3                  Consolidation     0.7569     0.7577   0.7559     0.7577    0.7559    -0.0807    0.1045     0.9059    0.8916
+20    NIH      densenet121     E3v3                      Pneumonia     0.7190     0.7185   0.7087     0.7185    0.7087     0.0486    1.0230     0.9059    0.8916
+21    NIH      densenet121     E4v3                       Effusion     0.8116     0.7988   0.7980     0.7988    0.7980     1.2735    1.3554     0.9059    0.8916
+22    NIH      densenet121     E4v3             Pleural_Thickening     0.7479     0.7659   0.7586     0.7659    0.7586    -1.8031   -1.0671     0.9059    0.8916
+23    NIH      densenet121     E5v3                           Mass     0.7970     0.7971   0.7996     0.7971    0.7996    -0.0108   -0.2589     0.9059    0.8916
+24    NIH      densenet121     E5v3                         Nodule     0.7019     0.7046   0.6928     0.7046    0.6928    -0.2662    0.9058     0.9059    0.8916
+25    NIH      densenet121     E6v3                      Emphysema     0.9006     0.8925   0.8843     0.8925    0.8843     0.8060    1.6321     0.9059    0.8916
+26    NIH      densenet121     E7v3                    Atelectasis     0.7538     0.7564   0.7520     0.7564    0.7520    -0.2583    0.1868     0.9059    0.8916
+27    NIH      densenet121     E7v3                   Pneumothorax     0.8535     0.8620   0.8480     0.8620    0.8480    -0.8590    0.5483     0.9059    0.8916
+28  cross  efficientnet_b0     E1v3      indiana:task_cardiomegaly     0.8881     0.8834   0.8727     0.8834    0.8727     0.4697    1.5348     0.9509    0.9481
+29  cross      densenet121     E1v3      indiana:task_cardiomegaly     0.8941     0.8931   0.8911     0.8931    0.8911     0.1005    0.2983     0.9509    0.9481
+30  cross  efficientnet_b0     E2v3  indiana:task_airspace_opacity     0.8626     0.8686   0.8590     0.8686    0.8590    -0.5979    0.3646     0.9509    0.9481
+31  cross      densenet121     E2v3  indiana:task_airspace_opacity     0.8631     0.8528   0.8481     0.8528    0.8481     1.0304    1.4979     0.9509    0.9481
+32  cross  efficientnet_b0     E3v3  indiana:task_airspace_opacity     0.8656     0.8686   0.8590     0.8686    0.8590    -0.2996    0.6629     0.9509    0.9481
+33  cross      densenet121     E3v3  indiana:task_airspace_opacity     0.8631     0.8528   0.8481     0.8528    0.8481     1.0253    1.4928     0.9509    0.9481
+34  cross  efficientnet_b0     E4v3          indiana:task_effusion     0.9458     0.9509   0.9481     0.9509    0.9481    -0.5113   -0.2257     0.9509    0.9481
+35  cross      densenet121     E4v3          indiana:task_effusion     0.9461     0.9454   0.9433     0.9454    0.9433     0.0624    0.2768     0.9509    0.9481
+36  cross  efficientnet_b0     E5v3       indiana:task_nodule_mass     0.7443     0.7478   0.7265     0.7478    0.7265    -0.3498    1.7866     0.9509    0.9481
+37  cross      densenet121     E5v3       indiana:task_nodule_mass     0.7733     0.7715   0.7444     0.7715    0.7444     0.1756    2.8871     0.9509    0.9481
+38  cross  efficientnet_b0     E5v3                    jsrt:nodule     0.7274     0.7301   0.7159     0.7301    0.7159    -0.2653    1.1556     0.9509    0.9481
+39  cross      densenet121     E5v3                    jsrt:nodule     0.7933     0.7805   0.7773     0.7805    0.7773     1.2847    1.5989     0.9509    0.9481
+40  cross  efficientnet_b0     E6v3         indiana:task_emphysema     0.8903     0.8823   0.8730     0.8823    0.8730     0.7981    1.7344     0.9509    0.9481
+41  cross      densenet121     E6v3         indiana:task_emphysema     0.8810     0.8709   0.8647     0.8709    0.8647     1.0126    1.6336     0.9509    0.9481
+42  cross  efficientnet_b0     E7v3       indiana:task_atelectasis     0.8477     0.8427   0.8386     0.8427    0.8386     0.5008    0.9107     0.9509    0.9481
+43  cross      densenet121     E7v3       indiana:task_atelectasis     0.8536     0.8563   0.8485     0.8563    0.8485    -0.2667    0.5098     0.9509    0.9481
+      set pipeline                         target  mean_d_vs_ensP  mean_d_vs_raw                      verdict
+0     NIH     E1v3                   Cardiomegaly         -0.0052         0.0051                         fail
+1     NIH     E2v3                  Consolidation         -0.0050        -0.0019                         fail
+2     NIH     E2v3                      Pneumonia         -0.0248        -0.0104                         fail
+3     NIH     E2v3                   Infiltration          0.0004         0.0030                         fail
+4     NIH     E2v3                          Edema          0.0014         0.0033  consistent, not significant
+5     NIH     E3v3                  Consolidation         -0.0011         0.0020                         fail
+6     NIH     E3v3                      Pneumonia         -0.0072         0.0073                         fail
+7     NIH     E4v3                       Effusion          0.0063         0.0094                         fail
+8     NIH     E4v3             Pleural_Thickening         -0.0076         0.0002                         fail
+9     NIH     E5v3                           Mass         -0.0012        -0.0025                         fail
+10    NIH     E5v3                         Nodule         -0.0054         0.0060                         fail
+11    NIH     E6v3                      Emphysema          0.0005         0.0116                         fail
+12    NIH     E7v3                    Atelectasis          0.0019         0.0026                         fail
+13    NIH     E7v3                   Pneumothorax         -0.0020         0.0074                         fail
+14  cross     E1v3      indiana:task_cardiomegaly          0.0029         0.0092  consistent, not significant
+15  cross     E2v3  indiana:task_airspace_opacity          0.0022         0.0093                         fail
+16  cross     E3v3  indiana:task_airspace_opacity          0.0036         0.0108                         fail
+17  cross     E4v3          indiana:task_effusion         -0.0022         0.0003                         fail
+18  cross     E5v3       indiana:task_nodule_mass         -0.0009         0.0234                         fail
+19  cross     E5v3                    jsrt:nodule          0.0051         0.0138                         fail
+20  cross     E6v3         indiana:task_emphysema          0.0091         0.0168  consistent, not significant
+21  cross     E7v3       indiana:task_atelectasis          0.0012         0.0071                         fail
+R done clean RAW
+R done clean P
+R done clean E1v3
+R done clean E2v3
+R done clean E3v3
+R done clean E4v3
+R done clean E5v3
+R done clean E6v3
+R done clean E7v3
+R done D1_low_contrast RAW
+R done D1_low_contrast P
+R done D1_low_contrast E1v3
+R done D1_low_contrast E2v3
+R done D1_low_contrast E3v3
+R done D1_low_contrast E4v3
+R done D1_low_contrast E5v3
+R done D1_low_contrast E6v3
+R done D1_low_contrast E7v3
+R done D2_under RAW
+R done D2_under P
+R done D2_under E1v3
+R done D2_under E2v3
+R done D2_under E3v3
+R done D2_under E4v3
+R done D2_under E5v3
+R done D2_under E6v3
+R done D2_under E7v3
+R done D3_over RAW
+R done D3_over P
+R done D3_over E1v3
+R done D3_over E2v3
+R done D3_over E3v3
+R done D3_over E4v3
+R done D3_over E5v3
+R done D3_over E6v3
+R done D3_over E7v3
+R done D4_noise RAW
+R done D4_noise P
+R done D4_noise E1v3
+R done D4_noise E2v3
+R done D4_noise E3v3
+R done D4_noise E4v3
+R done D4_noise E5v3
+R done D4_noise E6v3
+R done D4_noise E7v3
+R done D5_blur RAW
+R done D5_blur P
+R done D5_blur E1v3
+R done D5_blur E2v3
+R done D5_blur E3v3
+R done D5_blur E4v3
+R done D5_blur E5v3
+R done D5_blur E6v3
+R done D5_blur E7v3
+check clean vs phase5 efficientnet_b0 RAW max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 P max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E1v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E2v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E3v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E4v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E5v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E6v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E7v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 RAW max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 P max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E1v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E2v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E3v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E4v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E5v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E6v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E7v3 max abs diff 0.0 corr 1.0
+Traceback (most recent call last):
+  File "/home/mathi/enhancement techniques/phase7.py", line 267, in <module>
+    if "R" in a: run_r()
+                 ^^^^^^^
+  File "/home/mathi/enhancement techniques/phase7.py", line 126, in run_r
+    _, p_raw = delong_paired(y, P(d, m, k)[:, j], P(d, m, "RAW")[:, j])
+    ^^^^^^^^
+ValueError: too many values to unpack (expected 2)
+G boxes 709 images 629
+G done RAW efficientnet_b0
+G done RAW densenet121
+G done P efficientnet_b0
+G done P densenet121
+G done E1v3 efficientnet_b0
+G done E1v3 densenet121
+G done E2v3 efficientnet_b0
+G done E2v3 densenet121
+G done E3v3 efficientnet_b0
+G done E3v3 densenet121
+G done E4v3 efficientnet_b0
+G done E4v3 densenet121
+G done E5v3 efficientnet_b0
+G done E5v3 densenet121
+G done E6v3 efficientnet_b0
+G done E6v3 densenet121
+G done E7v3 efficientnet_b0
+G done E7v3 densenet121
+              model pipeline   vs  n_boxes  energy_k  energy_ref  mean_diff   hit_k  hit_ref       p       q
+0   efficientnet_b0     E1v3  RAW      112    0.2547      0.2173     0.0374  0.0536   0.0179  0.0000  0.0000
+1   efficientnet_b0     E1v3    P      112    0.2547      0.2303     0.0244  0.0536   0.0089  0.0000  0.0000
+2   efficientnet_b0     E2v3  RAW      201    0.1862      0.1662     0.0200  0.2587   0.2736  0.0000  0.0001
+3   efficientnet_b0     E2v3    P      201    0.1862      0.2014    -0.0152  0.2587   0.3582  0.0002  0.0006
+4   efficientnet_b0     E3v3  RAW      112    0.1048      0.0722     0.0326  0.0625   0.0089  0.0000  0.0000
+5   efficientnet_b0     E3v3    P      112    0.1048      0.1281    -0.0233  0.0625   0.1250  0.0001  0.0003
+6   efficientnet_b0     E4v3  RAW      105    0.1337      0.1420    -0.0083  0.2286   0.4190  0.0077  0.0168
+7   efficientnet_b0     E4v3    P      105    0.1337      0.1622    -0.0285  0.2286   0.4190  0.0000  0.0000
+8   efficientnet_b0     E5v3  RAW      106    0.0782      0.0985    -0.0203  0.2547   0.3208  0.0005  0.0013
+9   efficientnet_b0     E5v3    P      106    0.0782      0.0718     0.0064  0.2547   0.2075  0.0473  0.0816
+10  efficientnet_b0     E7v3  RAW      184    0.0858      0.0882    -0.0024  0.2065   0.1467  0.8417  0.9872
+11  efficientnet_b0     E7v3    P      184    0.0858      0.0858    -0.0000  0.2065   0.1902  0.8461  0.9872
+12      densenet121     E1v3  RAW       95    0.7287      0.7557    -0.0270  0.9600   0.9902  0.0022  0.0053
+13      densenet121     E1v3    P       95    0.7287      0.7637    -0.0350  0.9600   0.9800  0.0000  0.0000
+14      densenet121     E2v3  RAW       74    0.2935      0.3326    -0.0391  0.3882   0.4938  0.0476  0.0816
+15      densenet121     E2v3    P       74    0.2935      0.2975    -0.0040  0.3882   0.3750  0.9833  1.0000
+16      densenet121     E3v3  RAW        0       NaN         NaN        NaN     NaN      NaN  1.0000  1.0000
+17      densenet121     E3v3    P        0       NaN         NaN        NaN     NaN      NaN  1.0000  1.0000
+18      densenet121     E4v3  RAW      100    0.2076      0.1970     0.0106  0.2621   0.3267  0.3912  0.5523
+19      densenet121     E4v3    P      100    0.2076      0.2055     0.0021  0.2621   0.3301  0.8638  0.9872
+20      densenet121     E5v3  RAW       69    0.1417      0.1326     0.0091  0.1795   0.1463  0.0917  0.1467
+21      densenet121     E5v3    P       69    0.1417      0.1327     0.0090  0.1795   0.1500  0.1020  0.1530
+22      densenet121     E7v3  RAW      119    0.1421      0.1631    -0.0210  0.1373   0.1429  0.0112  0.0225
+23      densenet121     E7v3    P      119    0.1421      0.1347     0.0075  0.1373   0.1079  0.6880  0.9174
+  pipeline verdict
+0     E1v3    fail
+1     E2v3    fail
+2     E3v3    fail
+3     E4v3    fail
+4     E5v3    fail
+5     E7v3    fail
+PHASE7_DONE

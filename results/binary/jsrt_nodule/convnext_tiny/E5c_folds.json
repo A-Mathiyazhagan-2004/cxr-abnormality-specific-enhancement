@@ -1,0 +1,44 @@
+{
+  "dataset": "jsrt",
+  "task": "nodule",
+  "model": "convnext_tiny",
+  "size": 256,
+  "condition": "E5c",
+  "n": 247,
+  "n_pos": 154,
+  "pooled_auc": 0.7272378159474934,
+  "mean_fold_auc": 0.7555593284285985,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.7076923076923076,
+      "test_auc": 0.7589134125636673,
+      "epochs": 9
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.8769230769230769,
+      "test_auc": 0.7544802867383513,
+      "epochs": 21
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.9047619047619049,
+      "test_auc": 0.8370118845500849,
+      "epochs": 10
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.8412698412698413,
+      "test_auc": 0.6263157894736842,
+      "epochs": 8
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.8055555555555556,
+      "test_auc": 0.8010752688172043,
+      "epochs": 14
+    }
+  ],
+  "minutes": 2.192525645097097
+}

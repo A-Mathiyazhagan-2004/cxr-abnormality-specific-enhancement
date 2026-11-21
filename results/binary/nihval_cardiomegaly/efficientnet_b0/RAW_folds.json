@@ -1,0 +1,44 @@
+{
+  "dataset": "nihval",
+  "task": "cardiomegaly",
+  "model": "efficientnet_b0",
+  "size": 256,
+  "condition": "RAW",
+  "n": 2098,
+  "n_pos": 98,
+  "pooled_auc": 0.8996709183673469,
+  "mean_fold_auc": 0.9286328320802004,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.9347244515783841,
+      "test_auc": 0.9217105263157895,
+      "epochs": 7
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.9740948813982522,
+      "test_auc": 0.9124404761904762,
+      "epochs": 12
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.9571963616907437,
+      "test_auc": 0.9119736842105264,
+      "epochs": 10
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.9119850187265918,
+      "test_auc": 0.9520394736842105,
+      "epochs": 8
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.9369577790630422,
+      "test_auc": 0.945,
+      "epochs": 7
+    }
+  ],
+  "minutes": 7.384570562839508
+}

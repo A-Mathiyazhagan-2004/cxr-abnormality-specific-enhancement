@@ -1,0 +1,13 @@
+Version,Pipeline,Target boxes,CNR change (%),Boxes improved (%),P change (%),q (vs raw),q (vs P),Pass
+original,E1,Cardiomegaly (146),-10.11,29,-1.62,0.000,0.000,no
+original,E2,"Infiltrate, Pneumonia (243)",+6.34,59,+3.03,0.037,0.275,no
+original,E3,Pneumonia (120),-5.19,19,+5.02,0.000,0.000,no
+original,E4,Effusion (153),+10.31,51,+1.50,0.248,0.703,no
+original,E5,"Nodule, Mass (164)",-2.26,50,-0.42,0.695,0.611,no
+original,E7,"Atelectasis, Pneumothorax (278)",-11.18,35,+3.15,0.000,0.000,no
+redesigned,E1v3,Cardiomegaly (146),+5.32,62,-1.62,0.003,0.129,no
+redesigned,E2v3,"Infiltrate, Pneumonia (243)",+10.84,77,+3.03,0.000,0.000,yes
+redesigned,E3v3,Pneumonia (120),-0.43,66,+5.02,0.041,0.000,no
+redesigned,E4v3,Effusion (153),+7.83,75,+1.50,0.000,0.000,yes
+redesigned,E5v3,"Nodule, Mass (164)",-5.55,43,-0.42,0.064,0.060,no
+redesigned,E7v3,"Atelectasis, Pneumothorax (278)",-4.81,42,+3.15,0.043,0.000,no

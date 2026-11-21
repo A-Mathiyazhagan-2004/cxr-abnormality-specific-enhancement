@@ -1,0 +1,88 @@
+ep0 it0/1875 loss 0.6960 1 img/s
+ep0 it200/1875 loss 0.2388 80 img/s
+ep0 it400/1875 loss 0.1819 102 img/s
+ep0 it600/1875 loss 0.1619 112 img/s
+ep0 it800/1875 loss 0.1523 117 img/s
+ep0 it1000/1875 loss 0.1459 121 img/s
+ep0 it1200/1875 loss 0.1411 123 img/s
+ep0 it1400/1875 loss 0.1373 125 img/s
+ep0 it1600/1875 loss 0.1346 127 img/s
+ep0 it1800/1875 loss 0.1322 128 img/s
+== convnext_tiny epoch 0: val macro AUROC 0.8065 (8.4 min)
+ep1 it0/1875 loss 0.0767 131 img/s
+ep1 it200/1875 loss 0.1114 139 img/s
+ep1 it400/1875 loss 0.1118 139 img/s
+ep1 it600/1875 loss 0.1116 138 img/s
+ep1 it800/1875 loss 0.1114 138 img/s
+ep1 it1000/1875 loss 0.1121 138 img/s
+ep1 it1200/1875 loss 0.1119 138 img/s
+ep1 it1400/1875 loss 0.1120 138 img/s
+ep1 it1600/1875 loss 0.1121 138 img/s
+ep1 it1800/1875 loss 0.1118 138 img/s
+== convnext_tiny epoch 1: val macro AUROC 0.8165 (7.5 min)
+ep2 it0/1875 loss 0.1434 138 img/s
+ep2 it200/1875 loss 0.1121 140 img/s
+ep2 it400/1875 loss 0.1100 137 img/s
+ep2 it600/1875 loss 0.1099 138 img/s
+ep2 it800/1875 loss 0.1095 137 img/s
+ep2 it1000/1875 loss 0.1094 138 img/s
+ep2 it1200/1875 loss 0.1091 138 img/s
+ep2 it1400/1875 loss 0.1084 138 img/s
+ep2 it1600/1875 loss 0.1083 138 img/s
+ep2 it1800/1875 loss 0.1080 138 img/s
+== convnext_tiny epoch 2: val macro AUROC 0.8233 (7.5 min)
+ep3 it0/1875 loss 0.0920 140 img/s
+ep3 it200/1875 loss 0.1054 139 img/s
+ep3 it400/1875 loss 0.1059 139 img/s
+ep3 it600/1875 loss 0.1042 138 img/s
+ep3 it800/1875 loss 0.1039 139 img/s
+ep3 it1000/1875 loss 0.1045 139 img/s
+ep3 it1200/1875 loss 0.1048 138 img/s
+ep3 it1400/1875 loss 0.1047 139 img/s
+ep3 it1600/1875 loss 0.1041 138 img/s
+ep3 it1800/1875 loss 0.1041 138 img/s
+== convnext_tiny epoch 3: val macro AUROC 0.8305 (7.5 min)
+ep4 it0/1875 loss 0.0877 144 img/s
+ep4 it200/1875 loss 0.1000 139 img/s
+ep4 it400/1875 loss 0.1011 138 img/s
+ep4 it600/1875 loss 0.1005 138 img/s
+ep4 it800/1875 loss 0.1000 138 img/s
+ep4 it1000/1875 loss 0.1001 138 img/s
+ep4 it1200/1875 loss 0.0994 138 img/s
+ep4 it1400/1875 loss 0.0992 138 img/s
+ep4 it1600/1875 loss 0.0991 138 img/s
+ep4 it1800/1875 loss 0.0991 138 img/s
+== convnext_tiny epoch 4: val macro AUROC 0.8413 (7.5 min)
+ep5 it0/1875 loss 0.0977 137 img/s
+ep5 it200/1875 loss 0.0942 137 img/s
+ep5 it400/1875 loss 0.0935 137 img/s
+ep5 it600/1875 loss 0.0925 135 img/s
+ep5 it800/1875 loss 0.0920 136 img/s
+ep5 it1000/1875 loss 0.0923 136 img/s
+ep5 it1200/1875 loss 0.0920 135 img/s
+ep5 it1400/1875 loss 0.0920 135 img/s
+ep5 it1600/1875 loss 0.0924 135 img/s
+ep5 it1800/1875 loss 0.0919 135 img/s
+== convnext_tiny epoch 5: val macro AUROC 0.8333 (7.6 min)
+ep6 it0/1875 loss 0.0599 136 img/s
+ep6 it200/1875 loss 0.0854 135 img/s
+ep6 it400/1875 loss 0.0854 137 img/s
+ep6 it600/1875 loss 0.0852 136 img/s
+ep6 it800/1875 loss 0.0844 137 img/s
+ep6 it1000/1875 loss 0.0842 137 img/s
+ep6 it1200/1875 loss 0.0836 137 img/s
+ep6 it1400/1875 loss 0.0834 136 img/s
+ep6 it1600/1875 loss 0.0835 136 img/s
+ep6 it1800/1875 loss 0.0833 136 img/s
+== convnext_tiny epoch 6: val macro AUROC 0.8128 (7.6 min)
+ep7 it0/1875 loss 0.0629 137 img/s
+ep7 it200/1875 loss 0.0779 136 img/s
+ep7 it400/1875 loss 0.0782 137 img/s
+ep7 it600/1875 loss 0.0773 138 img/s
+ep7 it800/1875 loss 0.0772 137 img/s
+ep7 it1000/1875 loss 0.0774 138 img/s
+ep7 it1200/1875 loss 0.0773 138 img/s
+ep7 it1400/1875 loss 0.0773 138 img/s
+ep7 it1600/1875 loss 0.0773 138 img/s
+ep7 it1800/1875 loss 0.0774 138 img/s
+== convnext_tiny epoch 7: val macro AUROC 0.8083 (7.5 min)

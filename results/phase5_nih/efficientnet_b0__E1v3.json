@@ -1,0 +1,21 @@
+{
+  "model": "efficientnet_b0",
+  "condition": "E1v3",
+  "test_auc": {
+    "Atelectasis": 0.7512444487312284,
+    "Cardiomegaly": 0.8729649275659424,
+    "Consolidation": 0.7370506333754973,
+    "Edema": 0.8721636707365812,
+    "Effusion": 0.8082058358921568,
+    "Emphysema": 0.840896129614578,
+    "Fibrosis": 0.6775749003471776,
+    "Hernia": 0.5287254698009847,
+    "Infiltration": 0.7017339544513457,
+    "Mass": 0.7814150993237532,
+    "Nodule": 0.7014608486231264,
+    "Pleural_Thickening": 0.7387094418504878,
+    "Pneumonia": 0.6148527752467909,
+    "Pneumothorax": 0.8549531272789954
+  },
+  "test_macro_auc": 0.7487108044884747
+}

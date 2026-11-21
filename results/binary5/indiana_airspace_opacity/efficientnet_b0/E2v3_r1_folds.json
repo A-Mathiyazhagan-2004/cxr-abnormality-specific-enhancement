@@ -1,0 +1,44 @@
+{
+  "dataset": "indiana",
+  "task": "airspace_opacity",
+  "model": "efficientnet_b0",
+  "condition": "E2v3",
+  "repeat": 1,
+  "n": 1584,
+  "n_pos": 197,
+  "pooled_auc": 0.9436738532932707,
+  "mean_fold_auc": 0.9495733915505753,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.947047047047047,
+      "test_auc": 0.9707157351042244,
+      "epochs": 9
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.9665280665280666,
+      "test_auc": 0.9439981949458484,
+      "epochs": 8
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.9814968814968815,
+      "test_auc": 0.9281497878620181,
+      "epochs": 8
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.975975975975976,
+      "test_auc": 0.9365916874942145,
+      "epochs": 8
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.9478478478478478,
+      "test_auc": 0.9684115523465705,
+      "epochs": 7
+    }
+  ],
+  "minutes": 2.5232118805249533
+}

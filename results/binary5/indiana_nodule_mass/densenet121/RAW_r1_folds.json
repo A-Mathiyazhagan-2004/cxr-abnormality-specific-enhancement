@@ -1,0 +1,44 @@
+{
+  "dataset": "indiana",
+  "task": "nodule_mass",
+  "model": "densenet121",
+  "condition": "RAW",
+  "repeat": 1,
+  "n": 1508,
+  "n_pos": 121,
+  "pooled_auc": 0.7641380707514285,
+  "mean_fold_auc": 0.8135630535282965,
+  "folds": [
+    {
+      "fold": 0,
+      "val_auc": 0.835472972972973,
+      "test_auc": 0.7855965227817745,
+      "epochs": 7
+    },
+    {
+      "fold": 1,
+      "val_auc": 0.852027027027027,
+      "test_auc": 0.8029076738609113,
+      "epochs": 9
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.8028616852146264,
+      "test_auc": 0.7842960288808665,
+      "epochs": 6
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.9087837837837838,
+      "test_auc": 0.8575451263537905,
+      "epochs": 7
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.8057432432432433,
+      "test_auc": 0.8374699157641395,
+      "epochs": 7
+    }
+  ],
+  "minutes": 3.893437377611796
+}

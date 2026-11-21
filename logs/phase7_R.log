@@ -1,0 +1,174 @@
+check clean vs phase5 efficientnet_b0 RAW max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 P max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E1v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E2v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E3v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E4v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E5v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E6v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 efficientnet_b0 E7v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 RAW max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 P max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E1v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E2v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E3v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E4v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E5v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E6v3 max abs diff 0.0 corr 1.0
+check clean vs phase5 densenet121 E7v3 max abs diff 0.0 corr 1.0
+               model      degradation pipeline               label  n_pos  auc_raw  auc_P  auc_k  delta_raw  delta_P  p_raw    p_P     gap  q_raw    q_P
+0    efficientnet_b0  D1_low_contrast     E1v3        Cardiomegaly    216    0.871  0.886  0.867     -0.356   -1.926  0.722  0.021   1.258  0.837  0.071
+1    efficientnet_b0  D1_low_contrast     E2v3       Consolidation    198    0.738  0.738  0.731     -0.724   -0.707  0.450  0.416  -0.113  0.636  0.572
+2    efficientnet_b0  D1_low_contrast     E2v3           Pneumonia    191    0.638  0.657  0.592     -4.565   -6.475  0.021  0.000  -0.587  0.079  0.001
+3    efficientnet_b0  D1_low_contrast     E2v3        Infiltration    196    0.725  0.720  0.701     -2.401   -1.859  0.030  0.075  -0.417  0.105  0.175
+4    efficientnet_b0  D1_low_contrast     E2v3               Edema    203    0.867  0.876  0.875      0.794   -0.145  0.318  0.837   1.044  0.531  0.881
+5    efficientnet_b0  D1_low_contrast     E3v3       Consolidation    198    0.738  0.738  0.730     -0.785   -0.768  0.432  0.408  -0.052  0.627  0.565
+6    efficientnet_b0  D1_low_contrast     E3v3           Pneumonia    191    0.638  0.657  0.620     -1.722   -3.632  0.388  0.042  -0.796  0.602  0.111
+7    efficientnet_b0  D1_low_contrast     E4v3            Effusion    206    0.791  0.805  0.801      1.006   -0.313  0.166  0.659   0.813  0.336  0.781
+8    efficientnet_b0  D1_low_contrast     E4v3  Pleural_Thickening    199    0.742  0.754  0.748      0.578   -0.660  0.618  0.517   0.740  0.770  0.640
+9    efficientnet_b0  D1_low_contrast     E5v3                Mass    208    0.786  0.790  0.774     -1.152   -1.550  0.288  0.133   0.675  0.516  0.272
+10   efficientnet_b0  D1_low_contrast     E5v3              Nodule    201    0.679  0.702  0.689      0.974   -1.339  0.404  0.201   1.536  0.608  0.374
+11   efficientnet_b0  D1_low_contrast     E6v3           Emphysema    203    0.833  0.860  0.838      0.486   -2.243  0.661  0.026   1.311  0.797  0.079
+12   efficientnet_b0  D1_low_contrast     E7v3         Atelectasis    221    0.741  0.735  0.746      0.496    1.118  0.621  0.287   0.866  0.770  0.462
+13   efficientnet_b0  D1_low_contrast     E7v3        Pneumothorax    207    0.837  0.845  0.850      1.338    0.524  0.186  0.491   1.196  0.361  0.624
+14   efficientnet_b0         D2_under     E1v3        Cardiomegaly    216    0.858  0.874  0.857     -0.130   -1.717  0.882  0.027   1.483  0.915  0.079
+15   efficientnet_b0         D2_under     E2v3       Consolidation    198    0.750  0.749  0.734     -1.561   -1.478  0.079  0.088  -0.951  0.220  0.199
+16   efficientnet_b0         D2_under     E2v3           Pneumonia    191    0.648  0.672  0.617     -3.026   -5.449  0.097  0.002   0.952  0.251  0.011
+17   efficientnet_b0         D2_under     E2v3        Infiltration    196    0.715  0.707  0.696     -1.874   -1.152  0.131  0.290   0.110  0.302  0.462
+18   efficientnet_b0         D2_under     E2v3               Edema    203    0.871  0.878  0.876      0.521   -0.228  0.529  0.742   0.770  0.687  0.831
+19   efficientnet_b0         D2_under     E3v3       Consolidation    198    0.750  0.749  0.737     -1.251   -1.167  0.135  0.185  -0.518  0.306  0.354
+20   efficientnet_b0         D2_under     E3v3           Pneumonia    191    0.648  0.672  0.622     -2.535   -4.958  0.146  0.006  -1.610  0.322  0.025
+21   efficientnet_b0         D2_under     E4v3            Effusion    206    0.801  0.810  0.810      0.858    0.002  0.256  0.998   0.665  0.472  0.998
+22   efficientnet_b0         D2_under     E4v3  Pleural_Thickening    199    0.747  0.753  0.744     -0.338   -0.935  0.808  0.440  -0.176  0.889  0.587
+23   efficientnet_b0         D2_under     E5v3                Mass    208    0.790  0.782  0.769     -2.089   -1.355  0.046  0.176  -0.263  0.144  0.342
+24   efficientnet_b0         D2_under     E5v3              Nodule    201    0.690  0.696  0.677     -1.350   -1.938  0.236  0.050  -0.788  0.447  0.127
+25   efficientnet_b0         D2_under     E6v3           Emphysema    203    0.829  0.844  0.840      1.117   -0.363  0.316  0.751   1.941  0.531  0.834
+26   efficientnet_b0         D2_under     E7v3         Atelectasis    221    0.746  0.734  0.731     -1.579   -0.374  0.132  0.725  -1.208  0.302  0.829
+27   efficientnet_b0         D2_under     E7v3        Pneumothorax    207    0.833  0.839  0.843      1.055    0.432  0.304  0.618   0.913  0.530  0.740
+28   efficientnet_b0          D3_over     E1v3        Cardiomegaly    216    0.880  0.884  0.877     -0.325   -0.784  0.724  0.352   1.289  0.837  0.506
+29   efficientnet_b0          D3_over     E2v3       Consolidation    198    0.733  0.731  0.723     -0.963   -0.733  0.297  0.445  -0.352  0.527  0.588
+30   efficientnet_b0          D3_over     E2v3           Pneumonia    191    0.601  0.637  0.600     -0.149   -3.717  0.938  0.030   3.829  0.949  0.083
+31   efficientnet_b0          D3_over     E2v3        Infiltration    196    0.720  0.721  0.697     -2.235   -2.344  0.024  0.010  -0.252  0.089  0.037
+32   efficientnet_b0          D3_over     E2v3               Edema    203    0.864  0.869  0.870      0.589    0.056  0.460  0.939   0.838  0.643  0.959
+33   efficientnet_b0          D3_over     E3v3       Consolidation    198    0.733  0.731  0.722     -1.101   -0.871  0.249  0.354  -0.368  0.465  0.506
+34   efficientnet_b0          D3_over     E3v3           Pneumonia    191    0.601  0.637  0.604      0.331   -3.237  0.856  0.062   1.256  0.910  0.152
+35   efficientnet_b0          D3_over     E4v3            Effusion    206    0.795  0.799  0.798      0.315   -0.080  0.690  0.921   0.122  0.818  0.948
+36   efficientnet_b0          D3_over     E4v3  Pleural_Thickening    199    0.743  0.754  0.749      0.658   -0.415  0.544  0.664   0.820  0.698  0.781
+37   efficientnet_b0          D3_over     E5v3                Mass    208    0.792  0.781  0.775     -1.670   -0.589  0.129  0.572   0.156  0.302  0.696
+38   efficientnet_b0          D3_over     E5v3              Nodule    201    0.683  0.698  0.685      0.279   -1.286  0.800  0.206   0.841  0.889  0.380
+39   efficientnet_b0          D3_over     E6v3           Emphysema    203    0.841  0.859  0.848      0.719   -1.098  0.499  0.265   1.544  0.671  0.442
+40   efficientnet_b0          D3_over     E7v3         Atelectasis    221    0.752  0.735  0.739     -1.302    0.380  0.191  0.728  -0.931  0.366  0.829
+41   efficientnet_b0          D3_over     E7v3        Pneumothorax    207    0.848  0.849  0.847     -0.150   -0.274  0.866  0.739  -0.292  0.910  0.831
+42   efficientnet_b0         D4_noise     E1v3        Cardiomegaly    216    0.584  0.507  0.586      0.211    7.984  0.943  0.007   1.825  0.949  0.029
+43   efficientnet_b0         D4_noise     E2v3       Consolidation    198    0.606  0.453  0.673      6.783   22.044  0.001  0.000   7.394  0.007  0.000
+44   efficientnet_b0         D4_noise     E2v3           Pneumonia    191    0.485  0.435  0.624     13.843   18.850  0.000  0.000  17.822  0.000  0.000
+45   efficientnet_b0         D4_noise     E2v3        Infiltration    196    0.570  0.504  0.626      5.616   12.244  0.017  0.000   7.599  0.067  0.003
+46   efficientnet_b0         D4_noise     E2v3               Edema    203    0.625  0.366  0.771     14.646   40.507  0.000  0.000  14.895  0.000  0.000
+47   efficientnet_b0         D4_noise     E3v3       Consolidation    198    0.606  0.453  0.644      3.801   19.062  0.109  0.000   4.534  0.272  0.000
+48   efficientnet_b0         D4_noise     E3v3           Pneumonia    191    0.485  0.435  0.629     14.364   19.371  0.000  0.000  15.289  0.000  0.000
+49   efficientnet_b0         D4_noise     E4v3            Effusion    206    0.600  0.460  0.523     -7.718    6.275  0.010  0.026  -7.911  0.042  0.079
+50   efficientnet_b0         D4_noise     E4v3  Pleural_Thickening    199    0.559  0.562  0.470     -8.864   -9.178  0.000  0.000  -8.702  0.001  0.000
+51   efficientnet_b0         D4_noise     E5v3                Mass    208    0.560  0.577  0.717     15.730   14.060  0.000  0.000  17.557  0.000  0.000
+52   efficientnet_b0         D4_noise     E5v3              Nodule    201    0.541  0.522  0.633      9.178   11.033  0.001  0.000   9.740  0.004  0.000
+53   efficientnet_b0         D4_noise     E6v3           Emphysema    203    0.476  0.486  0.513      3.688    2.713  0.148  0.298   4.512  0.322  0.464
+54   efficientnet_b0         D4_noise     E7v3         Atelectasis    221    0.538  0.501  0.695     15.725   19.354  0.000  0.000  16.096  0.000  0.000
+55   efficientnet_b0         D4_noise     E7v3        Pneumothorax    207    0.564  0.482  0.732     16.780   24.946  0.000  0.000  16.638  0.000  0.000
+56   efficientnet_b0          D5_blur     E1v3        Cardiomegaly    216    0.783  0.793  0.732     -5.099   -6.130  0.000  0.000  -3.485  0.001  0.000
+57   efficientnet_b0          D5_blur     E2v3       Consolidation    198    0.685  0.723  0.719      3.385   -0.324  0.013  0.770   3.996  0.051  0.847
+58   efficientnet_b0          D5_blur     E2v3           Pneumonia    191    0.526  0.600  0.555      2.890   -4.540  0.157  0.027   6.869  0.327  0.079
+59   efficientnet_b0          D5_blur     E2v3        Infiltration    196    0.697  0.697  0.669     -2.861   -2.782  0.037  0.037  -0.877  0.120  0.101
+60   efficientnet_b0          D5_blur     E2v3               Edema    203    0.813  0.853  0.855      4.213    0.164  0.000  0.861   4.463  0.003  0.900
+61   efficientnet_b0          D5_blur     E3v3       Consolidation    198    0.685  0.723  0.726      4.020    0.311  0.003  0.775   4.753  0.014  0.847
+62   efficientnet_b0          D5_blur     E3v3           Pneumonia    191    0.526  0.600  0.523     -0.265   -7.696  0.911  0.001   0.660  0.931  0.006
+63   efficientnet_b0          D5_blur     E4v3            Effusion    206    0.791  0.801  0.789     -0.197   -1.222  0.827  0.144  -0.390  0.897  0.287
+64   efficientnet_b0          D5_blur     E4v3  Pleural_Thickening    199    0.687  0.728  0.697      0.970   -3.109  0.530  0.027   1.132  0.687  0.079
+65   efficientnet_b0          D5_blur     E5v3                Mass    208    0.689  0.682  0.740      5.136    5.790  0.003  0.000   6.963  0.013  0.001
+66   efficientnet_b0          D5_blur     E5v3              Nodule    201    0.637  0.632  0.649      1.234    1.773  0.439  0.224   1.796  0.627  0.397
+67   efficientnet_b0          D5_blur     E6v3           Emphysema    203    0.675  0.721  0.769      9.433    4.770  0.000  0.006  10.257  0.000  0.026
+68   efficientnet_b0          D5_blur     E7v3         Atelectasis    221    0.723  0.724  0.731      0.735    0.627  0.515  0.598   1.106  0.687  0.722
+69   efficientnet_b0          D5_blur     E7v3        Pneumothorax    207    0.760  0.783  0.772      1.163   -1.070  0.469  0.400   1.021  0.643  0.565
+70       densenet121  D1_low_contrast     E1v3        Cardiomegaly    216    0.888  0.909  0.893      0.414   -1.659  0.549  0.006   0.186  0.698  0.026
+71       densenet121  D1_low_contrast     E2v3       Consolidation    198    0.739  0.749  0.732     -0.736   -1.777  0.489  0.078   1.706  0.665  0.180
+72       densenet121  D1_low_contrast     E2v3           Pneumonia    191    0.704  0.710  0.654     -5.057   -5.656  0.008  0.000   0.828  0.036  0.002
+73       densenet121  D1_low_contrast     E2v3        Infiltration    196    0.719  0.708  0.717     -0.227    0.876  0.860  0.405  -0.545  0.910  0.565
+74       densenet121  D1_low_contrast     E2v3               Edema    203    0.874  0.881  0.875      0.156   -0.567  0.810  0.338   1.464  0.889  0.506
+75       densenet121  D1_low_contrast     E3v3       Consolidation    198    0.739  0.749  0.737     -0.158   -1.199  0.871  0.218   1.584  0.910  0.392
+76       densenet121  D1_low_contrast     E3v3           Pneumonia    191    0.704  0.710  0.700     -0.440   -1.040  0.781  0.460   0.555  0.889  0.597
+77       densenet121  D1_low_contrast     E4v3            Effusion    206    0.791  0.797  0.813      2.138    1.543  0.009  0.043   0.475  0.039  0.112
+78       densenet121  D1_low_contrast     E4v3  Pleural_Thickening    199    0.754  0.761  0.720     -3.410   -4.063  0.004  0.000   0.282  0.020  0.001
+79       densenet121  D1_low_contrast     E5v3                Mass    208    0.788  0.784  0.776     -1.144   -0.798  0.309  0.453   1.304  0.530  0.592
+80       densenet121  D1_low_contrast     E5v3              Nodule    201    0.703  0.708  0.703     -0.022   -0.463  0.987  0.716  -0.758  0.987  0.829
+81       densenet121  D1_low_contrast     E6v3           Emphysema    203    0.869  0.887  0.895      2.607    0.771  0.001  0.349   1.242  0.005  0.506
+82       densenet121  D1_low_contrast     E7v3         Atelectasis    221    0.749  0.752  0.741     -0.837   -1.145  0.436  0.244   0.489  0.627  0.422
+83       densenet121  D1_low_contrast     E7v3        Pneumothorax    207    0.820  0.857  0.843      2.252   -1.452  0.029  0.090   2.657  0.105  0.199
+84       densenet121         D2_under     E1v3        Cardiomegaly    216    0.872  0.896  0.883      1.124   -1.236  0.159  0.062   0.896  0.327  0.152
+85       densenet121         D2_under     E2v3       Consolidation    198    0.753  0.759  0.737     -1.666   -2.253  0.090  0.028   0.775  0.237  0.079
+86       densenet121         D2_under     E2v3           Pneumonia    191    0.740  0.712  0.671     -6.842   -4.087  0.000  0.010  -0.958  0.001  0.037
+87       densenet121         D2_under     E2v3        Infiltration    196    0.674  0.687  0.696      2.202    0.865  0.152  0.495   1.884  0.322  0.624
+88       densenet121         D2_under     E2v3               Edema    203    0.884  0.879  0.879     -0.481   -0.017  0.465  0.981   0.828  0.643  0.989
+89       densenet121         D2_under     E3v3       Consolidation    198    0.753  0.759  0.749     -0.442   -1.028  0.660  0.276   1.300  0.797  0.449
+90       densenet121         D2_under     E3v3           Pneumonia    191    0.740  0.712  0.698     -4.202   -1.447  0.002  0.297  -3.207  0.009  0.464
+91       densenet121         D2_under     E4v3            Effusion    206    0.808  0.804  0.816      0.837    1.234  0.277  0.104  -0.826  0.503  0.227
+92       densenet121         D2_under     E4v3  Pleural_Thickening    199    0.749  0.736  0.701     -4.782   -3.486  0.000  0.003  -1.090  0.002  0.012
+93       densenet121         D2_under     E5v3                Mass    208    0.777  0.763  0.764     -1.249    0.142  0.331  0.910   1.199  0.538  0.943
+94       densenet121         D2_under     E5v3              Nodule    201    0.704  0.696  0.693     -1.083   -0.325  0.427  0.816  -1.819  0.627  0.872
+95       densenet121         D2_under     E6v3           Emphysema    203    0.872  0.876  0.889      1.747    1.364  0.070  0.130   0.382  0.204  0.272
+96       densenet121         D2_under     E7v3         Atelectasis    221    0.748  0.742  0.738     -0.992   -0.393  0.343  0.695   0.334  0.546  0.811
+97       densenet121         D2_under     E7v3        Pneumothorax    207    0.832  0.852  0.841      0.952   -1.076  0.343  0.227   1.356  0.546  0.397
+98       densenet121          D3_over     E1v3        Cardiomegaly    216    0.893  0.909  0.892     -0.131   -1.735  0.840  0.010  -0.359  0.904  0.037
+99       densenet121          D3_over     E2v3       Consolidation    198    0.741  0.744  0.719     -2.262   -2.561  0.035  0.012   0.179  0.118  0.042
+100      densenet121          D3_over     E2v3           Pneumonia    191    0.674  0.687  0.645     -2.892   -4.164  0.123  0.012   2.992  0.302  0.042
+101      densenet121          D3_over     E2v3        Infiltration    196    0.717  0.718  0.715     -0.275   -0.284  0.813  0.786  -0.593  0.889  0.847
+102      densenet121          D3_over     E2v3               Edema    203    0.876  0.868  0.862     -1.398   -0.673  0.050  0.314  -0.089  0.150  0.482
+103      densenet121          D3_over     E3v3       Consolidation    198    0.741  0.744  0.722     -1.976   -2.276  0.072  0.023  -0.234  0.205  0.073
+104      densenet121          D3_over     E3v3           Pneumonia    191    0.674  0.687  0.687      1.312    0.040  0.391  0.978   2.307  0.602  0.989
+105      densenet121          D3_over     E4v3            Effusion    206    0.792  0.793  0.809      1.731    1.629  0.033  0.039   0.068  0.114  0.105
+106      densenet121          D3_over     E4v3  Pleural_Thickening    199    0.747  0.771  0.729     -1.821   -4.166  0.131  0.000   1.871  0.302  0.001
+107      densenet121          D3_over     E5v3                Mass    208    0.796  0.790  0.777     -1.913   -1.281  0.101  0.248   0.536  0.258  0.423
+108      densenet121          D3_over     E5v3              Nodule    201    0.697  0.716  0.701      0.380   -1.486  0.782  0.255  -0.356  0.889  0.430
+109      densenet121          D3_over     E6v3           Emphysema    203    0.869  0.887  0.892      2.224    0.465  0.004  0.536   0.859  0.019  0.658
+110      densenet121          D3_over     E7v3         Atelectasis    221    0.754  0.752  0.736     -1.860   -1.668  0.081  0.106  -0.533  0.221  0.227
+111      densenet121          D3_over     E7v3        Pneumothorax    207    0.827  0.854  0.846      1.875   -0.840  0.042  0.354   2.280  0.133  0.506
+112      densenet121         D4_noise     E1v3        Cardiomegaly    216    0.681  0.776  0.788     10.785    1.259  0.000  0.354  10.557  0.000  0.506
+113      densenet121         D4_noise     E2v3       Consolidation    198    0.639  0.604  0.582     -5.771   -2.253  0.006  0.428  -3.330  0.027  0.577
+114      densenet121         D4_noise     E2v3           Pneumonia    191    0.565  0.558  0.615      5.048    5.671  0.087  0.020  10.933  0.235  0.067
+115      densenet121         D4_noise     E2v3        Infiltration    196    0.629  0.529  0.615     -1.378    8.617  0.568  0.000  -1.696  0.717  0.000
+116      densenet121         D4_noise     E2v3               Edema    203    0.417  0.456  0.786     36.913   32.983  0.000  0.000  38.221  0.000  0.000
+117      densenet121         D4_noise     E3v3       Consolidation    198    0.639  0.604  0.642      0.240    3.759  0.895  0.131   1.982  0.922  0.272
+118      densenet121         D4_noise     E3v3           Pneumonia    191    0.565  0.558  0.667     10.249   10.872  0.000  0.000  11.244  0.000  0.000
+119      densenet121         D4_noise     E4v3            Effusion    206    0.717  0.694  0.770      5.355    7.577  0.000  0.000   3.692  0.000  0.000
+120      densenet121         D4_noise     E4v3  Pleural_Thickening    199    0.616  0.610  0.648      3.173    3.821  0.179  0.074   6.865  0.352  0.175
+121      densenet121         D4_noise     E5v3                Mass    208    0.602  0.660  0.748     14.543    8.769  0.000  0.000  16.992  0.000  0.000
+122      densenet121         D4_noise     E5v3              Nodule    201    0.599  0.643  0.609      1.025   -3.452  0.669  0.134   0.289  0.800  0.272
+123      densenet121         D4_noise     E6v3           Emphysema    203    0.627  0.625  0.564     -6.307   -6.088  0.000  0.002  -7.672  0.000  0.008
+124      densenet121         D4_noise     E7v3         Atelectasis    221    0.603  0.580  0.687      8.483   10.766  0.000  0.000   9.809  0.000  0.000
+125      densenet121         D4_noise     E7v3        Pneumothorax    207    0.604  0.594  0.710     10.596   11.562  0.000  0.000  11.000  0.000  0.000
+126      densenet121          D5_blur     E1v3        Cardiomegaly    216    0.857  0.873  0.846     -1.101   -2.649  0.311  0.010  -1.329  0.530  0.037
+127      densenet121          D5_blur     E2v3       Consolidation    198    0.707  0.709  0.718      1.095    0.833  0.399  0.500   3.536  0.607  0.625
+128      densenet121          D5_blur     E2v3           Pneumonia    191    0.621  0.611  0.586     -3.535   -2.525  0.050  0.167   2.350  0.150  0.329
+129      densenet121          D5_blur     E2v3        Infiltration    196    0.695  0.695  0.713      1.773    1.737  0.176  0.212   1.455  0.352  0.385
+130      densenet121          D5_blur     E2v3               Edema    203    0.849  0.848  0.857      0.751    0.847  0.367  0.268   2.060  0.578  0.442
+131      densenet121          D5_blur     E3v3       Consolidation    198    0.707  0.709  0.727      1.989    1.728  0.150  0.197   3.731  0.322  0.373
+132      densenet121          D5_blur     E3v3           Pneumonia    191    0.621  0.611  0.607     -1.415   -0.405  0.434  0.822  -0.420  0.627  0.872
+133      densenet121          D5_blur     E4v3            Effusion    206    0.792  0.786  0.801      0.869    1.481  0.330  0.063  -0.794  0.538  0.152
+134      densenet121          D5_blur     E4v3  Pleural_Thickening    199    0.719  0.715  0.710     -0.849   -0.412  0.530  0.784   2.843  0.687  0.847
+135      densenet121          D5_blur     E5v3                Mass    208    0.759  0.740  0.755     -0.348    1.505  0.803  0.317   2.101  0.889  0.482
+136      densenet121          D5_blur     E5v3              Nodule    201    0.684  0.687  0.677     -0.684   -1.010  0.632  0.478  -1.420  0.776  0.613
+137      densenet121          D5_blur     E6v3           Emphysema    203    0.736  0.734  0.687     -4.887   -4.675  0.001  0.002  -6.252  0.007  0.009
+138      densenet121          D5_blur     E7v3         Atelectasis    221    0.740  0.727  0.736     -0.421    0.977  0.716  0.421   0.906  0.837  0.573
+139      densenet121          D5_blur     E7v3        Pneumothorax    207    0.603  0.609  0.667      6.420    5.775  0.000  0.001   6.825  0.001  0.006
+   pipeline               label  n_deg_both_pos  mean_delta_raw  mean_delta_P  mean_gap verdict
+0      E1v3        Cardiomegaly               1          0.0054       -0.0086    0.0123    fail
+1      E2v3       Consolidation               1         -0.0024        0.0108    0.0128    fail
+2      E2v3           Pneumonia               1         -0.0043       -0.0121    0.0450    fail
+3      E2v3        Infiltration               0         -0.0017        0.0159    0.0067    fail
+4      E2v3               Edema               3          0.0567        0.0729    0.0645    fail
+5      E3v3       Consolidation               2          0.0043        0.0175    0.0167    fail
+6      E3v3           Pneumonia               2          0.0157        0.0079    0.0253    fail
+7      E4v3            Effusion               3          0.0052        0.0181   -0.0041    fail
+8      E4v3  Pleural_Thickening               0         -0.0147       -0.0226    0.0046    fail
+9      E5v3                Mass               1          0.0258        0.0247    0.0472    fail
+10     E5v3              Nodule               2          0.0099        0.0015    0.0091    fail
+11     E6v3           Emphysema               3          0.0108       -0.0044    0.0081    fail
+12     E7v3         Atelectasis               1          0.0184        0.0296    0.0269    fail
+13     E7v3        Pneumothorax               4          0.0423        0.0385    0.0436    PASS

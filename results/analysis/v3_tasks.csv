@@ -1,0 +1,17 @@
+Task,Pipeline,Model,AUROC RAW,AUROC pipeline,Δ vs RAW ×100,Repeats above RAW,Δ vs P ×100,p (30 pairs),q (BH),q vs P
+Cardiomegaly,E1v3,EfficientNet-B0,0.965,0.966,+0.10,2 of 3,+0.30,0.052,0.418,0.393
+Cardiomegaly,E1v3,DenseNet-121,0.971,0.963,-0.79,0 of 3,-0.55,0.052,0.418,0.393
+Airspace opacity,E2v3,EfficientNet-B0,0.947,0.947,+0.04,2 of 3,+0.14,0.935,0.935,0.317
+Airspace opacity,E2v3,DenseNet-121,0.941,0.942,+0.14,2 of 3,+0.62,0.935,0.935,0.317
+Airspace opacity,E3v3,EfficientNet-B0,0.947,0.949,+0.18,3 of 3,+0.28,0.198,0.528,0.259
+Airspace opacity,E3v3,DenseNet-121,0.941,0.947,+0.58,3 of 3,+1.06,0.198,0.528,0.259
+Pleural effusion,E4v3,EfficientNet-B0,0.978,0.973,-0.45,0 of 3,-0.53,0.903,0.935,0.195
+Pleural effusion,E4v3,DenseNet-121,0.974,0.978,+0.36,3 of 3,-0.24,0.903,0.935,0.195
+Nodule or mass,E5v3,EfficientNet-B0,0.818,0.821,+0.28,2 of 3,-1.36,0.191,0.528,0.195
+Nodule or mass,E5v3,DenseNet-121,0.821,0.841,+2.00,3 of 3,+3.04,0.191,0.528,0.195
+JSRT nodule,E5v3,EfficientNet-B0,0.741,0.748,+0.69,1 of 3,+0.83,0.781,0.935,0.375
+JSRT nodule,E5v3,DenseNet-121,0.785,0.789,+0.35,2 of 3,+1.80,0.781,0.935,0.375
+Emphysema,E6v3,EfficientNet-B0,0.962,0.962,-0.02,2 of 3,+0.20,0.869,0.935,0.356
+Emphysema,E6v3,DenseNet-121,0.963,0.961,-0.12,2 of 3,+0.80,0.869,0.935,0.356
+Atelectasis,E7v3,EfficientNet-B0,0.931,0.929,-0.27,1 of 3,-0.53,0.792,0.935,0.195
+Atelectasis,E7v3,DenseNet-121,0.933,0.934,+0.10,1 of 3,-0.63,0.792,0.935,0.195
