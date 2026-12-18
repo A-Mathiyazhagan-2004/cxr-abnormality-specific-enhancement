@@ -1,0 +1,292 @@
+comparator                                                    RAW               P         RAW           P      RAW        P           RAW             P        RAW+BM3D         RAW+NLM       RAW+DnCNN         control    RAW+BM3D     RAW+NLM   RAW+DnCNN     control RAW+BM3D  RAW+NLM RAW+DnCNN  control      RAW+BM3D       RAW+NLM     RAW+DnCNN       control
+model                                             efficientnet_b0 efficientnet_b0 densenet121 densenet121 resnet50 resnet50 convnext_tiny convnext_tiny efficientnet_b0 efficientnet_b0 efficientnet_b0 efficientnet_b0 densenet121 densenet121 densenet121 densenet121 resnet50 resnet50  resnet50 resnet50 convnext_tiny convnext_tiny convnext_tiny convnext_tiny
+degradation pipeline finding            positives                                                                                                                                                                                                                                                                                                                   
+clean       E1v3     cardiomegaly       554                   2.4             0.4         0.4         1.5      1.0      0.6           1.1           1.4             NaN             NaN             NaN             NaN         NaN         NaN         NaN         NaN      NaN      NaN       NaN      NaN           NaN           NaN           NaN           NaN
+            E2v3     any_consolidation  982                  -0.0            -1.6        -6.0        -4.5      2.3      3.5           0.3           1.0             NaN             NaN             NaN             NaN         NaN         NaN         NaN         NaN      NaN      NaN       NaN      NaN           NaN           NaN           NaN           NaN
+                     edema              106                   6.8             6.4        -5.9        -4.5     -4.3      1.6           1.1          -2.1             NaN             NaN             NaN             NaN         NaN         NaN         NaN         NaN      NaN      NaN       NaN      NaN           NaN           NaN           NaN           NaN
+            E3v3     any_consolidation  982                  -2.3            -3.9         1.8         3.3      2.9      4.1          -0.4           0.3             NaN             NaN             NaN             NaN         NaN         NaN         NaN         NaN      NaN      NaN       NaN      NaN           NaN           NaN           NaN           NaN
+            E4v3     effusion           377                   0.2            -0.2        -0.9        -0.7     -0.1     -0.3           0.3          -0.2             NaN             NaN             NaN             NaN         NaN         NaN         NaN         NaN      NaN      NaN       NaN      NaN           NaN           NaN           NaN           NaN
+                     pleural_thickening 564                   5.6             3.1        -2.8        -2.0      1.1      0.7          -0.2           0.1             NaN             NaN             NaN             NaN         NaN         NaN         NaN         NaN      NaN      NaN       NaN      NaN           NaN           NaN           NaN           NaN
+            E5v3     nodule_or_mass     731                  -2.0            -0.1         0.3         1.6     -3.9     -1.8          -2.2          -1.9             NaN             NaN             NaN             NaN         NaN         NaN         NaN         NaN      NaN      NaN       NaN      NaN           NaN           NaN           NaN           NaN
+            E6v3     emphysema          67                   -4.2            -3.9         1.0         0.2      8.5      6.0          -0.0           0.6             NaN             NaN             NaN             NaN         NaN         NaN         NaN         NaN      NaN      NaN       NaN      NaN           NaN           NaN           NaN           NaN
+            E7v3     pneumothorax       201                   2.1             1.3        -0.5        -1.1      2.5      3.6          -0.2          -0.8             NaN             NaN             NaN             NaN         NaN         NaN         NaN         NaN      NaN      NaN       NaN      NaN           NaN           NaN           NaN           NaN
+quantum_3   E1v3     cardiomegaly       554                   1.4             NaN         0.3         NaN      5.4      NaN          10.6           NaN           -21.3           -20.4           -24.1            28.8        -1.3        -2.3        -2.2         2.5    -14.0    -19.2     -32.5    -13.3           1.9           0.3          -3.1           0.4
+            E2v3     any_consolidation  982                   7.8             NaN         1.5         NaN      4.3      NaN           4.3           NaN            -4.3            -4.4           -12.0            -0.7        -1.2         2.2       -10.3        -5.0      2.0      0.8     -10.1     -0.4          -0.9           1.5          -4.6          -1.5
+                     edema              106                   9.0             NaN         9.2         NaN      8.3      NaN           9.8           NaN            14.7            14.3             8.4             6.7         0.2        -4.4        -8.2        -8.2      6.3     -5.8      -9.6     30.3           0.4          -3.6         -10.2          -4.4
+            E3v3     any_consolidation  982                  -5.9             NaN         6.9         NaN      6.0      NaN          -1.0           NaN           -18.0           -18.1           -25.7           -14.4         4.2         7.6        -4.9         0.4      3.6      2.5      -8.4      1.3          -6.2          -3.9          -9.9          -6.9
+            E4v3     effusion           377                 -11.8             NaN         8.8         NaN     12.9      NaN          10.2           NaN           -33.8           -33.2           -41.0            -1.1         2.0         0.2        -6.4         8.0      4.0     -0.4      -9.9      7.6           1.3          -0.3          -5.6           3.1
+                     pleural_thickening 564                   9.5             NaN        -6.8         NaN     28.9      NaN           5.3           NaN           -19.8           -19.5           -26.1            17.8       -14.1       -10.3       -25.9       -13.6     32.1     17.5      -1.8     24.0          -9.2         -14.6         -19.9          -3.7
+            E5v3     nodule_or_mass     731                  15.4             NaN        10.7         NaN      4.7      NaN          11.1           NaN             0.5            -1.1            -5.3            11.6        10.1        11.5         2.3         1.7     12.3      3.1       0.4     -5.6           1.9           0.2          -4.1           2.9
+            E6v3     emphysema          67                    0.8             NaN        11.2         NaN     -0.7      NaN          -4.6           NaN           -27.7           -25.4           -29.5             8.6        -8.9        -1.6       -24.5         8.5      3.5      6.4     -31.7     -1.9         -11.1         -10.3         -21.7          -6.0
+            E7v3     pneumothorax       201                  12.0             NaN        23.1         NaN     11.9      NaN          11.8           NaN           -10.4            -0.4           -15.2            -2.2        -0.5         2.6        -7.8        -5.0      0.1     -1.3      -8.3      1.3           4.8           5.1         -10.0           0.7
+    degradation pipeline             finding  positives      n            model comparator     auc     ref    delta       p       q
+0         clean     E1v3        cardiomegaly        554  10440  efficientnet_b0        RAW  0.9150  0.8912   2.3788  0.0000  0.0000
+1         clean     E1v3        cardiomegaly        554  10440  efficientnet_b0          P  0.9150  0.9114   0.3558  0.2714  0.3619
+2         clean     E1v3        cardiomegaly        554  10440      densenet121        RAW  0.9303  0.9262   0.4057  0.0757  0.1239
+3         clean     E1v3        cardiomegaly        554  10440      densenet121          P  0.9303  0.9149   1.5365  0.0000  0.0000
+4         clean     E1v3        cardiomegaly        554  10440         resnet50        RAW  0.9236  0.9137   0.9918  0.0020  0.0045
+5         clean     E1v3        cardiomegaly        554  10440         resnet50          P  0.9236  0.9176   0.6029  0.0208  0.0374
+6         clean     E1v3        cardiomegaly        554  10440    convnext_tiny        RAW  0.9328  0.9221   1.0709  0.0000  0.0000
+7         clean     E1v3        cardiomegaly        554  10440    convnext_tiny          P  0.9328  0.9193   1.3520  0.0000  0.0000
+8         clean     E2v3   any_consolidation        982  10440  efficientnet_b0        RAW  0.8029  0.8033  -0.0411  0.9402  0.9593
+9         clean     E2v3   any_consolidation        982  10440  efficientnet_b0          P  0.8029  0.8194  -1.6488  0.0006  0.0015
+10        clean     E2v3   any_consolidation        982  10440      densenet121        RAW  0.7511  0.8111  -5.9972  0.0000  0.0000
+11        clean     E2v3   any_consolidation        982  10440      densenet121          P  0.7511  0.7963  -4.5170  0.0000  0.0000
+12        clean     E2v3   any_consolidation        982  10440         resnet50        RAW  0.7813  0.7584   2.2903  0.0003  0.0008
+13        clean     E2v3   any_consolidation        982  10440         resnet50          P  0.7813  0.7466   3.4653  0.0000  0.0000
+14        clean     E2v3   any_consolidation        982  10440    convnext_tiny        RAW  0.8308  0.8282   0.2542  0.5454  0.7013
+15        clean     E2v3   any_consolidation        982  10440    convnext_tiny          P  0.8308  0.8211   0.9695  0.0179  0.0340
+16        clean     E2v3               edema        106  10440  efficientnet_b0        RAW  0.8831  0.8150   6.8076  0.0000  0.0000
+17        clean     E2v3               edema        106  10440  efficientnet_b0          P  0.8831  0.8188   6.4331  0.0000  0.0000
+18        clean     E2v3               edema        106  10440      densenet121        RAW  0.8346  0.8938  -5.9169  0.0000  0.0000
+19        clean     E2v3               edema        106  10440      densenet121          P  0.8346  0.8796  -4.4940  0.0003  0.0008
+20        clean     E2v3               edema        106  10440         resnet50        RAW  0.8262  0.8688  -4.2638  0.0056  0.0111
+21        clean     E2v3               edema        106  10440         resnet50          P  0.8262  0.8104   1.5776  0.3443  0.4131
+22        clean     E2v3               edema        106  10440    convnext_tiny        RAW  0.9021  0.8908   1.1298  0.2469  0.3696
+23        clean     E2v3               edema        106  10440    convnext_tiny          P  0.9021  0.9233  -2.1128  0.0047  0.0100
+24        clean     E3v3   any_consolidation        982  10440  efficientnet_b0        RAW  0.7807  0.8033  -2.2651  0.0000  0.0001
+25        clean     E3v3   any_consolidation        982  10440  efficientnet_b0          P  0.7807  0.8194  -3.8727  0.0000  0.0000
+26        clean     E3v3   any_consolidation        982  10440      densenet121        RAW  0.8295  0.8111   1.8384  0.0000  0.0001
+27        clean     E3v3   any_consolidation        982  10440      densenet121          P  0.8295  0.7963   3.3186  0.0000  0.0000
+28        clean     E3v3   any_consolidation        982  10440         resnet50        RAW  0.7874  0.7584   2.9039  0.0000  0.0000
+29        clean     E3v3   any_consolidation        982  10440         resnet50          P  0.7874  0.7466   4.0790  0.0000  0.0000
+30        clean     E3v3   any_consolidation        982  10440    convnext_tiny        RAW  0.8241  0.8282  -0.4092  0.3182  0.4406
+31        clean     E3v3   any_consolidation        982  10440    convnext_tiny          P  0.8241  0.8211   0.3061  0.4216  0.4896
+32        clean     E4v3            effusion        377  10440  efficientnet_b0        RAW  0.9308  0.9285   0.2271  0.6271  0.7305
+33        clean     E4v3            effusion        377  10440  efficientnet_b0          P  0.9308  0.9330  -0.2241  0.5941  0.6481
+34        clean     E4v3            effusion        377  10440      densenet121        RAW  0.9381  0.9467  -0.8534  0.0159  0.0273
+35        clean     E4v3            effusion        377  10440      densenet121          P  0.9381  0.9452  -0.7078  0.0487  0.0797
+36        clean     E4v3            effusion        377  10440         resnet50        RAW  0.9430  0.9441  -0.1121  0.7794  0.8365
+37        clean     E4v3            effusion        377  10440         resnet50          P  0.9430  0.9464  -0.3414  0.3051  0.3923
+38        clean     E4v3            effusion        377  10440    convnext_tiny        RAW  0.9410  0.9375   0.3482  0.2567  0.3696
+39        clean     E4v3            effusion        377  10440    convnext_tiny          P  0.9410  0.9427  -0.1664  0.5040  0.5670
+40        clean     E4v3  pleural_thickening        564  10440  efficientnet_b0        RAW  0.8758  0.8199   5.5887  0.0000  0.0000
+41        clean     E4v3  pleural_thickening        564  10440  efficientnet_b0          P  0.8758  0.8448   3.0990  0.0000  0.0000
+42        clean     E4v3  pleural_thickening        564  10440      densenet121        RAW  0.8478  0.8755  -2.7652  0.0000  0.0000
+43        clean     E4v3  pleural_thickening        564  10440      densenet121          P  0.8478  0.8677  -1.9820  0.0001  0.0002
+44        clean     E4v3  pleural_thickening        564  10440         resnet50        RAW  0.8393  0.8284   1.0923  0.0927  0.1451
+45        clean     E4v3  pleural_thickening        564  10440         resnet50          P  0.8393  0.8321   0.7156  0.2443  0.3382
+46        clean     E4v3  pleural_thickening        564  10440    convnext_tiny        RAW  0.8388  0.8408  -0.2001  0.6290  0.7305
+47        clean     E4v3  pleural_thickening        564  10440    convnext_tiny          P  0.8388  0.8382   0.0589  0.8719  0.8949
+48        clean     E5v3      nodule_or_mass        731  10440  efficientnet_b0        RAW  0.7180  0.7375  -1.9561  0.0040  0.0085
+49        clean     E5v3      nodule_or_mass        731  10440  efficientnet_b0          P  0.7180  0.7189  -0.0895  0.8949  0.8949
+50        clean     E5v3      nodule_or_mass        731  10440      densenet121        RAW  0.7623  0.7597   0.2549  0.7318  0.8233
+51        clean     E5v3      nodule_or_mass        731  10440      densenet121          P  0.7623  0.7458   1.6441  0.0266  0.0456
+52        clean     E5v3      nodule_or_mass        731  10440         resnet50        RAW  0.7351  0.7741  -3.9006  0.0000  0.0000
+53        clean     E5v3      nodule_or_mass        731  10440         resnet50          P  0.7351  0.7535  -1.8348  0.0172  0.0340
+54        clean     E5v3      nodule_or_mass        731  10440    convnext_tiny        RAW  0.7398  0.7615  -2.1675  0.0002  0.0005
+55        clean     E5v3      nodule_or_mass        731  10440    convnext_tiny          P  0.7398  0.7590  -1.9155  0.0010  0.0022
+56        clean     E6v3           emphysema         67  10440  efficientnet_b0        RAW  0.8815  0.9233  -4.1845  0.0002  0.0004
+57        clean     E6v3           emphysema         67  10440  efficientnet_b0          P  0.8815  0.9205  -3.9019  0.0008  0.0020
+58        clean     E6v3           emphysema         67  10440      densenet121        RAW  0.8811  0.8710   1.0137  0.3737  0.4983
+59        clean     E6v3           emphysema         67  10440      densenet121          P  0.8811  0.8792   0.1926  0.8681  0.8949
+60        clean     E6v3           emphysema         67  10440         resnet50        RAW  0.9131  0.8278   8.5324  0.0000  0.0000
+61        clean     E6v3           emphysema         67  10440         resnet50          P  0.9131  0.8530   6.0147  0.0001  0.0002
+62        clean     E6v3           emphysema         67  10440    convnext_tiny        RAW  0.8960  0.8964  -0.0345  0.9593  0.9593
+63        clean     E6v3           emphysema         67  10440    convnext_tiny          P  0.8960  0.8904   0.5685  0.3359  0.4131
+64        clean     E7v3        pneumothorax        201  10440  efficientnet_b0        RAW  0.8858  0.8649   2.0854  0.0101  0.0192
+65        clean     E7v3        pneumothorax        201  10440  efficientnet_b0          P  0.8858  0.8726   1.3212  0.0666  0.1043
+66        clean     E7v3        pneumothorax        201  10440      densenet121        RAW  0.8771  0.8823  -0.5198  0.5834  0.7242
+67        clean     E7v3        pneumothorax        201  10440      densenet121          P  0.8771  0.8886  -1.1487  0.2018  0.2906
+68        clean     E7v3        pneumothorax        201  10440         resnet50        RAW  0.8982  0.8729   2.5297  0.0112  0.0202
+69        clean     E7v3        pneumothorax        201  10440         resnet50          P  0.8982  0.8619   3.6307  0.0005  0.0013
+70        clean     E7v3        pneumothorax        201  10440    convnext_tiny        RAW  0.8866  0.8885  -0.1897  0.7900  0.8365
+71        clean     E7v3        pneumothorax        201  10440    convnext_tiny          P  0.8866  0.8942  -0.7652  0.1838  0.2757
+72    quantum_3     E1v3        cardiomegaly        554  10440  efficientnet_b0        RAW  0.6515  0.6373   1.4137  0.3251  0.3829
+73    quantum_3     E1v3        cardiomegaly        554  10440  efficientnet_b0   RAW+BM3D  0.6515  0.8647 -21.3236  0.0000  0.0000
+74    quantum_3     E1v3        cardiomegaly        554  10440  efficientnet_b0    RAW+NLM  0.6515  0.8560 -20.4489  0.0000  0.0000
+75    quantum_3     E1v3        cardiomegaly        554  10440  efficientnet_b0  RAW+DnCNN  0.6515  0.8928 -24.1335  0.0000  0.0000
+76    quantum_3     E1v3        cardiomegaly        554  10440  efficientnet_b0    control  0.6515  0.3631  28.8368  0.0000  0.0000
+77    quantum_3     E1v3        cardiomegaly        554  10440      densenet121        RAW  0.8885  0.8852   0.3330  0.5006  0.5667
+78    quantum_3     E1v3        cardiomegaly        554  10440      densenet121   RAW+BM3D  0.8885  0.9012  -1.2753  0.0575  0.0790
+79    quantum_3     E1v3        cardiomegaly        554  10440      densenet121    RAW+NLM  0.8885  0.9112  -2.2668  0.0001  0.0003
+80    quantum_3     E1v3        cardiomegaly        554  10440      densenet121  RAW+DnCNN  0.8885  0.9107  -2.2204  0.0002  0.0004
+81    quantum_3     E1v3        cardiomegaly        554  10440      densenet121    control  0.8885  0.8640   2.4525  0.0000  0.0000
+82    quantum_3     E1v3        cardiomegaly        554  10440         resnet50        RAW  0.5677  0.5135   5.4148  0.0001  0.0002
+83    quantum_3     E1v3        cardiomegaly        554  10440         resnet50   RAW+BM3D  0.5677  0.7074 -13.9727  0.0000  0.0000
+84    quantum_3     E1v3        cardiomegaly        554  10440         resnet50    RAW+NLM  0.5677  0.7601 -19.2404  0.0000  0.0000
+85    quantum_3     E1v3        cardiomegaly        554  10440         resnet50  RAW+DnCNN  0.5677  0.8925 -32.4784  0.0000  0.0000
+86    quantum_3     E1v3        cardiomegaly        554  10440         resnet50    control  0.5677  0.7009 -13.3242  0.0000  0.0000
+87    quantum_3     E1v3        cardiomegaly        554  10440    convnext_tiny        RAW  0.8728  0.7666  10.6186  0.0000  0.0000
+88    quantum_3     E1v3        cardiomegaly        554  10440    convnext_tiny   RAW+BM3D  0.8728  0.8540   1.8749  0.0022  0.0035
+89    quantum_3     E1v3        cardiomegaly        554  10440    convnext_tiny    RAW+NLM  0.8728  0.8701   0.2612  0.6918  0.7407
+90    quantum_3     E1v3        cardiomegaly        554  10440    convnext_tiny  RAW+DnCNN  0.8728  0.9036  -3.0803  0.0000  0.0000
+91    quantum_3     E1v3        cardiomegaly        554  10440    convnext_tiny    control  0.8728  0.8689   0.3815  0.4024  0.4704
+92    quantum_3     E2v3   any_consolidation        982  10440  efficientnet_b0        RAW  0.6632  0.5854   7.7822  0.0000  0.0000
+93    quantum_3     E2v3   any_consolidation        982  10440  efficientnet_b0   RAW+BM3D  0.6632  0.7061  -4.2879  0.0000  0.0000
+94    quantum_3     E2v3   any_consolidation        982  10440  efficientnet_b0    RAW+NLM  0.6632  0.7075  -4.4300  0.0000  0.0000
+95    quantum_3     E2v3   any_consolidation        982  10440  efficientnet_b0  RAW+DnCNN  0.6632  0.7829 -11.9658  0.0000  0.0000
+96    quantum_3     E2v3   any_consolidation        982  10440  efficientnet_b0    control  0.6632  0.6700  -0.6716  0.4431  0.5145
+97    quantum_3     E2v3   any_consolidation        982  10440      densenet121        RAW  0.6606  0.6460   1.4688  0.2035  0.2562
+98    quantum_3     E2v3   any_consolidation        982  10440      densenet121   RAW+BM3D  0.6606  0.6722  -1.1543  0.2923  0.3484
+99    quantum_3     E2v3   any_consolidation        982  10440      densenet121    RAW+NLM  0.6606  0.6384   2.2273  0.0594  0.0804
+100   quantum_3     E2v3   any_consolidation        982  10440      densenet121  RAW+DnCNN  0.6606  0.7637 -10.3040  0.0000  0.0000
+101   quantum_3     E2v3   any_consolidation        982  10440      densenet121    control  0.6606  0.7102  -4.9570  0.0000  0.0000
+102   quantum_3     E2v3   any_consolidation        982  10440         resnet50        RAW  0.6577  0.6145   4.3146  0.0002  0.0003
+103   quantum_3     E2v3   any_consolidation        982  10440         resnet50   RAW+BM3D  0.6577  0.6380   1.9715  0.0909  0.1195
+104   quantum_3     E2v3   any_consolidation        982  10440         resnet50    RAW+NLM  0.6577  0.6496   0.8050  0.4877  0.5556
+105   quantum_3     E2v3   any_consolidation        982  10440         resnet50  RAW+DnCNN  0.6577  0.7587 -10.0964  0.0000  0.0000
+106   quantum_3     E2v3   any_consolidation        982  10440         resnet50    control  0.6577  0.6613  -0.3593  0.6878  0.7407
+107   quantum_3     E2v3   any_consolidation        982  10440    convnext_tiny        RAW  0.7318  0.6886   4.3191  0.0000  0.0000
+108   quantum_3     E2v3   any_consolidation        982  10440    convnext_tiny   RAW+BM3D  0.7318  0.7406  -0.8862  0.2411  0.2912
+109   quantum_3     E2v3   any_consolidation        982  10440    convnext_tiny    RAW+NLM  0.7318  0.7167   1.5071  0.0536  0.0742
+110   quantum_3     E2v3   any_consolidation        982  10440    convnext_tiny  RAW+DnCNN  0.7318  0.7775  -4.5742  0.0000  0.0000
+111   quantum_3     E2v3   any_consolidation        982  10440    convnext_tiny    control  0.7318  0.7469  -1.5171  0.0074  0.0114
+112   quantum_3     E2v3               edema        106  10440  efficientnet_b0        RAW  0.8348  0.7451   8.9777  0.0005  0.0008
+113   quantum_3     E2v3               edema        106  10440  efficientnet_b0   RAW+BM3D  0.8348  0.6882  14.6669  0.0000  0.0000
+114   quantum_3     E2v3               edema        106  10440  efficientnet_b0    RAW+NLM  0.8348  0.6918  14.3087  0.0001  0.0002
+115   quantum_3     E2v3               edema        106  10440  efficientnet_b0  RAW+DnCNN  0.8348  0.7513   8.3548  0.0079  0.0119
+116   quantum_3     E2v3               edema        106  10440  efficientnet_b0    control  0.8348  0.7674   6.7414  0.0075  0.0114
+117   quantum_3     E2v3               edema        106  10440      densenet121        RAW  0.7172  0.6252   9.1990  0.0080  0.0119
+118   quantum_3     E2v3               edema        106  10440      densenet121   RAW+BM3D  0.7172  0.7150   0.2234  0.9408  0.9461
+119   quantum_3     E2v3               edema        106  10440      densenet121    RAW+NLM  0.7172  0.7613  -4.4128  0.1370  0.1748
+120   quantum_3     E2v3               edema        106  10440      densenet121  RAW+DnCNN  0.7172  0.7992  -8.1975  0.0011  0.0018
+121   quantum_3     E2v3               edema        106  10440      densenet121    control  0.7172  0.7989  -8.1675  0.0002  0.0003
+122   quantum_3     E2v3               edema        106  10440         resnet50        RAW  0.6697  0.5863   8.3408  0.0080  0.0119
+123   quantum_3     E2v3               edema        106  10440         resnet50   RAW+BM3D  0.6697  0.6070   6.2717  0.1474  0.1868
+124   quantum_3     E2v3               edema        106  10440         resnet50    RAW+NLM  0.6697  0.7278  -5.8053  0.1211  0.1557
+125   quantum_3     E2v3               edema        106  10440         resnet50  RAW+DnCNN  0.6697  0.7659  -9.6224  0.0036  0.0056
+126   quantum_3     E2v3               edema        106  10440         resnet50    control  0.6697  0.3667  30.3046  0.0000  0.0000
+127   quantum_3     E2v3               edema        106  10440    convnext_tiny        RAW  0.7119  0.6143   9.7605  0.0005  0.0008
+128   quantum_3     E2v3               edema        106  10440    convnext_tiny   RAW+BM3D  0.7119  0.7079   0.4023  0.8913  0.9013
+129   quantum_3     E2v3               edema        106  10440    convnext_tiny    RAW+NLM  0.7119  0.7476  -3.5703  0.2123  0.2654
+130   quantum_3     E2v3               edema        106  10440    convnext_tiny  RAW+DnCNN  0.7119  0.8143 -10.2393  0.0001  0.0002
+131   quantum_3     E2v3               edema        106  10440    convnext_tiny    control  0.7119  0.7564  -4.4474  0.0125  0.0182
+132   quantum_3     E3v3   any_consolidation        982  10440  efficientnet_b0        RAW  0.5262  0.5854  -5.9221  0.0000  0.0000
+133   quantum_3     E3v3   any_consolidation        982  10440  efficientnet_b0   RAW+BM3D  0.5262  0.7061 -17.9923  0.0000  0.0000
+134   quantum_3     E3v3   any_consolidation        982  10440  efficientnet_b0    RAW+NLM  0.5262  0.7075 -18.1344  0.0000  0.0000
+135   quantum_3     E3v3   any_consolidation        982  10440  efficientnet_b0  RAW+DnCNN  0.5262  0.7829 -25.6702  0.0000  0.0000
+136   quantum_3     E3v3   any_consolidation        982  10440  efficientnet_b0    control  0.5262  0.6700 -14.3760  0.0000  0.0000
+137   quantum_3     E3v3   any_consolidation        982  10440      densenet121        RAW  0.7145  0.6460   6.8566  0.0000  0.0000
+138   quantum_3     E3v3   any_consolidation        982  10440      densenet121   RAW+BM3D  0.7145  0.6722   4.2335  0.0000  0.0000
+139   quantum_3     E3v3   any_consolidation        982  10440      densenet121    RAW+NLM  0.7145  0.6384   7.6151  0.0000  0.0000
+140   quantum_3     E3v3   any_consolidation        982  10440      densenet121  RAW+DnCNN  0.7145  0.7637  -4.9162  0.0000  0.0000
+141   quantum_3     E3v3   any_consolidation        982  10440      densenet121    control  0.7145  0.7102   0.4308  0.5666  0.6335
+142   quantum_3     E3v3   any_consolidation        982  10440         resnet50        RAW  0.6742  0.6145   5.9662  0.0000  0.0000
+143   quantum_3     E3v3   any_consolidation        982  10440         resnet50   RAW+BM3D  0.6742  0.6380   3.6232  0.0009  0.0015
+144   quantum_3     E3v3   any_consolidation        982  10440         resnet50    RAW+NLM  0.6742  0.6496   2.4566  0.0315  0.0447
+145   quantum_3     E3v3   any_consolidation        982  10440         resnet50  RAW+DnCNN  0.6742  0.7587  -8.4447  0.0000  0.0000
+146   quantum_3     E3v3   any_consolidation        982  10440         resnet50    control  0.6742  0.6613   1.2924  0.2173  0.2679
+147   quantum_3     E3v3   any_consolidation        982  10440    convnext_tiny        RAW  0.6781  0.6886  -1.0444  0.2366  0.2877
+148   quantum_3     E3v3   any_consolidation        982  10440    convnext_tiny   RAW+BM3D  0.6781  0.7406  -6.2497  0.0000  0.0000
+149   quantum_3     E3v3   any_consolidation        982  10440    convnext_tiny    RAW+NLM  0.6781  0.7167  -3.8564  0.0000  0.0001
+150   quantum_3     E3v3   any_consolidation        982  10440    convnext_tiny  RAW+DnCNN  0.6781  0.7775  -9.9377  0.0000  0.0000
+151   quantum_3     E3v3   any_consolidation        982  10440    convnext_tiny    control  0.6781  0.7469  -6.8806  0.0000  0.0000
+152   quantum_3     E4v3            effusion        377  10440  efficientnet_b0        RAW  0.4963  0.6147 -11.8438  0.0000  0.0000
+153   quantum_3     E4v3            effusion        377  10440  efficientnet_b0   RAW+BM3D  0.4963  0.8341 -33.7796  0.0000  0.0000
+154   quantum_3     E4v3            effusion        377  10440  efficientnet_b0    RAW+NLM  0.4963  0.8284 -33.2106  0.0000  0.0000
+155   quantum_3     E4v3            effusion        377  10440  efficientnet_b0  RAW+DnCNN  0.4963  0.9060 -40.9749  0.0000  0.0000
+156   quantum_3     E4v3            effusion        377  10440  efficientnet_b0    control  0.4963  0.5071  -1.0805  0.5824  0.6431
+157   quantum_3     E4v3            effusion        377  10440      densenet121        RAW  0.8558  0.7680   8.7812  0.0000  0.0000
+158   quantum_3     E4v3            effusion        377  10440      densenet121   RAW+BM3D  0.8558  0.8360   1.9814  0.0086  0.0126
+159   quantum_3     E4v3            effusion        377  10440      densenet121    RAW+NLM  0.8558  0.8534   0.2438  0.7680  0.8085
+160   quantum_3     E4v3            effusion        377  10440      densenet121  RAW+DnCNN  0.8558  0.9195  -6.3720  0.0000  0.0000
+161   quantum_3     E4v3            effusion        377  10440      densenet121    control  0.8558  0.7753   8.0467  0.0000  0.0000
+162   quantum_3     E4v3            effusion        377  10440         resnet50        RAW  0.7992  0.6697  12.9463  0.0000  0.0000
+163   quantum_3     E4v3            effusion        377  10440         resnet50   RAW+BM3D  0.7992  0.7594   3.9774  0.0007  0.0012
+164   quantum_3     E4v3            effusion        377  10440         resnet50    RAW+NLM  0.7992  0.8027  -0.3500  0.7409  0.7845
+165   quantum_3     E4v3            effusion        377  10440         resnet50  RAW+DnCNN  0.7992  0.8980  -9.8825  0.0000  0.0000
+166   quantum_3     E4v3            effusion        377  10440         resnet50    control  0.7992  0.7232   7.5941  0.0000  0.0000
+167   quantum_3     E4v3            effusion        377  10440    convnext_tiny        RAW  0.8558  0.7538  10.1968  0.0000  0.0000
+168   quantum_3     E4v3            effusion        377  10440    convnext_tiny   RAW+BM3D  0.8558  0.8430   1.2719  0.0883  0.1168
+169   quantum_3     E4v3            effusion        377  10440    convnext_tiny    RAW+NLM  0.8558  0.8590  -0.3280  0.6380  0.7003
+170   quantum_3     E4v3            effusion        377  10440    convnext_tiny  RAW+DnCNN  0.8558  0.9121  -5.6342  0.0000  0.0000
+171   quantum_3     E4v3            effusion        377  10440    convnext_tiny    control  0.8558  0.8250   3.0709  0.0000  0.0000
+172   quantum_3     E4v3  pleural_thickening        564  10440  efficientnet_b0        RAW  0.5373  0.4426   9.4747  0.0000  0.0000
+173   quantum_3     E4v3  pleural_thickening        564  10440  efficientnet_b0   RAW+BM3D  0.5373  0.7350 -19.7658  0.0000  0.0000
+174   quantum_3     E4v3  pleural_thickening        564  10440  efficientnet_b0    RAW+NLM  0.5373  0.7320 -19.4649  0.0000  0.0000
+175   quantum_3     E4v3  pleural_thickening        564  10440  efficientnet_b0  RAW+DnCNN  0.5373  0.7983 -26.0944  0.0000  0.0000
+176   quantum_3     E4v3  pleural_thickening        564  10440  efficientnet_b0    control  0.5373  0.3598  17.7538  0.0000  0.0000
+177   quantum_3     E4v3  pleural_thickening        564  10440      densenet121        RAW  0.5380  0.6061  -6.8103  0.0001  0.0002
+178   quantum_3     E4v3  pleural_thickening        564  10440      densenet121   RAW+BM3D  0.5380  0.6792 -14.1233  0.0000  0.0000
+179   quantum_3     E4v3  pleural_thickening        564  10440      densenet121    RAW+NLM  0.5380  0.6408 -10.2766  0.0000  0.0000
+180   quantum_3     E4v3  pleural_thickening        564  10440      densenet121  RAW+DnCNN  0.5380  0.7971 -25.9080  0.0000  0.0000
+181   quantum_3     E4v3  pleural_thickening        564  10440      densenet121    control  0.5380  0.6737 -13.5688  0.0000  0.0000
+182   quantum_3     E4v3  pleural_thickening        564  10440         resnet50        RAW  0.6838  0.3951  28.8624  0.0000  0.0000
+183   quantum_3     E4v3  pleural_thickening        564  10440         resnet50   RAW+BM3D  0.6838  0.3631  32.0693  0.0000  0.0000
+184   quantum_3     E4v3  pleural_thickening        564  10440         resnet50    RAW+NLM  0.6838  0.5086  17.5140  0.0000  0.0000
+185   quantum_3     E4v3  pleural_thickening        564  10440         resnet50  RAW+DnCNN  0.6838  0.7016  -1.7786  0.2165  0.2679
+186   quantum_3     E4v3  pleural_thickening        564  10440         resnet50    control  0.6838  0.4440  23.9784  0.0000  0.0000
+187   quantum_3     E4v3  pleural_thickening        564  10440    convnext_tiny        RAW  0.5994  0.5467   5.2642  0.0000  0.0000
+188   quantum_3     E4v3  pleural_thickening        564  10440    convnext_tiny   RAW+BM3D  0.5994  0.6909  -9.1548  0.0000  0.0000
+189   quantum_3     E4v3  pleural_thickening        564  10440    convnext_tiny    RAW+NLM  0.5994  0.7454 -14.6045  0.0000  0.0000
+190   quantum_3     E4v3  pleural_thickening        564  10440    convnext_tiny  RAW+DnCNN  0.5994  0.7981 -19.8683  0.0000  0.0000
+191   quantum_3     E4v3  pleural_thickening        564  10440    convnext_tiny    control  0.5994  0.6366  -3.7190  0.0000  0.0000
+192   quantum_3     E5v3      nodule_or_mass        731  10440  efficientnet_b0        RAW  0.5690  0.4150  15.3968  0.0000  0.0000
+193   quantum_3     E5v3      nodule_or_mass        731  10440  efficientnet_b0   RAW+BM3D  0.5690  0.5637   0.5261  0.6620  0.7222
+194   quantum_3     E5v3      nodule_or_mass        731  10440  efficientnet_b0    RAW+NLM  0.5690  0.5796  -1.0612  0.3254  0.3829
+195   quantum_3     E5v3      nodule_or_mass        731  10440  efficientnet_b0  RAW+DnCNN  0.5690  0.6215  -5.2522  0.0001  0.0002
+196   quantum_3     E5v3      nodule_or_mass        731  10440  efficientnet_b0    control  0.5690  0.4530  11.6003  0.0000  0.0000
+197   quantum_3     E5v3      nodule_or_mass        731  10440      densenet121        RAW  0.6337  0.5266  10.7094  0.0000  0.0000
+198   quantum_3     E5v3      nodule_or_mass        731  10440      densenet121   RAW+BM3D  0.6337  0.5329  10.0778  0.0000  0.0000
+199   quantum_3     E5v3      nodule_or_mass        731  10440      densenet121    RAW+NLM  0.6337  0.5184  11.5285  0.0000  0.0000
+200   quantum_3     E5v3      nodule_or_mass        731  10440      densenet121  RAW+DnCNN  0.6337  0.6112   2.2509  0.1154  0.1494
+201   quantum_3     E5v3      nodule_or_mass        731  10440      densenet121    control  0.6337  0.6166   1.7115  0.0718  0.0958
+202   quantum_3     E5v3      nodule_or_mass        731  10440         resnet50        RAW  0.5648  0.5178   4.6951  0.0005  0.0009
+203   quantum_3     E5v3      nodule_or_mass        731  10440         resnet50   RAW+BM3D  0.5648  0.4414  12.3419  0.0000  0.0000
+204   quantum_3     E5v3      nodule_or_mass        731  10440         resnet50    RAW+NLM  0.5648  0.5335   3.1274  0.0366  0.0515
+205   quantum_3     E5v3      nodule_or_mass        731  10440         resnet50  RAW+DnCNN  0.5648  0.5612   0.3603  0.8063  0.8389
+206   quantum_3     E5v3      nodule_or_mass        731  10440         resnet50    control  0.5648  0.6206  -5.5838  0.0000  0.0000
+207   quantum_3     E5v3      nodule_or_mass        731  10440    convnext_tiny        RAW  0.6416  0.5308  11.0809  0.0000  0.0000
+208   quantum_3     E5v3      nodule_or_mass        731  10440    convnext_tiny   RAW+BM3D  0.6416  0.6231   1.8579  0.0582  0.0794
+209   quantum_3     E5v3      nodule_or_mass        731  10440    convnext_tiny    RAW+NLM  0.6416  0.6396   0.2045  0.8239  0.8523
+210   quantum_3     E5v3      nodule_or_mass        731  10440    convnext_tiny  RAW+DnCNN  0.6416  0.6826  -4.0987  0.0005  0.0008
+211   quantum_3     E5v3      nodule_or_mass        731  10440    convnext_tiny    control  0.6416  0.6122   2.9430  0.0073  0.0114
+212   quantum_3     E6v3           emphysema         67  10440  efficientnet_b0        RAW  0.5737  0.5653   0.8385  0.8665  0.8812
+213   quantum_3     E6v3           emphysema         67  10440  efficientnet_b0   RAW+BM3D  0.5737  0.8505 -27.6806  0.0000  0.0000
+214   quantum_3     E6v3           emphysema         67  10440  efficientnet_b0    RAW+NLM  0.5737  0.8275 -25.3780  0.0000  0.0000
+215   quantum_3     E6v3           emphysema         67  10440  efficientnet_b0  RAW+DnCNN  0.5737  0.8689 -29.5205  0.0000  0.0000
+216   quantum_3     E6v3           emphysema         67  10440  efficientnet_b0    control  0.5737  0.4875   8.6210  0.0510  0.0712
+217   quantum_3     E6v3           emphysema         67  10440      densenet121        RAW  0.6128  0.5008  11.1976  0.0004  0.0006
+218   quantum_3     E6v3           emphysema         67  10440      densenet121   RAW+BM3D  0.6128  0.7017  -8.8893  0.0184  0.0264
+219   quantum_3     E6v3           emphysema         67  10440      densenet121    RAW+NLM  0.6128  0.6286  -1.5764  0.6955  0.7407
+220   quantum_3     E6v3           emphysema         67  10440      densenet121  RAW+DnCNN  0.6128  0.8578 -24.5000  0.0000  0.0000
+221   quantum_3     E6v3           emphysema         67  10440      densenet121    control  0.6128  0.5279   8.4903  0.0114  0.0167
+222   quantum_3     E6v3           emphysema         67  10440         resnet50        RAW  0.5619  0.5692  -0.7333  0.8630  0.8812
+223   quantum_3     E6v3           emphysema         67  10440         resnet50   RAW+BM3D  0.5619  0.5272   3.4690  0.5174  0.5821
+224   quantum_3     E6v3           emphysema         67  10440         resnet50    RAW+NLM  0.5619  0.4976   6.4271  0.2347  0.2874
+225   quantum_3     E6v3           emphysema         67  10440         resnet50  RAW+DnCNN  0.5619  0.8793 -31.7402  0.0000  0.0000
+226   quantum_3     E6v3           emphysema         67  10440         resnet50    control  0.5619  0.5813  -1.9439  0.6948  0.7407
+227   quantum_3     E6v3           emphysema         67  10440    convnext_tiny        RAW  0.6719  0.7183  -4.6354  0.0620  0.0833
+228   quantum_3     E6v3           emphysema         67  10440    convnext_tiny   RAW+BM3D  0.6719  0.7830 -11.1056  0.0000  0.0000
+229   quantum_3     E6v3           emphysema         67  10440    convnext_tiny    RAW+NLM  0.6719  0.7748 -10.2877  0.0008  0.0013
+230   quantum_3     E6v3           emphysema         67  10440    convnext_tiny  RAW+DnCNN  0.6719  0.8891 -21.7200  0.0000  0.0000
+231   quantum_3     E6v3           emphysema         67  10440    convnext_tiny    control  0.6719  0.7316  -5.9640  0.0150  0.0215
+232   quantum_3     E7v3        pneumothorax        201  10440  efficientnet_b0        RAW  0.6241  0.5043  11.9826  0.0000  0.0000
+233   quantum_3     E7v3        pneumothorax        201  10440  efficientnet_b0   RAW+BM3D  0.6241  0.7278 -10.3683  0.0000  0.0000
+234   quantum_3     E7v3        pneumothorax        201  10440  efficientnet_b0    RAW+NLM  0.6241  0.6277  -0.3596  0.8388  0.8627
+235   quantum_3     E7v3        pneumothorax        201  10440  efficientnet_b0  RAW+DnCNN  0.6241  0.7757 -15.1534  0.0000  0.0000
+236   quantum_3     E7v3        pneumothorax        201  10440  efficientnet_b0    control  0.6241  0.6461  -2.1996  0.2429  0.2915
+237   quantum_3     E7v3        pneumothorax        201  10440      densenet121        RAW  0.6931  0.4620  23.1099  0.0000  0.0000
+238   quantum_3     E7v3        pneumothorax        201  10440      densenet121   RAW+BM3D  0.6931  0.6977  -0.4669  0.7927  0.8296
+239   quantum_3     E7v3        pneumothorax        201  10440      densenet121    RAW+NLM  0.6931  0.6667   2.6399  0.1065  0.1389
+240   quantum_3     E7v3        pneumothorax        201  10440      densenet121  RAW+DnCNN  0.6931  0.7711  -7.8054  0.0000  0.0000
+241   quantum_3     E7v3        pneumothorax        201  10440      densenet121    control  0.6931  0.7428  -4.9745  0.0055  0.0086
+242   quantum_3     E7v3        pneumothorax        201  10440         resnet50        RAW  0.6468  0.5282  11.8596  0.0000  0.0000
+243   quantum_3     E7v3        pneumothorax        201  10440         resnet50   RAW+BM3D  0.6468  0.6459   0.0905  0.9609  0.9609
+244   quantum_3     E7v3        pneumothorax        201  10440         resnet50    RAW+NLM  0.6468  0.6599  -1.3074  0.4473  0.5162
+245   quantum_3     E7v3        pneumothorax        201  10440         resnet50  RAW+DnCNN  0.6468  0.7300  -8.3162  0.0000  0.0000
+246   quantum_3     E7v3        pneumothorax        201  10440         resnet50    control  0.6468  0.6334   1.3488  0.4560  0.5227
+247   quantum_3     E7v3        pneumothorax        201  10440    convnext_tiny        RAW  0.7291  0.6116  11.7544  0.0000  0.0000
+248   quantum_3     E7v3        pneumothorax        201  10440    convnext_tiny   RAW+BM3D  0.7291  0.6813   4.7776  0.0013  0.0021
+249   quantum_3     E7v3        pneumothorax        201  10440    convnext_tiny    RAW+NLM  0.7291  0.6777   5.1378  0.0005  0.0008
+250   quantum_3     E7v3        pneumothorax        201  10440    convnext_tiny  RAW+DnCNN  0.7291  0.8292 -10.0124  0.0000  0.0000
+251   quantum_3     E7v3        pneumothorax        201  10440    convnext_tiny    control  0.7291  0.7226   0.6542  0.5823  0.6431
+   test pipeline             finding positive verdict
+0    G1     E1v3                 all      8/8    PASS
+1    G1     E2v3                 all     8/16    fail
+2    G1     E3v3                 all      5/8    fail
+3    G1     E4v3                 all     7/16    fail
+4    G1     E5v3                 all      2/8    fail
+5    G1     E6v3                 all      5/8    fail
+6    G1     E7v3                 all      4/8    fail
+7    G2     E1v3        cardiomegaly     9/20    fail
+8    G2     E2v3   any_consolidation     8/20    fail
+9    G2     E2v3               edema    12/20    fail
+10   G2     E3v3   any_consolidation     8/20    fail
+11   G2     E4v3            effusion    10/20    fail
+12   G2     E4v3  pleural_thickening     7/20    fail
+13   G2     E5v3      nodule_or_mass    16/20    fail
+14   G2     E6v3           emphysema     6/20    fail
+15   G2     E7v3        pneumothorax    10/20    fail
+CRADI_DONE

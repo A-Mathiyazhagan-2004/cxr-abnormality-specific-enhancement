@@ -1,0 +1,15 @@
+pipeline,label,n_all,mean,verdict
+E1v3,Cardiomegaly,1,1.3209819598195998,fail
+E2v3,Consolidation,1,-0.2990659773781379,fail
+E2v3,Pneumonia,1,0.6507678725704491,fail
+E2v3,Infiltration,0,0.7396341688849468,fail
+E2v3,Edema,0,3.6548288884597944,fail
+E3v3,Consolidation,0,0.790905882784287,fail
+E3v3,Pneumonia,2,2.5833376609274894,fail
+E4v3,Effusion,2,1.0335945403879934,fail
+E4v3,Pleural_Thickening,0,-0.9743198280229487,fail
+E5v3,Mass,1,2.438792177373908,fail
+E5v3,Nodule,1,0.7465402740619019,fail
+E6v3,Emphysema,3,2.091665132403198,fail
+E7v3,Atelectasis,1,0.8638277439727593,fail
+E7v3,Pneumothorax,4,4.634476753693906,PASS

@@ -1,0 +1,17 @@
+test,pipeline,finding,positive,verdict
+G1,E1v3,all,8/8,PASS
+G1,E2v3,all,8/16,fail
+G1,E3v3,all,5/8,fail
+G1,E4v3,all,7/16,fail
+G1,E5v3,all,2/8,fail
+G1,E6v3,all,5/8,fail
+G1,E7v3,all,4/8,fail
+G2,E1v3,cardiomegaly,9/20,fail
+G2,E2v3,any_consolidation,8/20,fail
+G2,E2v3,edema,12/20,fail
+G2,E3v3,any_consolidation,8/20,fail
+G2,E4v3,effusion,10/20,fail
+G2,E4v3,pleural_thickening,7/20,fail
+G2,E5v3,nodule_or_mass,16/20,fail
+G2,E6v3,emphysema,6/20,fail
+G2,E7v3,pneumothorax,10/20,fail

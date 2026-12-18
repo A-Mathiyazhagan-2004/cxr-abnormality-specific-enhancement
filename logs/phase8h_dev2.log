@@ -1,0 +1,21 @@
+level 1 241s
+level 2 226s
+level 3 495s
+level 4 223s
+level 5 223s
+   pipeline               label  positives  effic_auc  effic_vs_D_RAW  effic_vs_D_P  effic_control  dense_auc  dense_vs_D_RAW  dense_vs_D_P  dense_control  carried
+0      E1v3        Cardiomegaly         98      86.77            0.11          0.62           0.62      90.44            1.00         -0.53          -0.53    False
+1      E2v3       Consolidation        173      81.68            2.11          1.79           0.75      82.90            1.43          0.73          -0.07     True
+2      E2v3           Pneumonia         17      70.93            6.30          7.23           2.90      73.94            5.00          5.34           3.89    False
+3      E2v3        Infiltration        972      66.27            1.25          1.15          -0.70      66.45            0.27          0.48           0.33     True
+4      E2v3               Edema         46      86.42            2.12          2.62           0.71      87.30           -0.46          0.52          -0.77    False
+5      E3v3       Consolidation        173      80.54            0.97          0.66          -0.39      82.48            1.01          0.30          -0.50     True
+6      E3v3           Pneumonia         17      65.84            1.22          2.14          -2.19      71.41            2.47          2.81           1.36    False
+7      E4v3            Effusion        619      90.18            1.53          0.84           0.84      90.15            0.93          0.81           0.81     True
+8      E4v3  Pleural_Thickening         99      75.45            0.93         -0.11          -0.11      76.53            2.27          0.76           0.76    False
+9      E5v3                Mass        235      79.28            0.58          1.50           0.02      81.09            1.03          2.99           0.16     True
+10     E5v3              Nodule        308      70.53            0.94          0.11          -0.21      71.62            0.55          1.17           0.29     True
+11     E6v3           Emphysema         79      77.86           -0.24         -0.34          -0.34      78.34           -1.03         -0.74          -0.74    False
+12     E7v3         Atelectasis        590      81.54            2.50          4.43           1.01      80.64            1.79          0.57          -0.92     True
+13     E7v3        Pneumothorax        185      83.82            2.17          2.01          -0.23      82.77            2.82          3.72           0.76     True
+DEV_DONE

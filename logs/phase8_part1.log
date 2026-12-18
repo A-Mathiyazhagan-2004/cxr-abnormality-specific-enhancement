@@ -1,0 +1,97 @@
+dncnn 3000 506s PSNR gauss noisy/denoised, quantum noisy/denoised [28.09 35.73 26.02 35.  ]
+dncnn 6000 1009s PSNR gauss noisy/denoised, quantum noisy/denoised [28.09 36.72 26.02 36.06]
+dncnn 9000 1515s PSNR gauss noisy/denoised, quantum noisy/denoised [28.09 37.24 26.02 37.15]
+dncnn 12000 2021s PSNR gauss noisy/denoised, quantum noisy/denoised [28.09 37.61 26.02 36.99]
+dncnn 15000 2525s PSNR gauss noisy/denoised, quantum noisy/denoised [28.09 37.87 26.01 37.69]
+dncnn 18000 3031s PSNR gauss noisy/denoised, quantum noisy/denoised [28.1  37.85 26.01 37.79]
+dncnn 21000 3537s PSNR gauss noisy/denoised, quantum noisy/denoised [28.09 37.97 26.02 37.09]
+dncnn 24000 4044s PSNR gauss noisy/denoised, quantum noisy/denoised [28.09 38.23 26.02 38.06]
+dncnn 27000 4551s PSNR gauss noisy/denoised, quantum noisy/denoised [28.09 38.25 26.01 38.12]
+dncnn 30000 5058s PSNR gauss noisy/denoised, quantum noisy/denoised [28.09 38.29 26.01 38.16]
+built /home/mathi/enhancement techniques/cache/base_B_256.u8 95s
+built /home/mathi/enhancement techniques/cache/subset_B_256.u8 9s
+built /home/mathi/enhancement techniques/cache/ext_indiana_B_256.u8 5s
+built /home/mathi/enhancement techniques/cache/ext_jsrt_B_256.u8 1s
+built /home/mathi/enhancement techniques/cache/ext_tb_B_256.u8 2s
+built /home/mathi/enhancement techniques/cache/base_CLAHE_256.u8 65s
+built /home/mathi/enhancement techniques/cache/subset_CLAHE_256.u8 6s
+built /home/mathi/enhancement techniques/cache/ext_indiana_CLAHE_256.u8 3s
+built /home/mathi/enhancement techniques/cache/ext_jsrt_CLAHE_256.u8 0s
+built /home/mathi/enhancement techniques/cache/ext_tb_CLAHE_256.u8 1s
+== efficientnet_b0__N epoch 0: val [0.7617253429095745] (7.5 min)
+== efficientnet_b0__N epoch 1: val [0.8095732331247245] (4.4 min)
+== efficientnet_b0__N epoch 2: val [0.8207641899122362] (4.6 min)
+== efficientnet_b0__N epoch 3: val [0.8221891237106463] (4.6 min)
+== efficientnet_b0__N epoch 4: val [0.8268957139310137] (4.5 min)
+== efficientnet_b0__N epoch 5: val [0.8184599603265558] (4.7 min)
+== efficientnet_b0__N epoch 6: val [0.8185827026872429] (4.7 min)
+== efficientnet_b0__N epoch 7: val [0.8186211620659333] (5.3 min)
+== densenet121__N epoch 0: val [0.7912020197086982] (10.8 min)
+== densenet121__N epoch 1: val [0.8106376152920352] (7.7 min)
+== densenet121__N epoch 2: val [0.8087853562073184] (7.9 min)
+== densenet121__N epoch 3: val [0.835925145156981] (7.9 min)
+== densenet121__N epoch 4: val [0.8348216880725629] (6.8 min)
+== densenet121__N epoch 5: val [0.8342292230983108] (6.9 min)
+== densenet121__N epoch 6: val [0.8287452438687993] (7.4 min)
+== densenet121__N epoch 7: val [0.8255060467441683] (7.1 min)
+== efficientnet_b0__B epoch 0: val [0.7511367499693721] (7.8 min)
+== efficientnet_b0__B epoch 1: val [0.802443066692757] (5.2 min)
+== efficientnet_b0__B epoch 2: val [0.8206242521797805] (5.4 min)
+== efficientnet_b0__B epoch 3: val [0.8149802684018369] (5.4 min)
+== efficientnet_b0__B epoch 4: val [0.8226687692676969] (5.4 min)
+== efficientnet_b0__B epoch 5: val [0.8191794316255105] (4.6 min)
+== efficientnet_b0__B epoch 6: val [0.8186689639090381] (5.2 min)
+== efficientnet_b0__B epoch 7: val [0.8184591047212598] (5.3 min)
+== densenet121__B epoch 0: val [0.7868076593815297] (9.2 min)
+== densenet121__B epoch 1: val [0.7941433168843447] (6.8 min)
+== densenet121__B epoch 2: val [0.7999650996673997] (7.4 min)
+== densenet121__B epoch 3: val [0.8303385069819276] (8.0 min)
+== densenet121__B epoch 4: val [0.8327852054106446] (7.7 min)
+== densenet121__B epoch 5: val [0.8277550016293952] (7.8 min)
+== densenet121__B epoch 6: val [0.8276708570282677] (8.0 min)
+== densenet121__B epoch 7: val [0.8243109848944228] (5.7 min)
+== efficientnet_b0__CLAHE epoch 0: val [0.7681810266634466] (6.1 min)
+== efficientnet_b0__CLAHE epoch 1: val [0.8131684792285276] (3.9 min)
+== efficientnet_b0__CLAHE epoch 2: val [0.820864415370509] (3.8 min)
+== efficientnet_b0__CLAHE epoch 3: val [0.8180841261122176] (3.9 min)
+== efficientnet_b0__CLAHE epoch 4: val [0.8214494962203234] (3.9 min)
+== efficientnet_b0__CLAHE epoch 5: val [0.815403375781581] (4.0 min)
+== efficientnet_b0__CLAHE epoch 6: val [0.8159924725602714] (3.9 min)
+== efficientnet_b0__CLAHE epoch 7: val [0.8161230102958642] (3.8 min)
+== densenet121__CLAHE epoch 0: val [0.7918966404842874] (7.3 min)
+== densenet121__CLAHE epoch 1: val [0.7954452146691353] (5.7 min)
+== densenet121__CLAHE epoch 2: val [0.8135903311046372] (5.8 min)
+== densenet121__CLAHE epoch 3: val [0.8333729637008985] (6.0 min)
+== densenet121__CLAHE epoch 4: val [0.8373849420924078] (6.7 min)
+== densenet121__CLAHE epoch 5: val [0.8365479412981697] (5.7 min)
+== densenet121__CLAHE epoch 6: val [0.8311032162964943] (5.7 min)
+== densenet121__CLAHE epoch 7: val [0.8292536726620215] (5.5 min)
+predicted clean 30
+predicted gauss_1 30
+predicted gauss_2 30
+predicted gauss_3 30
+predicted gauss_4 30
+predicted gauss_5 30
+predicted quantum_1 30
+predicted quantum_2 30
+predicted quantum_3 30
+predicted quantum_4 30
+predicted quantum_5 30
+predicted D1_low_contrast 30
+predicted D2_under 30
+predicted D3_over 30
+predicted D5_blur 30
+ROUND1A_DONE
+built /mnt/f/cxr_phase5_cache/base_RAW_noisy_256.u8 178s
+== efficientnet_b0__RAW__aug epoch 0: val [0.7566281928298095, 0.725681589919752] (4.9 min)
+== efficientnet_b0__RAW__aug epoch 1: val [0.8003170105885838, 0.7713330386198477] (3.3 min)
+== efficientnet_b0__RAW__aug epoch 2: val [0.8069951745701963, 0.7855038325880626] (3.0 min)
+== efficientnet_b0__RAW__aug epoch 3: val [0.822468449249658, 0.7995244351541935] (7.2 min)
+== efficientnet_b0__RAW__aug epoch 4: val [0.8257263631223759, 0.80226732350117] (6.5 min)
+== efficientnet_b0__RAW__aug epoch 5: val [0.824635306956729, 0.8055400033935034] (7.1 min)
+== efficientnet_b0__RAW__aug epoch 6: val [0.8293374266142297, 0.8108226997782376] (7.8 min)
+== efficientnet_b0__RAW__aug epoch 7: val [0.8263541518230292, 0.8079063480860802] (6.3 min)
+Traceback (most recent call last):
+torch.AcceleratorError: CUDA error: unspecified launch failure
+Search for `cudaErrorLaunchFailure' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+FAILED train_p8.py densenet121 RAW --aug

@@ -1,0 +1,226 @@
+8A: mean change against each comparator
+ comparator                                      RAW        RAW+BM3D         RAW+NLM       RAW+DnCNN         control         RAW    RAW+BM3D     RAW+NLM   RAW+DnCNN     control
+model                               efficientnet_b0 efficientnet_b0 efficientnet_b0 efficientnet_b0 efficientnet_b0 densenet121 densenet121 densenet121 densenet121 densenet121
+noise   pipeline label                                                                                                                                                         
+quantum E1v3     Cardiomegaly                  -3.0           -15.8           -10.4           -21.2             2.7         6.4        -3.7        -4.6        -8.2         1.9
+        E2v3     Consolidation                 -5.7            -9.3            -9.2            -8.5            -6.2         3.0        -2.6        -3.9        -8.4        -4.9
+                 Pneumonia                     -3.9            -7.8            -5.4             2.2            -4.2         3.1        -4.9        -5.3        -4.2        -8.2
+                 Infiltration                  -3.7            -8.5            -8.3            -9.5            -4.8         0.9        -3.5        -3.3        -7.1        -1.7
+                 Edema                         -7.5           -17.2           -16.7           -16.8           -14.2        17.9        -3.9        -7.5       -12.6         1.0
+        E3v3     Consolidation                 -9.0           -12.6           -12.5           -11.7            -9.5         6.6         1.1        -0.3        -4.8        -1.3
+                 Pneumonia                     -2.9            -6.9            -4.4             3.1            -3.3         8.2         0.2        -0.2         1.0        -3.1
+        E4v3     Effusion                      -1.2           -12.8           -12.4           -14.0             3.7         8.2         0.2        -0.1        -3.6         6.6
+                 Pleural_Thickening             1.0            -6.9            -7.1            -8.8            -0.0         1.0        -2.4        -0.5        -7.2         2.2
+        E5v3     Mass                           6.7            -0.8            -0.3            -4.8             2.3        13.2         5.1         4.7        -0.4         4.3
+                 Nodule                         2.6            -3.1            -1.2            -2.4            -0.0         1.4        -3.6        -0.9        -4.1        -1.7
+        E6v3     Emphysema                     -1.6           -13.3            -5.1           -20.0            -4.2        -2.2        -8.0        -2.9       -13.1        -2.2
+        E7v3     Atelectasis                    2.9            -4.5            -2.3            -5.5            -1.9         4.6        -2.3        -0.8        -2.4         2.2
+                 Pneumothorax                   4.4            -6.7             1.4            -8.7             4.7         5.0        -2.1         0.3        -5.8        -2.1
+gauss   E1v3     Cardiomegaly                  -1.4           -17.1           -12.9           -20.3            -0.1         8.2        -5.8        -6.0        -6.7         2.7
+        E2v3     Consolidation                  3.4            -3.6            -3.3            -4.1             0.4        -2.6        -7.4        -8.4       -10.7        -4.0
+                 Pneumonia                      6.6             1.3             2.2             6.0             1.8         3.2        -0.9        -1.6        -2.8        -4.9
+                 Infiltration                   2.5            -7.2            -4.4            -7.5            -0.2        -1.0        -3.4        -3.4        -6.1         1.5
+                 Edema                          9.2            -5.1            -4.4            -3.4             0.6        28.2        -0.1        -4.2        -6.6        13.6
+        E3v3     Consolidation                 -3.3           -10.4           -10.1           -10.9            -6.3         2.1        -2.7        -3.7        -6.0         0.7
+                 Pneumonia                      3.5            -1.7            -0.9             2.9            -1.2         6.4         2.2         1.5         0.4        -1.8
+        E4v3     Effusion                      -1.4           -15.5           -15.3           -16.2             3.2         6.7        -2.0        -1.2        -2.2         7.1
+                 Pleural_Thickening             0.1            -9.3            -8.3           -10.2             1.4         2.6        -5.3        -2.3        -6.2         3.5
+        E5v3     Mass                          12.2             0.5             2.6            -0.6             0.0        12.1         4.1         1.9         2.1         0.8
+                 Nodule                         4.0            -2.4            -0.1            -1.6            -1.3         0.2        -3.4        -2.5        -3.9        -3.5
+        E6v3     Emphysema                     -0.1           -17.6            -8.3           -20.5             2.7        -2.1       -13.6        -7.0       -14.8        -1.7
+        E7v3     Atelectasis                   10.9            -0.3             1.7             0.8             0.2         7.1        -1.4        -0.7        -0.9        -0.3
+                 Pneumothorax                  13.0            -1.3             5.4            -4.1             1.3         7.4         0.8         3.0        -3.4        -4.3
+      noise pipeline               label positive  significant  sig_losses  mean_delta verdict
+0   quantum     E1v3        Cardiomegaly     3/10            2           6       -5.59    fail
+1   quantum     E2v3       Consolidation     1/10            0           8       -5.57    fail
+2   quantum     E2v3           Pneumonia     2/10            0           8       -3.86    fail
+3   quantum     E2v3        Infiltration     1/10            0           6       -4.95    fail
+4   quantum     E2v3               Edema     2/10            1           8       -7.74    fail
+5   quantum     E3v3       Consolidation     2/10            1           6       -5.40    fail
+6   quantum     E3v3           Pneumonia     4/10            1           4       -0.82    fail
+7   quantum     E4v3            Effusion     4/10            3           4       -2.53    fail
+8   quantum     E4v3  Pleural_Thickening     3/10            0           4       -2.88    fail
+9   quantum     E5v3                Mass     6/10            5           1        3.01    fail
+10  quantum     E5v3              Nodule     2/10            0           2       -1.30    fail
+11  quantum     E6v3           Emphysema     0/10            0           6       -7.27    fail
+12  quantum     E7v3         Atelectasis     3/10            2           3       -1.01    fail
+13  quantum     E7v3        Pneumothorax     5/10            3           3       -0.97    fail
+14    gauss     E1v3        Cardiomegaly     2/10            2           6       -5.94    fail
+15    gauss     E2v3       Consolidation     2/10            1           7       -4.03    fail
+16    gauss     E2v3           Pneumonia     6/10            2           1        1.10    fail
+17    gauss     E2v3        Infiltration     2/10            0           5       -2.92    fail
+18    gauss     E2v3               Edema     4/10            3           5        2.76    fail
+19    gauss     E3v3       Consolidation     2/10            0           5       -5.05    fail
+20    gauss     E3v3           Pneumonia     6/10            2           0        1.14    fail
+21    gauss     E4v3            Effusion     3/10            3           5       -3.67    fail
+22    gauss     E4v3  Pleural_Thickening     4/10            0           5       -3.40    fail
+23    gauss     E5v3                Mass     9/10            3           0        3.57    fail
+24    gauss     E5v3              Nodule     2/10            1           2       -1.46    fail
+25    gauss     E6v3           Emphysema     1/10            1           6       -8.31    fail
+26    gauss     E7v3         Atelectasis     5/10            2           0        1.70    fail
+27    gauss     E7v3        Pneumothorax     6/10            4           3        1.79    fail
+8B
+       noise pipeline               label positive  significant  sig_losses  mean_delta verdict
+0   quantum     E1v3        Cardiomegaly      0/2            0           2       -3.55    fail
+1   quantum     E2v3       Consolidation      0/2            0           1       -1.68    fail
+2   quantum     E2v3           Pneumonia      2/2            0           0        1.10    fail
+3   quantum     E2v3        Infiltration      2/2            0           0        0.92    fail
+4   quantum     E2v3               Edema      0/2            0           2       -3.90    fail
+5   quantum     E3v3       Consolidation      1/2            1           1       -1.51    fail
+6   quantum     E3v3           Pneumonia      2/2            2           0        4.14    PASS
+7   quantum     E4v3            Effusion      1/2            1           1        0.84    fail
+8   quantum     E4v3  Pleural_Thickening      0/2            0           0       -1.10    fail
+9   quantum     E5v3                Mass      2/2            2           0        6.18    PASS
+10  quantum     E5v3              Nodule      1/2            1           0        1.61    fail
+11  quantum     E6v3           Emphysema      0/2            0           2       -5.56    fail
+12  quantum     E7v3         Atelectasis      2/2            2           0        2.89    PASS
+13  quantum     E7v3        Pneumothorax      2/2            2           0        5.00    PASS
+14    gauss     E1v3        Cardiomegaly      0/2            0           2       -5.37    fail
+15    gauss     E2v3       Consolidation      1/2            1           1       -2.57    fail
+16    gauss     E2v3           Pneumonia      2/2            1           0        4.31    PASS
+17    gauss     E2v3        Infiltration      1/2            1           0        1.41    fail
+18    gauss     E2v3               Edema      2/2            2           0        5.08    PASS
+19    gauss     E3v3       Consolidation      0/2            0           1       -3.58    fail
+20    gauss     E3v3           Pneumonia      2/2            2           0        4.36    PASS
+21    gauss     E4v3            Effusion      1/2            1           1       -1.03    fail
+22    gauss     E4v3  Pleural_Thickening      0/2            0           1       -1.60    fail
+23    gauss     E5v3                Mass      2/2            2           0        7.73    PASS
+24    gauss     E5v3              Nodule      1/2            1           0        1.43    fail
+25    gauss     E6v3           Emphysema      0/2            0           2       -5.83    fail
+26    gauss     E7v3         Atelectasis      2/2            2           0        7.50    PASS
+27    gauss     E7v3        Pneumothorax      2/2            2           0        8.15    PASS
+macro AUROC
+ degradation           clean                     quantum                       gauss                low contrast                       under                        over                        blur            
+model       efficientnet_b0 densenet121 efficientnet_b0 densenet121 efficientnet_b0 densenet121 efficientnet_b0 densenet121 efficientnet_b0 densenet121 efficientnet_b0 densenet121 efficientnet_b0 densenet121
+cond                                                                                                                                                                                                           
+RAW                   0.754       0.760           0.614       0.619           0.597       0.627           0.747       0.754           0.750       0.749           0.748       0.756           0.692       0.702
+P                     0.753       0.769           0.580       0.626           0.568       0.623           0.751       0.769           0.749       0.756           0.751       0.768           0.711       0.705
+N                     0.758       0.760           0.640       0.668           0.694       0.699           0.758       0.759           0.750       0.747           0.752       0.762           0.720       0.730
+B                     0.749       0.748           0.645       0.683           0.630       0.674           0.748       0.748           0.743       0.738           0.746       0.746           0.719       0.726
+CLAHE                 0.749       0.763           0.557       0.605           0.565       0.597           0.746       0.762           0.747       0.758           0.745       0.761           0.698       0.690
+E1v3                  0.749       0.757           0.592       0.632           0.578       0.635           0.748       0.756           0.743       0.746           0.746       0.755           0.709       0.709
+E2v3                  0.750       0.750           0.619       0.663           0.629       0.666           0.750       0.750           0.748       0.744           0.747       0.746           0.718       0.718
+E3v3                  0.755       0.751           0.592       0.673           0.609       0.674           0.756       0.751           0.749       0.743           0.752       0.749           0.726       0.725
+E4v3                  0.751       0.755           0.591       0.690           0.587       0.695           0.750       0.756           0.745       0.741           0.744       0.753           0.708       0.721
+E5v3                  0.751       0.754           0.661       0.672           0.679       0.693           0.751       0.754           0.746       0.744           0.743       0.755           0.712       0.724
+E6v3                  0.732       0.763           0.569       0.609           0.565       0.614           0.730       0.761           0.730       0.760           0.728       0.759           0.705       0.698
+E7v3                  0.750       0.757           0.649       0.659           0.700       0.692           0.751       0.757           0.747       0.751           0.747       0.755           0.724       0.717
+RAW+BM3D              0.756       0.758           0.690       0.677           0.708       0.696           0.749       0.754           0.750       0.747           0.752       0.755           0.692       0.702
+RAW+NLM               0.737       0.751           0.668       0.672           0.676       0.688           0.733       0.746           0.732       0.737           0.733       0.748           0.684       0.697
+RAW+DnCNN             0.755       0.758           0.705       0.714           0.709       0.712           0.748       0.753           0.751       0.745           0.750       0.755           0.692       0.702
+RAW__aug              0.746       0.738           0.724       0.725           0.726       0.724           0.743       0.734           0.739       0.728           0.744       0.735           0.721       0.711
+P__aug                0.747       0.739           0.725       0.725           0.725       0.723           0.746       0.738           0.736       0.731           0.745       0.737           0.713       0.708
+N__aug                0.751       0.750           0.728       0.735           0.732       0.735           0.751       0.750           0.741       0.741           0.748       0.747           0.726       0.731
+E1v3__aug             0.743       0.738           0.720       0.722           0.722       0.720           0.743       0.738           0.733       0.731           0.742       0.734           0.723       0.715
+E2v3__aug             0.741       0.741           0.723       0.728           0.725       0.729           0.741       0.741           0.737       0.736           0.739       0.739           0.722       0.714
+E3v3__aug             0.744       0.739           0.727       0.725           0.726       0.725           0.744       0.739           0.739       0.731           0.741       0.737           0.727       0.724
+E4v3__aug             0.742       0.739           0.722       0.728           0.724       0.726           0.742       0.739           0.734       0.734           0.738       0.734           0.721       0.720
+E5v3__aug             0.747       0.751           0.724       0.729           0.726       0.731           0.747       0.750           0.741       0.737           0.743       0.752           0.723       0.722
+E6v3__aug             0.749       0.750           0.718       0.727           0.718       0.727           0.748       0.749           0.745       0.745           0.746       0.749           0.726       0.719
+E7v3__aug             0.748       0.748           0.726       0.730           0.730       0.731           0.749       0.749           0.745       0.742           0.745       0.746           0.727       0.723
+8D CLAHE vs RAW: significant up / down
+               mean   up  down
+degradation                  
+clean        -0.09  0.0   1.0
+quantum      -3.54  1.0  14.0
+gauss        -3.09  1.0  15.0
+low contrast  0.34  1.0   2.0
+under         0.31  4.0   1.0
+over          0.11  0.0   1.0
+blur         -0.30  5.0   4.0
+8C1
+                            auc    ref    up  down
+noise   model                                    
+quantum efficientnet_b0  0.724  0.614  12.0   0.0
+        densenet121      0.725  0.619  13.0   1.0
+gauss   efficientnet_b0  0.726  0.597  12.0   0.0
+        densenet121      0.724  0.627  11.0   1.0
+clean   efficientnet_b0  0.746  0.754   0.0   0.0
+        densenet121      0.738  0.760   0.0   3.0
+8C2
+       noise comparator pipeline               label positive  significant  sig_losses  mean_delta verdict
+0   quantum   RAW__aug     E1v3        Cardiomegaly      1/2            0           0       -0.27    fail
+1   quantum     N__aug     E1v3        Cardiomegaly      1/2            0           0       -0.29    fail
+2   quantum   RAW__aug     E2v3       Consolidation      0/2            0           0       -0.66    fail
+3   quantum     N__aug     E2v3       Consolidation      0/2            0           0       -0.32    fail
+4   quantum   RAW__aug     E2v3           Pneumonia      1/2            0           0        0.29    fail
+5   quantum     N__aug     E2v3           Pneumonia      0/2            0           0       -0.47    fail
+6   quantum   RAW__aug     E2v3        Infiltration      1/2            0           0        0.04    fail
+7   quantum     N__aug     E2v3        Infiltration      1/2            0           0        0.05    fail
+8   quantum   RAW__aug     E2v3               Edema      2/2            0           0        0.30    fail
+9   quantum     N__aug     E2v3               Edema      0/2            0           0       -0.27    fail
+10  quantum   RAW__aug     E3v3       Consolidation      1/2            0           0       -0.05    fail
+11  quantum     N__aug     E3v3       Consolidation      1/2            0           0        0.29    fail
+12  quantum   RAW__aug     E3v3           Pneumonia      1/2            0           0       -0.68    fail
+13  quantum     N__aug     E3v3           Pneumonia      1/2            0           0       -1.44    fail
+14  quantum   RAW__aug     E4v3            Effusion      1/2            0           0       -0.18    fail
+15  quantum     N__aug     E4v3            Effusion      1/2            0           0       -0.65    fail
+16  quantum   RAW__aug     E4v3  Pleural_Thickening      0/2            0           0       -0.70    fail
+17  quantum     N__aug     E4v3  Pleural_Thickening      2/2            0           0        0.17    fail
+18  quantum   RAW__aug     E5v3                Mass      0/2            0           0       -0.57    fail
+19  quantum     N__aug     E5v3                Mass      1/2            0           0       -0.10    fail
+20  quantum   RAW__aug     E5v3              Nodule      1/2            0           0       -1.05    fail
+21  quantum     N__aug     E5v3              Nodule      0/2            0           0       -0.82    fail
+22  quantum   RAW__aug     E6v3           Emphysema      1/2            0           0        0.74    fail
+23  quantum     N__aug     E6v3           Emphysema      0/2            0           0       -0.96    fail
+24  quantum   RAW__aug     E7v3         Atelectasis      2/2            0           0        0.63    fail
+25  quantum     N__aug     E7v3         Atelectasis      1/2            0           0       -0.08    fail
+26  quantum   RAW__aug     E7v3        Pneumothorax      1/2            0           0        0.16    fail
+27  quantum     N__aug     E7v3        Pneumothorax      1/2            0           0        0.30    fail
+28    gauss   RAW__aug     E1v3        Cardiomegaly      1/2            0           0        0.07    fail
+29    gauss     N__aug     E1v3        Cardiomegaly      0/2            0           0       -0.48    fail
+30    gauss   RAW__aug     E2v3       Consolidation      1/2            0           0       -0.07    fail
+31    gauss     N__aug     E2v3       Consolidation      1/2            0           0        0.04    fail
+32    gauss   RAW__aug     E2v3           Pneumonia      1/2            0           0       -0.77    fail
+33    gauss     N__aug     E2v3           Pneumonia      0/2            0           0       -1.60    fail
+34    gauss   RAW__aug     E2v3        Infiltration      0/2            0           0       -0.55    fail
+35    gauss     N__aug     E2v3        Infiltration      1/2            0           0       -0.46    fail
+36    gauss   RAW__aug     E2v3               Edema      2/2            0           0        0.31    fail
+37    gauss     N__aug     E2v3               Edema      0/2            0           0       -0.10    fail
+38    gauss   RAW__aug     E3v3       Consolidation      1/2            0           0       -0.03    fail
+39    gauss     N__aug     E3v3       Consolidation      2/2            0           0        0.08    fail
+40    gauss   RAW__aug     E3v3           Pneumonia      1/2            0           0        0.09    fail
+41    gauss     N__aug     E3v3           Pneumonia      0/2            0           0       -0.73    fail
+42    gauss   RAW__aug     E4v3            Effusion      1/2            0           0       -0.33    fail
+43    gauss     N__aug     E4v3            Effusion      1/2            0           0       -0.50    fail
+44    gauss   RAW__aug     E4v3  Pleural_Thickening      0/2            0           0       -0.62    fail
+45    gauss     N__aug     E4v3  Pleural_Thickening      1/2            0           0        0.01    fail
+46    gauss   RAW__aug     E5v3                Mass      0/2            0           0       -0.68    fail
+47    gauss     N__aug     E5v3                Mass      1/2            0           0       -0.34    fail
+48    gauss   RAW__aug     E5v3              Nodule      1/2            0           0        0.02    fail
+49    gauss     N__aug     E5v3              Nodule      1/2            0           0       -0.35    fail
+50    gauss   RAW__aug     E6v3           Emphysema      1/2            0           0        0.46    fail
+51    gauss     N__aug     E6v3           Emphysema      0/2            0           0       -1.51    fail
+52    gauss   RAW__aug     E7v3         Atelectasis      2/2            0           0        0.87    fail
+53    gauss     N__aug     E7v3         Atelectasis      2/2            0           0        0.53    fail
+54    gauss   RAW__aug     E7v3        Pneumothorax      2/2            0           0        0.87    fail
+55    gauss     N__aug     E7v3        Pneumothorax      2/2            0           0        1.05    fail
+56    clean   RAW__aug     E1v3        Cardiomegaly      1/2            0           0       -0.12    fail
+57    clean     N__aug     E1v3        Cardiomegaly      0/2            0           0       -0.47    fail
+58    clean   RAW__aug     E2v3       Consolidation      1/2            0           0       -0.51    fail
+59    clean     N__aug     E2v3       Consolidation      1/2            0           0       -0.69    fail
+60    clean   RAW__aug     E2v3           Pneumonia      0/2            0           0       -2.81    fail
+61    clean     N__aug     E2v3           Pneumonia      0/2            0           1       -4.09    fail
+62    clean   RAW__aug     E2v3        Infiltration      0/2            0           0       -1.43    fail
+63    clean     N__aug     E2v3        Infiltration      1/2            0           0       -0.49    fail
+64    clean   RAW__aug     E2v3               Edema      1/2            0           0       -0.36    fail
+65    clean     N__aug     E2v3               Edema      0/2            0           0       -1.14    fail
+66    clean   RAW__aug     E3v3       Consolidation      1/2            0           0       -0.32    fail
+67    clean     N__aug     E3v3       Consolidation      0/2            0           0       -0.50    fail
+68    clean   RAW__aug     E3v3           Pneumonia      1/2            0           0       -1.47    fail
+69    clean     N__aug     E3v3           Pneumonia      0/2            0           0       -2.75    fail
+70    clean   RAW__aug     E4v3            Effusion      1/2            0           0       -0.04    fail
+71    clean     N__aug     E4v3            Effusion      1/2            0           0       -0.01    fail
+72    clean   RAW__aug     E4v3  Pleural_Thickening      1/2            0           0       -0.91    fail
+73    clean     N__aug     E4v3  Pleural_Thickening      1/2            0           0        0.11    fail
+74    clean   RAW__aug     E5v3                Mass      0/2            0           0       -0.80    fail
+75    clean     N__aug     E5v3                Mass      1/2            0           0        0.27    fail
+76    clean   RAW__aug     E5v3              Nodule      1/2            0           0       -0.92    fail
+77    clean     N__aug     E5v3              Nodule      2/2            0           0        0.88    fail
+78    clean   RAW__aug     E6v3           Emphysema      2/2            1           0        2.54    PASS
+79    clean     N__aug     E6v3           Emphysema      2/2            0           0        1.27    fail
+80    clean   RAW__aug     E7v3         Atelectasis      1/2            0           0        0.47    fail
+81    clean     N__aug     E7v3         Atelectasis      1/2            0           0        0.28    fail
+82    clean   RAW__aug     E7v3        Pneumothorax      1/2            0           0        0.52    fail
+83    clean     N__aug     E7v3        Pneumothorax      2/2            0           0        0.79    fail
+ANALYSIS_DONE
